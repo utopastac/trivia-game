@@ -270,6 +270,54 @@
     calc(100% - 6px) 100%, calc(100% - 8px) 66%, calc(100% - 12px) 54%, 0 54%);
 }
 
+.textSizes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.textSizeChoice {
+  position: relative;
+  display: block;
+}
+
+.textSizeOption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 54px;
+  padding: 6px 4px;
+  border: 1.5px solid #c8a667;
+  border-radius: var(--dial-radius, 10px);
+  background: linear-gradient(180deg, #fffdf6, #f7ecd1);
+  color: var(--pack-ink);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  box-shadow: 0 2px 0 #b8914f44;
+}
+
+.textSizeSample {
+  font-weight: 700;
+  line-height: 1.1;
+  color: #1c1917;
+}
+
+.textSizeChoice input:checked + .textSizeOption {
+  border-color: var(--pack-accent);
+  background: color-mix(in srgb, var(--pack-accent) 12%, #fffdf6);
+  outline: 2px solid var(--pack-accent);
+  outline-offset: 2px;
+}
+
+.textSizeChoice input:focus-visible + .textSizeOption {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
 .tables {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -425,6 +473,10 @@
   .dialog {
     padding: 0 5px 5px;
     border-radius: 20px;
+  }
+
+  .header button:focus-visible {
+    outline: none;
   }
 
   .categories {

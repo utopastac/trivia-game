@@ -14,3 +14,8 @@ body {
   min-height: 100dvh;
   overflow: hidden;
 }
+
+[data-text-size='small']  { --card-text-scale: 0.88; }
+[data-text-size='medium'] { --card-text-scale: 1; }
+[data-text-size='large']  { --card-text-scale: 1.2; }
+[data-text-size='xlarge'] { --card-text-scale: 1.42; }

@@ -6,9 +6,10 @@ import styles from './App.module.css'
 function App() {
   const packId = useAppStore((state) => state.packId)
   const tableFinish = useAppStore((state) => state.tableFinish)
+  const textSize = useAppStore((state) => state.textSize)
 
   return (
-    <div className={styles.container} data-pack={packId} data-table={tableFinish}>
+    <div className={styles.container} data-pack={packId} data-table={tableFinish} data-text-size={textSize}>
       <CardDeck />
       <ControlBar />
     </div>

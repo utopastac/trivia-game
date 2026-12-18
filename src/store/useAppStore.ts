@@ -2,6 +2,7 @@ import { create } from 'zustand'
 import { buildDeck, DEFAULT_PACK, DEFAULT_SETTINGS, PACKS, type DeckSettings, type PackId, type TriviaCardData } from '../data/cards'
 import { loadPlayed, savePlayed } from '../data/history'
 import { loadTableFinish, saveTableFinish, type TableFinish } from '../data/tables'
+import { loadTextSize, saveTextSize, type TextSize } from '../data/textSize'
 import { shuffle } from '../utils/shuffle'
 
 export function shuffleWithCut(order: number[], current = 0, cutSize = 0): number[] {
@@ -17,6 +18,8 @@ function newDeck(settings: DeckSettings, packId: PackId, excluded?: ReadonlySet<
 interface AppState {
   tableFinish: TableFinish
   setTableFinish: (finish: TableFinish) => void
+  textSize: TextSize
+  setTextSize: (size: TextSize) => void
   packId: PackId
   settings: DeckSettings
   cards: TriviaCardData[]
@@ -45,6 +48,11 @@ export const useAppStore = create<AppState>((set) => ({
   setTableFinish: (tableFinish) => {
     saveTableFinish(tableFinish)
     set({ tableFinish })
+  },
+  textSize: loadTextSize(),
+  setTextSize: (textSize) => {
+    saveTextSize(textSize)
+    set({ textSize })
   },
   includePlayed: true,
   played: new Map(PACKS.map(({ id }) => [id, loadPlayed(id)])),

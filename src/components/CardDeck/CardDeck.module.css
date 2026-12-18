@@ -234,40 +234,50 @@
 
 @media (max-width: 600px) {
   .deckWrapper {
-    display: block;
-    overflow-y: auto;
-    overscroll-behavior: contain;
+    overflow: hidden;
+    align-items: stretch;
   }
 
   .table {
-    --pile-offset: clamp(16px, 100dvh - 540px, 80px);
-    --button-space: max(124px, 106px + env(safe-area-inset-bottom, 0px));
-    --card-width: min(380px, calc(100vw - 32px));
-    /* Leave the exposed 22px of the tray and the 34px gap above the deck. */
-    --card-height: min(500px, 100dvh - 56px - var(--pile-offset) - var(--button-space));
-    min-height: calc(100dvh + 100px);
-    flex-direction: column-reverse;
+    --top-space: max(92px, env(safe-area-inset-top, 12px) + 80px);
+    --bottom-space: max(128px, env(safe-area-inset-bottom, 0px) + 128px);
+    --card-width: min(440px, calc(100vw - 24px));
+    --card-height: calc(100dvh - var(--top-space) - var(--bottom-space));
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
     align-items: center;
-    justify-content: flex-end;
-    gap: 34px;
-    padding: 16px 16px 32px;
+    justify-content: flex-start;
+    gap: 0;
+    padding: var(--top-space) 12px var(--bottom-space);
   }
 
   .deckColumn {
-    position: sticky;
+    position: relative;
     z-index: 1;
-    bottom: var(--button-space);
   }
 
-  .pileButton {
-    left: 0;
-    right: 0;
-    bottom: -24px;
+  .deckColumn[data-lifted] {
+    z-index: 95;
   }
 
   .pile {
-    width: clamp(90px, 28vw, 120px);
-    transform: translateY(calc(-1 * var(--pile-offset)));
+    position: fixed;
+    top: max(10px, env(safe-area-inset-top, 10px));
+    right: max(12px, env(safe-area-inset-right, 12px));
+    width: 48px;
+    height: 54px;
+    aspect-ratio: auto;
+    border-radius: 10px;
+    z-index: 90;
+  }
+
+  .pile[data-lifted] {
+    z-index: 95;
+  }
+
+  .pileButton {
+    inset: -10px;
   }
 
   .hint {

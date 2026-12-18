@@ -173,11 +173,15 @@ export default function CardDeck() {
     const mobile = window.matchMedia('(max-width: 600px)')
     let frame = 0
     const layoutPile = () => {
-      pile.style.aspectRatio = `${stack.clientWidth} / ${stack.clientHeight}`
-      setPileScale(pile.clientWidth / stack.clientWidth)
-      wrapper.scrollTop = mobile.matches
-        ? wrapper.scrollTop + pile.getBoundingClientRect().bottom - wrapper.getBoundingClientRect().top - 22
-        : 0
+      if (mobile.matches) {
+        pile.style.aspectRatio = ''
+      } else {
+        pile.style.aspectRatio = `${stack.clientWidth} / ${stack.clientHeight}`
+      }
+      const scaleX = pile.clientWidth / stack.clientWidth
+      const scaleY = pile.clientHeight / stack.clientHeight
+      setPileScale(Math.min(scaleX, scaleY))
+      wrapper.scrollTop = 0
     }
     const scheduleLayout = () => {
       cancelAnimationFrame(frame)

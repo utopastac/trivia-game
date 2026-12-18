@@ -3,6 +3,7 @@ import { Atom, BookOpen, Check, Clapperboard, Earth, Landmark, Play, RotateCcw, 
 import { DEFAULT_SETTINGS, PACKS, getCardCount, type DeckSettings, type PackId } from '../../data/cards'
 import { CATEGORIES } from '../../data/categories'
 import { TABLE_FINISHES } from '../../data/tables'
+import { TEXT_SIZES } from '../../data/textSize'
 import { useAppStore } from '../../store/useAppStore'
 import MixTrack from './MixTrack'
 import PackPicker from './PackPicker'
@@ -26,6 +27,7 @@ const levels = [
 export default function DeckSettingsDialog({ onClose }: { onClose: () => void }) {
   const {
     settings, packId, startDeck, shufflePending, tableFinish, setTableFinish,
+    textSize, setTextSize,
     played, clearPlayed, includePlayed, timerSeconds, setTimerSeconds,
   } = useAppStore()
   const [draft, setDraft] = useState<DeckSettings>(settings)
@@ -92,6 +94,27 @@ export default function DeckSettingsDialog({ onClose }: { onClose: () => void })
                 onChange={event => setTimerSeconds(event.currentTarget.valueAsNumber)} />
               <strong>{Math.floor(timerSeconds / 60)}:{String(timerSeconds % 60).padStart(2, '0')}</strong>
             </label>
+          </fieldset>
+          <fieldset>
+            <legend>Text size</legend>
+            <div className={styles.textSizes}>
+              {TEXT_SIZES.map(({ id, name, scale }) => (
+                <label key={id} className={styles.textSizeChoice}>
+                  <input
+                    type="radio"
+                    className={controls.radio}
+                    name="text-size"
+                    value={id}
+                    checked={textSize === id}
+                    onChange={() => setTextSize(id)}
+                  />
+                  <span className={styles.textSizeOption}>
+                    <span className={styles.textSizeSample} style={{ fontSize: `${scale * 0.95}rem` }} aria-hidden="true">Aa</span>
+                    <span>{name}</span>
+                  </span>
+                </label>
+              ))}
+            </div>
           </fieldset>
           <fieldset>
             <legend>Table</legend>

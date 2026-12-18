@@ -252,16 +252,16 @@
 .easyBadge.hard   { background: #b91c1c; }
 
 .questionText {
-  font-size: 0.72rem;
+  font-size: calc(0.72rem * var(--card-text-scale, 1));
   color: #1c1917;
-  line-height: 1.2;
+  line-height: 1.25;
 }
 
 .answerText {
-  font-size: 0.78rem;
+  font-size: calc(0.78rem * var(--card-text-scale, 1));
   font-weight: 700;
   color: #1c1917;
-  line-height: 1.2;
+  line-height: 1.25;
 }
 
 .infoButton,
@@ -355,11 +355,11 @@
   }
 
   .questionText {
-    font-size: 0.75rem;
+    font-size: calc(0.75rem * var(--card-text-scale, 1));
   }
 
   .answerText {
-    font-size: 0.8125rem;
+    font-size: calc(0.8125rem * var(--card-text-scale, 1));
   }
 }
 
