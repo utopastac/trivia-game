@@ -1,0 +1,18 @@
+import CardDeck from './components/CardDeck'
+import ControlBar from './components/ControlBar'
+import { useAppStore } from './store/useAppStore'
+import styles from './App.module.css'
+
+function App() {
+  const packId = useAppStore((state) => state.packId)
+  const tableFinish = useAppStore((state) => state.tableFinish)
+
+  return (
+    <div className={styles.container} data-pack={packId} data-table={tableFinish}>
+      <CardDeck />
+      <ControlBar />
+    </div>
+  )
+}
+
+export default App

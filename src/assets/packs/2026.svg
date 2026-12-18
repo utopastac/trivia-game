@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 52" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="burst">
+      <path d="M0-8V-17M5-5L12-12M8 0H17M5 5L12 12M-5 5L-12 12M-8 0H-17M-5-5L-12-12"/>
+      <path d="M-5-11L-6-14M5-11L6-14M11-5L14-6M11 5L14 6M-11 5L-14 6M-11-5L-14-6" stroke-width="2.5"/>
+      <path d="M0-6L1.5-1.5 6 0 1.5 1.5 0 6-1.5 1.5-6 0-1.5-1.5Z" fill="currentColor" stroke="none"/>
+    </g>
+  </defs>
+  <use href="#burst" transform="translate(42 20)"/>
+  <use href="#burst" transform="translate(15 28) scale(.65)"/>
+  <use href="#burst" transform="translate(69 28) scale(.65)"/>
+  <path d="M42 29V48M18 35Q29 37 35 48M66 35Q55 37 49 48"/>
+  <path d="M24 46L21 44M60 46L63 44M17 9V13M15 11H19M67 9V13M65 11H69"/>
+</svg>

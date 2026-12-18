@@ -1,0 +1,30 @@
+{
+  "name": "trivia-game",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "npm run generate-packs",
+    "build": "tsc && vite build",
+    "test": "node --test",
+    "preview": "vite preview",
+    "lint": "eslint src --ext ts,tsx",
+    "generate-cards": "node scripts/generate-cards.mjs",
+    "generate-packs": "node scripts/generate-cards.mjs --all",
+    "check-packs": "npm run generate-packs -- --check"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "lucide-react": "^1.7.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.1",
+    "@types/react-dom": "^19.0.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

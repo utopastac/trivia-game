@@ -1,0 +1,200 @@
+.bar {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+  display: flex;
+  gap: 12px;
+}
+
+.radio {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.radio:disabled {
+  cursor: not-allowed;
+}
+
+.tick {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: var(--tick-size, 20px);
+  height: var(--tick-size, 20px);
+  border: 2px solid var(--pack-foil);
+  border-radius: 50%;
+  background: var(--pack-deep);
+  color: var(--pack-foil);
+  box-shadow: 0 0 0 1px #724814, 0 2px 3px #26190066;
+}
+
+.raised {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 8px var(--button-padding, 28px);
+  overflow: hidden;
+  border: 2px solid var(--pack-edge);
+  border-radius: var(--radius-full);
+  background: var(--pack-face);
+  box-shadow:
+    inset 0 2px 2px #ffffff45,
+    inset 0 -3px 5px #0004,
+    0 1px 0 #fff0a6, 0 5px 0 #956325,
+    0 6px 2px #100d0980, 0 10px 14px #061c1990;
+  color: #fff9df;
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  text-shadow: 0 1px 2px var(--pack-deep);
+  white-space: nowrap;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: translate 170ms ease-out, box-shadow 170ms ease-out;
+}
+
+.raised svg {
+  color: var(--pack-foil);
+  filter: drop-shadow(0 1px 1px var(--pack-deep));
+}
+
+.raised::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border: var(--button-trim, 1px solid) var(--pack-foil);
+  border-radius: inherit;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+[data-pack='2026'] :is(.bar, .deckControls) > .raised {
+  --button-trim: 3px double;
+  border-radius: 12px;
+}
+
+[data-pack='children-7-12'] :is(.bar, .deckControls) > .raised {
+  --button-trim: 1px dashed;
+}
+
+.deckControls {
+  display: contents;
+}
+
+.deckControls > .shuffle {
+  position: fixed;
+  left: 50%;
+  bottom: max(48px, env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+}
+
+.shuffle::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 35%, #fff5cc44, transparent 65%);
+  transform: translateX(-100%);
+}
+
+.raised:focus-visible {
+  outline: 3px solid var(--focus-ring, #fff9df);
+  outline-offset: 6px;
+}
+
+@media (hover: hover) {
+  .radio:enabled:hover + span {
+    filter: brightness(1.1);
+  }
+
+  .raised:hover:enabled {
+    background-color: var(--pack-hover);
+  }
+}
+
+.raised:active:enabled,
+.shuffle:disabled {
+  translate: 0 4px;
+  box-shadow:
+    inset 0 3px 7px #0006,
+    0 1px 0 #956325, 0 3px 5px #061c1977;
+  transition-duration: 65ms;
+}
+
+.raised:disabled {
+  cursor: default;
+}
+
+.raised:disabled:not([aria-busy="true"]) {
+  opacity: 0.6;
+}
+
+.shuffle[aria-busy="true"]::after {
+  animation: glint 800ms ease-in-out both;
+}
+
+@keyframes glint {
+  to { transform: translateX(100%); }
+}
+
+.btn {
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  box-shadow:
+    inset 0 2px 2px #ffffff45, inset 0 -3px 5px #0004,
+    0 1px 0 #fff0a6, 0 4px 0 #956325, 0 6px 7px #061c1980;
+}
+
+.btn[aria-pressed="true"] {
+  background: linear-gradient(155deg, #fff4bd, #f0c165 65%, #c28336);
+  border-color: #ffe499;
+  box-shadow: inset 0 2px 4px #6a3e1a77, 0 2px 0 #956325, 0 4px 5px #061c1980;
+  translate: 0 2px;
+}
+
+.btn[aria-pressed="true"]::before {
+  border-color: #8c5423;
+  opacity: 0.65;
+}
+
+.btn[aria-pressed="true"] svg {
+  color: var(--pack-deep);
+  filter: drop-shadow(0 1px #fff0bc);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .raised,
+  .raised:active:enabled,
+  .btn[aria-pressed="true"],
+  .shuffle:disabled {
+    translate: none;
+    transition: none;
+  }
+
+  .shuffle[aria-busy="true"]::after { animation: none; }
+}
+
+@media (max-width: 600px) {
+  .deckControls > .shuffle {
+    left: min(50%, 100vw - 184px);
+    bottom: max(18px, env(safe-area-inset-bottom, 0px));
+    --button-padding: clamp(12px, 5vw, 28px);
+  }
+
+  .bar {
+    top: max(12px, env(safe-area-inset-top, 12px));
+    left: max(12px, env(safe-area-inset-left, 12px));
+    right: auto;
+  }
+}

@@ -1,0 +1,96 @@
+/* The play surface and each setup swatch paint their own finish. */
+[data-table] {
+  --table-ink: white;
+  --table-text-shadow: 0 0 1px rgb(var(--table-shadow)), 0 1px 3px rgb(var(--table-shadow) / 0.85);
+  --table-texture:
+    repeating-linear-gradient(0deg, transparent 0 2px, rgb(0 0 0 / 0.07) 2px 3px),
+    repeating-linear-gradient(90deg, transparent 0 2px, rgb(0 0 0 / 0.07) 2px 3px),
+    repeating-linear-gradient(135deg, rgb(255 255 255 / 0.015) 0 1px, transparent 1px 6px);
+  --table-lighting: radial-gradient(ellipse 80% 70%, var(--table-centre), var(--table-base) 55%, var(--table-edge));
+  background: var(--table-texture), var(--table-lighting) var(--table-base);
+}
+
+/* A swatch keeps the dialog's focus ring, regardless of the wood or felt inside it. */
+#root > [data-table] {
+  --focus-ring: var(--table-ink);
+}
+
+#root > [data-table='walnut'],
+#root > [data-table='oak'] {
+  --table-lighting: radial-gradient(ellipse,
+    var(--table-centre), var(--table-base) 55%, var(--table-edge) 73%, rgb(var(--table-shadow)) 120%);
+}
+
+:root,
+[data-table='green'] {
+  --table-centre: #5db87e;
+  --table-base: #3a8a5a;
+  --table-edge: #2d6e48;
+  --table-shadow: 3 37 25;
+  --table-rim: 197 255 208;
+}
+
+[data-table='burgundy'] {
+  --table-centre: #993751;
+  --table-base: #76203b;
+  --table-edge: #4c1126;
+  --table-shadow: 38 3 14;
+  --table-rim: 255 182 192;
+}
+
+[data-table='navy'] {
+  --table-centre: #34527d;
+  --table-base: #1c3459;
+  --table-edge: #0e1d36;
+  --table-shadow: 2 10 29;
+  --table-rim: 171 207 251;
+}
+
+[data-table='charcoal'] {
+  --table-centre: #565a61;
+  --table-base: #393c43;
+  --table-edge: #23262c;
+  --table-shadow: 6 8 12;
+  --table-rim: 210 214 223;
+}
+
+[data-table='walnut'],
+[data-table='oak'] {
+  /* Stitched noise tiles: fine fibres and wider growth bands with different repeat lengths. */
+  --table-texture:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='409' height='173'%3E%3Cfilter id='fibres' x='0' y='0' width='1' height='1' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .29' numOctaves='2' seed='13' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 .65'/%3E%3C/filter%3E%3Cpath d='M0 0H409V173H0Z' filter='url(%23fibres)'/%3E%3C/svg%3E") center,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 768 320' preserveAspectRatio='none'%3E%3Cfilter id='growth' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.0039 .025' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0 -1'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='table' tableValues='.04 .1 .22 .01 .05 .02 .14 .04 0 .05 .28 .12 .02 .04 .16 .03'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Cpath d='M0 0H768V320H0Z' filter='url(%23growth)'/%3E%3C/svg%3E") center / var(--table-grain-size);
+  background-blend-mode: soft-light, soft-light, normal;
+}
+
+[data-table='walnut'] {
+  --table-centre: #875437;
+  --table-base: #683d29;
+  --table-edge: #48281a;
+  --table-grain-size: 768px 320px;
+  --table-shadow: 38 15 6;
+  --table-rim: 249 193 136;
+  --tray-wood-light: #a8754d;
+  --tray-wood-dark: #3d261b;
+  --tray-felt-centre: #236a4b;
+  --tray-felt-base: #174b37;
+  --tray-felt-edge: #0e3327;
+  --tray-felt-thread: rgb(5 26 20 / 0.3);
+}
+
+[data-table='oak'] {
+  --table-centre: #efd09b;
+  --table-base: #ddb47c;
+  --table-edge: #c59762;
+  --table-grain-size: 880px 192px;
+  --table-shadow: 83 43 14;
+  --table-rim: 255 245 208;
+  --table-ink: #2b1709;
+  --table-text-shadow: 0 1px 1px rgb(var(--table-rim) / 0.6);
+  --tray-wood-light: #f0d09a;
+  --tray-wood-dark: #96683b;
+  --tray-felt-centre: #304d75;
+  --tray-felt-base: #1c3455;
+  --tray-felt-edge: #101f37;
+  --tray-felt-thread: rgb(5 13 27 / 0.36);
+}

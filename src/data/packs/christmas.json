@@ -1,0 +1,4305 @@
+[
+  {
+    "id": "card-001",
+    "entries": [
+      {
+        "id": "GEO-001",
+        "category": 0,
+        "question": "Which country is home to the Christmas markets of both Salzburg and Innsbruck?",
+        "answer": "Austria",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-001",
+        "category": 1,
+        "question": "Where are the McCallisters flying for Christmas when they leave Kevin behind in Home Alone?",
+        "answer": "Paris",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-001",
+        "category": 2,
+        "question": "In Luke’s Christmas story, what kind of population count did the Roman emperor Augustus order?",
+        "answer": "A census",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-001",
+        "category": 3,
+        "question": "In *A Christmas Carol*, what bird does Scrooge send to Bob Cratchit’s family on Christmas morning?",
+        "answer": "A turkey",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-001",
+        "category": 4,
+        "question": "Which garden bird on British Christmas cards has a red breast in both males and females?",
+        "answer": "The robin",
+        "difficulty": "easy",
+        "fact": "Young robins are speckled brown and have no red breast.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-001",
+        "category": 5,
+        "question": "Which sport holds its PDC World Championship at London's Alexandra Palace over Christmas and New Year?",
+        "answer": "Darts",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-002",
+    "entries": [
+      {
+        "id": "GEO-002",
+        "category": 0,
+        "question": "In which London square does the Christmas tree sent by the people of Oslo stand?",
+        "answer": "Trafalgar Square",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-002",
+        "category": 1,
+        "question": "Who released “All I Want for Christmas Is You” in 1994?",
+        "answer": "Mariah Carey",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-002",
+        "category": 2,
+        "question": "True or false: Matthew’s account of the Nativity says that exactly three wise men visited Jesus.",
+        "answer": "False. It lists three gifts, not three visitors.",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "ART-002",
+        "category": 3,
+        "question": "True or false: The Finnish name for Father Christmas, Joulupukki, literally means Christmas grandfather.",
+        "answer": "False.",
+        "difficulty": "medium",
+        "fact": "It means Christmas goat.",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-002",
+        "category": 4,
+        "question": "To copy a typical star-shaped snow crystal, how many main arms should you cut into a paper snowflake?",
+        "answer": "Six",
+        "difficulty": "easy",
+        "fact": "The pattern comes from the way water molecules fit together in ice.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-002",
+        "category": 5,
+        "question": "What do volunteers count each Christmas in a wildlife survey first proposed by Frank Chapman in 1900?",
+        "answer": "Birds",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-003",
+    "entries": [
+      {
+        "id": "GEO-003",
+        "category": 0,
+        "question": "What season is it in South Africa when families sit down to Christmas dinner?",
+        "answer": "Summer",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-003",
+        "category": 1,
+        "question": "What is Mr Bean trying to retrieve when he gets the Christmas turkey stuck on his head?",
+        "answer": "His watch",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-003",
+        "category": 2,
+        "question": "The birthplace traditionally given for St Nicholas, the inspiration for Santa Claus, lies in which modern country? A) Finland, B) Turkey, C) Denmark, D) Germany",
+        "answer": "Turkey",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "ART-003",
+        "category": 3,
+        "question": "In Susan Cooper’s *The Dark Is Rising*, which boy discovers his powers on his birthday just before Christmas?",
+        "answer": "Will Stanton",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-003",
+        "category": 4,
+        "question": "What was Apollo 8 orbiting when William Anders took the famous Earthrise photograph on Christmas Eve 1968? A) Earth, B) Mars, C) The Moon, D) Venus",
+        "answer": "The Moon",
+        "difficulty": "easy",
+        "fact": "It was the first time a crew had gone into lunar orbit.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-003",
+        "category": 5,
+        "question": "At which London ground did Chelsea and Aston Villa draw 4–4 on Boxing Day 2007?",
+        "answer": "Stamford Bridge",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-004",
+    "entries": [
+      {
+        "id": "GEO-004",
+        "category": 0,
+        "question": "In which city can you go ice skating beside the Rockefeller Center Christmas tree?",
+        "answer": "New York City",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-004",
+        "category": 1,
+        "question": "In the animated Christmas film Klaus, what is Jesper’s job? A) Carpenter, B) Teacher, C) Postman, D) Ferryman",
+        "answer": "Postman",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-004",
+        "category": 2,
+        "question": "Which ancient Roman December festival featured gift-giving, wreaths and candles long before Christmas?",
+        "answer": "Saturnalia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-004",
+        "category": 3,
+        "question": "What fragile material do the craftspeople of Lauscha in Germany blow into Christmas baubles?",
+        "answer": "Glass",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-004",
+        "category": 4,
+        "question": "Frankincense and myrrh both come from trees. What sticky substance are they made from?",
+        "answer": "Resin",
+        "difficulty": "medium",
+        "fact": "Frankincense comes from Boswellia trees and myrrh from Commiphora trees.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-004",
+        "category": 5,
+        "question": "Which racecourse hosts the Welsh Grand National, usually scheduled for 27 December?",
+        "answer": "Chepstow",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-005",
+    "entries": [
+      {
+        "id": "GEO-005",
+        "category": 0,
+        "question": "Which region of northern Finland is famous for Christmas trips to meet Santa?",
+        "answer": "Lapland",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-005",
+        "category": 1,
+        "question": "Who recorded the bilingual Christmas song “Feliz Navidad” in 1970?",
+        "answer": "José Feliciano",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-005",
+        "category": 2,
+        "question": "The X in ‘Xmas’ comes from the first letter of the word for Christ in which ancient language?",
+        "answer": "Greek",
+        "difficulty": "medium",
+        "fact": "Monks used the letter chi as shorthand for Christ over a thousand years ago.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-005",
+        "category": 3,
+        "question": "In Chris Van Allsburg’s *The Polar Express*, what does the boy receive as the first gift of Christmas? A) A toy train, B) A sleigh bell, C) A pocket watch, D) A silver whistle",
+        "answer": "A sleigh bell",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-005",
+        "category": 4,
+        "question": "What does SAD stand for in the name of the type of depression that often returns in winter?",
+        "answer": "Seasonal affective disorder",
+        "difficulty": "medium",
+        "fact": "One treatment uses a bright lamp to imitate daylight.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-005",
+        "category": 5,
+        "question": "Which winter sport did Jamaica take up for the Olympic adventure that inspired Cool Runnings?",
+        "answer": "Bobsleigh",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-006",
+    "entries": [
+      {
+        "id": "GEO-006",
+        "category": 0,
+        "question": "Which European country is the traditional home of the tall Christmas loaf called panettone?",
+        "answer": "Italy",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-006",
+        "category": 1,
+        "question": "Which drag artist danced with Kai Widdrington to win the 2024 Strictly Come Dancing Christmas special?",
+        "answer": "Tayce",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-006",
+        "category": 2,
+        "question": "What does the Latin root of ‘Advent’, the season leading up to Christmas, mean? A) Light, B) Preparation, C) Waiting, D) Arrival",
+        "answer": "Arrival",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-006",
+        "category": 3,
+        "question": "Who wrote and illustrated the picture books *Father Christmas* and *Father Christmas Goes on Holiday*?",
+        "answer": "Raymond Briggs",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-006",
+        "category": 4,
+        "question": "What does a step-down transformer reduce for a string of Christmas lights? A) Voltage, B) Frequency, C) Resistance, D) Energy consumption",
+        "answer": "Voltage",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-006",
+        "category": 5,
+        "question": "In which Christmas parlour game might you mime a film title one syllable at a time?",
+        "answer": "Charades",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-007",
+    "entries": [
+      {
+        "id": "GEO-007",
+        "category": 0,
+        "question": "Which country gives Santa permission to fly over Dublin, where children may call him Daidí na Nollag?",
+        "answer": "Ireland",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-007",
+        "category": 1,
+        "question": "Who played the green, Christmas-hating Grinch in the 2000 live-action film?",
+        "answer": "Jim Carrey",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-007",
+        "category": 2,
+        "question": "Which Anglo-Saxon historian recorded that the English began their year on Christmas Day?",
+        "answer": "Bede (the Venerable Bede)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-007",
+        "category": 3,
+        "question": "In Terry Pratchett’s festive Discworld novel *Hogfather*, who takes over the job of delivering presents?",
+        "answer": "Death",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-007",
+        "category": 4,
+        "question": "True or false: Snow must settle on the ground for the Met Office to declare a white Christmas in the UK.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "fact": "One officially observed snowflake falling on 25 December is enough.",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-007",
+        "category": 5,
+        "question": "True or false: Chelsea beat Southampton on Boxing Day 1999 without a single English player in their starting line-up.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-008",
+    "entries": [
+      {
+        "id": "GEO-008",
+        "category": 0,
+        "question": "King's College Chapel hosts A Festival of Nine Lessons and Carols on Christmas Eve in which English university city?",
+        "answer": "Cambridge",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-008",
+        "category": 1,
+        "question": "Who joined Elton John on the 2021 duet “Merry Christmas”? A) Ed Sheeran, B) Harry Styles, C) Robbie Williams, D) George Ezra",
+        "answer": "Ed Sheeran",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-008",
+        "category": 2,
+        "question": "Which king of the Franks did Pope Leo III crown emperor in Rome on Christmas Day in 800?",
+        "answer": "Charlemagne",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-008",
+        "category": 3,
+        "question": "Which horned figure joins St Nicholas on his festive rounds in Alpine folklore?",
+        "answer": "Krampus",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-008",
+        "category": 4,
+        "question": "Which fragrant compound in Christmas tree resin comes in alpha and beta forms and takes its name from a conifer?",
+        "answer": "Pinene",
+        "difficulty": "hard",
+        "fact": "Most pine trees contain more of the alpha form.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-008",
+        "category": 5,
+        "question": "What do Icelanders exchange on Christmas Eve in the tradition known as Jólabókaflóð? A) Books, B) Candles, C) Woollen socks, D) Painted stones",
+        "answer": "Books",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-009",
+    "entries": [
+      {
+        "id": "GEO-009",
+        "category": 0,
+        "question": "To which point on the globe does Canada Post say it sends children's letters to Santa?",
+        "answer": "The North Pole",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-009",
+        "category": 1,
+        "question": "Which reindeer travels with Nikolas and his pet mouse in A Boy Called Christmas? A) Comet, B) Blitzen, C) Dasher, D) Prancer",
+        "answer": "Blitzen",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-009",
+        "category": 2,
+        "question": "In which London church did William the Conqueror receive his crown on Christmas Day 1066?",
+        "answer": "Westminster Abbey",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-009",
+        "category": 3,
+        "question": "What kind of classroom pet is the hero of Betty G. Birney’s *Christmas According to Humphrey*? A) A rabbit, B) A hamster, C) A tortoise, D) A guinea pig",
+        "answer": "A hamster",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-009",
+        "category": 4,
+        "question": "Which Christmas dinner vegetable belongs to the same plant family as cabbage? A) Carrot, B) Parsnip, C) Potato, D) Brussels sprout",
+        "answer": "Brussels sprout",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-009",
+        "category": 5,
+        "question": "Which Australian city traditionally hosts the Boxing Day Test?",
+        "answer": "Melbourne",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-010",
+    "entries": [
+      {
+        "id": "GEO-010",
+        "category": 0,
+        "question": "In which UK nation might you hear both the greeting 'Nadolig Llawen' and traditional Plygain carols?",
+        "answer": "Wales",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-010",
+        "category": 1,
+        "question": "True or false: Aled Jones sang “Walking in the Air” on the original soundtrack of the Christmas animation The Snowman.",
+        "answer": "False. Peter Auty sang it.",
+        "difficulty": "medium",
+        "fact": "Aled Jones recorded his version in 1985, three years after the film came out.",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-010",
+        "category": 2,
+        "question": "Which Italian saint arranged a Christmas scene with a manger, an ox and a donkey at Greccio in 1223?",
+        "answer": "St Francis of Assisi",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-010",
+        "category": 3,
+        "question": "Who wrote the poem that became the carol *In the Bleak Midwinter*?",
+        "answer": "Christina Rossetti",
+        "difficulty": "medium",
+        "fact": "It was first published under the title *A Christmas Carol*.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-010",
+        "category": 4,
+        "question": "What astronomical event marks the UK's shortest day, a few days before Christmas?",
+        "answer": "The winter solstice",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-010",
+        "category": 5,
+        "question": "Collectors of Christmas stamps can find the words ‘XMAS 1898’ beneath a map on a stamp from which country?",
+        "answer": "Canada",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-011",
+    "entries": [
+      {
+        "id": "GEO-011",
+        "category": 0,
+        "question": "In the bitter winters of London's past, which river froze hard enough to hold frost fairs around Christmas?",
+        "answer": "The Thames",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-011",
+        "category": 1,
+        "question": "Which rock band released “Christmas Time (Don’t Let the Bells End)” in 2003?",
+        "answer": "The Darkness",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-011",
+        "category": 2,
+        "question": "Which region did the real Wenceslas of Christmas carol fame rule in the tenth century? A) Bohemia, B) Bavaria, C) Burgundy, D) Brittany",
+        "answer": "Bohemia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-011",
+        "category": 3,
+        "question": "In *Harry Potter and the Philosopher’s Stone*, what does Harry receive anonymously for Christmas that once belonged to his father? A) A broomstick, B) A wand, C) A spellbook, D) An invisibility cloak",
+        "answer": "An invisibility cloak",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-011",
+        "category": 4,
+        "question": "Leave a metal spoon in hot mulled apple juice and the handle warms up. What process carries heat along the spoon?",
+        "answer": "Conduction",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-011",
+        "category": 5,
+        "question": "Who skipped Britain's women's curling team to gold at the 2022 Beijing Winter Olympics? A) Rhona Martin, B) Jennifer Dodds, C) Eve Muirhead, D) Vicky Wright",
+        "answer": "Eve Muirhead",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-012",
+    "entries": [
+      {
+        "id": "GEO-012",
+        "category": 0,
+        "question": "Which London park hosts Winter Wonderland with its Christmas markets and fairground rides?",
+        "answer": "Hyde Park",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-012",
+        "category": 1,
+        "question": "Who played Patch, the elf who leaves the North Pole for New York in Santa Claus: The Movie?",
+        "answer": "Dudley Moore",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-012",
+        "category": 2,
+        "question": "What British holiday name do we now give to the feast of St Stephen, the second of the traditional Twelve Days of Christmas?",
+        "answer": "Boxing Day",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-012",
+        "category": 3,
+        "question": "What craft does Jonathan Toomey use to make Nativity figures in Susan Wojciechowski’s Christmas picture book?",
+        "answer": "Woodcarving",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-012",
+        "category": 4,
+        "question": "Which bird of the Scottish mountains turns white in winter apart from its black tail and eye markings? A) Red grouse, B) Ptarmigan, C) Capercaillie, D) Black grouse",
+        "answer": "Ptarmigan",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-012",
+        "category": 5,
+        "question": "Which Pembrokeshire seaside town started its charity Boxing Day Swim in 1970?",
+        "answer": "Tenby",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-013",
+    "entries": [
+      {
+        "id": "GEO-013",
+        "category": 0,
+        "question": "In which country does Seville celebrate the end of the Christmas season with a Three Kings parade?",
+        "answer": "Spain",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-013",
+        "category": 1,
+        "question": "In the 2016 Call the Midwife Christmas special, which country do the midwives visit to help a rural hospital? A) Kenya, B) India, C) Ghana, D) South Africa",
+        "answer": "South Africa",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-013",
+        "category": 2,
+        "question": "When Christmas revellers raised a bowl of wassail, what did their Anglo-Saxon toast wish people? A) A long summer, B) A rich harvest, C) Good health, D) Safe travels",
+        "answer": "Good health",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-013",
+        "category": 3,
+        "question": "What colour are the berries described in the Christmas carol *The Holly and the Ivy*?",
+        "answer": "Red",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-013",
+        "category": 4,
+        "question": "Which device switches the heating on and off to keep a room at a chosen temperature through the winter?",
+        "answer": "A thermostat",
+        "difficulty": "easy",
+        "fact": "Some older models use a strip of two metals that bends as it warms up.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-013",
+        "category": 5,
+        "question": "Which London venue turns its courtyard into an outdoor ice rink, seen in the opening credits of Love Actually? A) Hampton Court Palace, B) Covent Garden, C) Somerset House, D) Kensington Palace",
+        "answer": "Somerset House",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-014",
+    "entries": [
+      {
+        "id": "GEO-014",
+        "category": 0,
+        "question": "In which French city did the London inventor of Christmas crackers see the wrapped sweets that inspired him?",
+        "answer": "Paris",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-014",
+        "category": 1,
+        "question": "Which member of Wham! wrote and produced “Last Christmas”?",
+        "answer": "George Michael",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-014",
+        "category": 2,
+        "question": "What mock title beginning with ‘Lord’ might a student be given to preside over medieval Christmas revels?",
+        "answer": "Lord of Misrule",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-014",
+        "category": 3,
+        "question": "In John Grisham’s *Skipping Christmas*, what do the Kranks plan to do instead of celebrating at home? A) Go skiing, B) Visit a spa, C) Go camping, D) Take a Caribbean cruise",
+        "answer": "Take a Caribbean cruise",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-014",
+        "category": 4,
+        "question": "What is the medical term for a dangerous fall in body temperature below 35°C?",
+        "answer": "Hypothermia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-014",
+        "category": 5,
+        "question": "In which London lake do swimmers compete for the Peter Pan Cup on Christmas Day?",
+        "answer": "The Serpentine",
+        "difficulty": "medium",
+        "fact": "The cup was introduced by Peter Pan's creator, J. M. Barrie.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-015",
+    "entries": [
+      {
+        "id": "GEO-015",
+        "category": 0,
+        "question": "Which English spa city holds a Christmas market in the cobbled streets around its abbey?",
+        "answer": "Bath",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-015",
+        "category": 1,
+        "question": "Which ballet begins on Christmas Eve and features the Sugar Plum Fairy?",
+        "answer": "The Nutcracker",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-015",
+        "category": 2,
+        "question": "Which navigator sailed past the coast near modern Durban on Christmas Day 1497, giving the region the name Natal? A) Bartolomeu Dias, B) Vasco da Gama, C) Ferdinand Magellan, D) Christopher Columbus",
+        "answer": "Vasco da Gama",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-015",
+        "category": 3,
+        "question": "True or false: The character on the Royal Mint’s 2023 *Snowman* Christmas 50p comes from a picture book with no words.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "fact": "The illustrations were made using only coloured pencils.",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-015",
+        "category": 4,
+        "question": "Which two planets appeared so close together on 21 December 2020 that their pairing was nicknamed the ‘Christmas Star’? A) Jupiter and Saturn, B) Venus and Mars, C) Mercury and Venus, D) Mars and Jupiter",
+        "answer": "Jupiter and Saturn",
+        "difficulty": "medium",
+        "fact": "Astronomers call a pairing of these two planets a great conjunction.",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-015",
+        "category": 5,
+        "question": "What carries skiers uphill on open seats suspended from a moving cable?",
+        "answer": "A chairlift",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-016",
+    "entries": [
+      {
+        "id": "GEO-016",
+        "category": 0,
+        "question": "In which country could you buy Christmas stollen at markets in both Cologne and Nuremberg?",
+        "answer": "Germany",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-016",
+        "category": 1,
+        "question": "Tim Burton produced The Nightmare Before Christmas. Who directed it?",
+        "answer": "Henry Selick",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-016",
+        "category": 2,
+        "question": "Which little Christmas pastries once contained chopped lamb alongside dried fruit and spices?",
+        "answer": "Mince pies",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-016",
+        "category": 3,
+        "question": "What does Della sell to pay for her husband’s Christmas present in O. Henry’s *The Gift of the Magi*?",
+        "answer": "Her hair",
+        "difficulty": "medium",
+        "fact": "Jim sells his watch to buy her combs.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-016",
+        "category": 4,
+        "question": "Which gas does yeast release to puff up the dough in a Christmas stollen?",
+        "answer": "Carbon dioxide",
+        "difficulty": "medium",
+        "fact": "The yeast produces alcohol as well as gas during fermentation.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-016",
+        "category": 5,
+        "question": "Which London club put ten goals past Ipswich Town on Boxing Day 1963?",
+        "answer": "Fulham",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-017",
+    "entries": [
+      {
+        "id": "GEO-017",
+        "category": 0,
+        "question": "In the Christmas story, which country does an angel tell Joseph to take Mary and the baby Jesus to for safety?",
+        "answer": "Egypt",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-017",
+        "category": 1,
+        "question": "Which British band released the single “Christmas Lights” in 2010? A) Coldplay, B) Take That, C) Keane, D) Muse",
+        "answer": "Coldplay",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-017",
+        "category": 2,
+        "question": "Which Tudor monarch stopped cathedral schools choosing a ‘boy bishop’ for the Christmas season in 1542? A) Henry VIII, B) Elizabeth I, C) Mary I, D) Edward VI",
+        "answer": "Henry VIII",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-017",
+        "category": 3,
+        "question": "What shape is a traditional Filipino Christmas lantern called a parol?",
+        "answer": "A star",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-017",
+        "category": 4,
+        "question": "In a British winter weather report, what do we call a mixture of falling rain and snow?",
+        "answer": "Sleet",
+        "difficulty": "easy",
+        "fact": "There's no international agreement on exactly what this weather term means.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-017",
+        "category": 5,
+        "question": "The first United Cup for mixed national tennis teams began on 29 December 2022. Which country hosted it? A) Australia, B) Spain, C) New Zealand, D) South Africa",
+        "answer": "Australia",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-018",
+    "entries": [
+      {
+        "id": "GEO-018",
+        "category": 0,
+        "question": "In which South American country does Papai Noel visit both São Paulo and Rio de Janeiro?",
+        "answer": "Brazil",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-018",
+        "category": 1,
+        "question": "Whose Christmas advert featured Judith Kerr’s cat Mog causing chaos in 2015? A) John Lewis, B) Sainsbury’s, C) Marks & Spencer, D) Tesco",
+        "answer": "Sainsbury’s",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-018",
+        "category": 2,
+        "question": "An account of Christmas in Strasbourg in 1605 describes roses hung on fir trees. What were the roses cut from?",
+        "answer": "Coloured paper",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-018",
+        "category": 3,
+        "question": "Who sing Christmas carols outside Mole End in *The Wind in the Willows*? A) Otters, B) Field mice, C) Hedgehogs, D) Rabbits",
+        "answer": "Field mice",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-018",
+        "category": 4,
+        "question": "What sort of mirror does the shiny outside of a round Christmas bauble act like? A) A plane mirror, B) A concave mirror, C) A convex mirror, D) A cylindrical mirror",
+        "answer": "A convex mirror",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-018",
+        "category": 5,
+        "question": "Which Edinburgh club won 7–0 at Tynecastle on New Year's Day 1973?",
+        "answer": "Hibernian (Hibs)",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-019",
+    "entries": [
+      {
+        "id": "GEO-019",
+        "category": 0,
+        "question": "Which city splits its Christmas Winter Wonderland between the castle and City Hall Lawn near Bute Park? A) Belfast, B) Cardiff, C) Newcastle, D) Edinburgh",
+        "answer": "Cardiff",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-019",
+        "category": 1,
+        "question": "Which singer recorded “Underneath the Tree” for her Christmas album Wrapped in Red?",
+        "answer": "Kelly Clarkson",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-019",
+        "category": 2,
+        "question": "By the calendar then used in England, which scientist was born at Woolsthorpe in Lincolnshire on Christmas Day 1642?",
+        "answer": "Isaac Newton",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "ART-019",
+        "category": 3,
+        "question": "Which artist painted twelve angels circling a golden dome above the Christmas scene in *Mystic Nativity*?",
+        "answer": "Sandro Botticelli",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-019",
+        "category": 4,
+        "question": "In a fibre-optic Christmas tree, what optical effect keeps light bouncing along the inside of each strand?",
+        "answer": "Total internal reflection",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-019",
+        "category": 5,
+        "question": "What is the Christmas event in Animal Crossing: New Horizons called? A) Gift Day, B) Star Day, C) Toy Day, D) Snow Day",
+        "answer": "Toy Day",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-020",
+    "entries": [
+      {
+        "id": "GEO-020",
+        "category": 0,
+        "question": "Yachts set off from Sydney on Boxing Day bound for Hobart. On which island do they finish? A) Kangaroo Island, B) South Island, C) New Guinea, D) Tasmania",
+        "answer": "Tasmania",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-020",
+        "category": 1,
+        "question": "In the Christmas comedy Love Actually, which actor plays ageing rock star Billy Mack?",
+        "answer": "Bill Nighy",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-020",
+        "category": 2,
+        "question": "Which language gave English the name ‘Santa Claus’ through the Christmas figure Sinterklaas? A) Norwegian, B) German, C) Dutch, D) Swedish",
+        "answer": "Dutch",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-020",
+        "category": 3,
+        "question": "The sleuths in *The Christmas Clue* are Anthony and Elva Pratt. Which board game did the real couple invent? A) Cluedo, B) Scrabble, C) Monopoly, D) Guess Who?",
+        "answer": "Cluedo",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-020",
+        "category": 4,
+        "question": "On a holly tree, which flowers can develop into the red berries used in Christmas wreaths?",
+        "answer": "Female flowers",
+        "difficulty": "medium",
+        "fact": "Common holly normally bears male and female flowers on separate trees.",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-020",
+        "category": 5,
+        "question": "Which racecourse traditionally stages the King George VI Chase on Boxing Day?",
+        "answer": "Kempton Park",
+        "difficulty": "medium",
+        "fact": "Kauto Star won the race five times.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-021",
+    "entries": [
+      {
+        "id": "GEO-021",
+        "category": 0,
+        "question": "Which Scottish city is famous for its Hogmanay torchlight procession in the days after Christmas? A) Glasgow, B) Dundee, C) Edinburgh, D) Aberdeen",
+        "answer": "Edinburgh",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-021",
+        "category": 1,
+        "question": "Who released the dance-pop single “DJ Play a Christmas Song” in 2023?",
+        "answer": "Cher",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-021",
+        "category": 2,
+        "question": "Which company employed Captain William Mynors when he sighted and named Christmas Island on Christmas Day 1643? A) The Muscovy Company, B) The Levant Company, C) The Dutch East India Company, D) The British East India Company",
+        "answer": "The British East India Company",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "ART-021",
+        "category": 3,
+        "question": "What lights up the wreath worn on the head of the girl playing St Lucia in Swedish Advent processions?",
+        "answer": "Candles",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-021",
+        "category": 4,
+        "question": "Which white-berried Christmas plant grows in round clumps high in the branches of apple trees?",
+        "answer": "Mistletoe",
+        "difficulty": "easy",
+        "fact": "This partly parasitic plant also grows on lime and poplar trees.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-021",
+        "category": 5,
+        "question": "What kind of heated room do Finnish families traditionally visit to bathe before their Christmas festivities?",
+        "answer": "A sauna",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-022",
+    "entries": [
+      {
+        "id": "GEO-022",
+        "category": 0,
+        "question": "The December fair in Marseille sells figures for Nativity scenes. In which country is it held? A) France, B) Belgium, C) Switzerland, D) Luxembourg",
+        "answer": "France",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-022",
+        "category": 1,
+        "question": "Which actor plays several roles, including the train conductor, in the Christmas film The Polar Express?",
+        "answer": "Tom Hanks",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-022",
+        "category": 2,
+        "question": "Which religious group associated with Oliver Cromwell opposed public Christmas festivities in 17th-century England?",
+        "answer": "The Puritans",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-022",
+        "category": 3,
+        "question": "What sort of celestial being holds the star in Edward Burne-Jones’s Christmas painting *The Star of Bethlehem*?",
+        "answer": "An angel",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-022",
+        "category": 4,
+        "question": "When you come in from the snow, what process turns water vapour into tiny droplets on your cold glasses?",
+        "answer": "Condensation",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-022",
+        "category": 5,
+        "question": "In Kirkwall's traditional Christmas ball game, which side plays against the Uppies? A) The Lowers, B) The Outsiders, C) The Downers, D) The Doonies",
+        "answer": "The Doonies",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-023",
+    "entries": [
+      {
+        "id": "GEO-023",
+        "category": 0,
+        "question": "Which English city hosts the Frankfurt Christmas Market in Victoria Square and New Street? A) Birmingham, B) Liverpool, C) Leeds, D) Nottingham",
+        "answer": "Birmingham",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-023",
+        "category": 1,
+        "question": "In the BBC sitcom Ghosts, which pantomime do the ghosts put on as a Christmas present for Alison? A) Aladdin, B) Sleeping Beauty, C) Cinderella, D) Jack and the Beanstalk",
+        "answer": "Cinderella",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-023",
+        "category": 2,
+        "question": "True or false: the Christmas sweets known as sugar plums in the 17th century were made by preserving whole plums.",
+        "answer": "False. Confectioners coated seeds or nuts in sugar.",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "ART-023",
+        "category": 3,
+        "question": "Which Agatha Christie detective investigates a Christmas Eve mystery at the Lee family reunion?",
+        "answer": "Hercule Poirot",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-023",
+        "category": 4,
+        "question": "Which home heating system can draw warmth from outdoor air and transfer it indoors on a cold winter's day? A) An electric fan heater, B) A gas boiler, C) A storage heater, D) A heat pump",
+        "answer": "A heat pump",
+        "difficulty": "medium",
+        "fact": "The same basic technology can keep the inside of a fridge cold.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-023",
+        "category": 5,
+        "question": "What is the name of the bingo-like game from Naples that Italian families play at Christmas?",
+        "answer": "Tombola",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-024",
+    "entries": [
+      {
+        "id": "GEO-024",
+        "category": 0,
+        "question": "On which large island off Africa's east coast are fresh lychees a special Christmas treat? A) Sri Lanka, B) Mauritius, C) Madagascar, D) Zanzibar",
+        "answer": "Madagascar",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-024",
+        "category": 1,
+        "question": "What do Kate Winslet’s Iris and Cameron Diaz’s Amanda swap for Christmas in The Holiday?",
+        "answer": "Their homes",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-024",
+        "category": 2,
+        "question": "Which Christmas tradition, recorded under its two-word name in 1686, involved burning a piece of wood over the festive season?",
+        "answer": "The Yule log",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-024",
+        "category": 3,
+        "question": "What are the three generations of Henry Cole’s family doing in the centre of the first printed Christmas card? A) Raising a toast, B) Singing carols, C) Wrapping presents, D) Decorating a tree",
+        "answer": "Raising a toast",
+        "difficulty": "medium",
+        "fact": "John Callcott Horsley drew the design in 1843.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-024",
+        "category": 4,
+        "question": "Which setting agent in a traditional trifle jelly is made from animal skins, tendons and bones?",
+        "answer": "Gelatine",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-024",
+        "category": 5,
+        "question": "Who scored a Boxing Day hat-trick for Tottenham against Southampton at Wembley in 2017?",
+        "answer": "Harry Kane",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-025",
+    "entries": [
+      {
+        "id": "GEO-025",
+        "category": 0,
+        "question": "In which country do the red flowers of the pōhutukawa appear on Christmas cards and on trees across the North Island? A) Canada, B) New Zealand, C) Australia, D) South Africa",
+        "answer": "New Zealand",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-025",
+        "category": 1,
+        "question": "Whose 2013 album Christmas, with Love includes the single “One More Sleep”?",
+        "answer": "Leona Lewis",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-025",
+        "category": 2,
+        "question": "What did children receive tied with a red ribbon at a Christmas service in Germany in 1747 that inspired the Christingle? A) An orange, B) A candle, C) A wooden star, D) A sprig of holly",
+        "answer": "A candle",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-025",
+        "category": 3,
+        "question": "What does Italy’s Christmas gift-bringer La Befana ride through the air on the eve of Epiphany?",
+        "answer": "A broomstick",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-025",
+        "category": 4,
+        "question": "The Cold Moon and the Moon Before Yule are traditional names for which phase of the Moon in December?",
+        "answer": "Full Moon",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-025",
+        "category": 5,
+        "question": "In which winter sport did Eddie ‘the Eagle’ Edwards finish last in both individual events at Calgary in 1988?",
+        "answer": "Ski jumping",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-026",
+    "entries": [
+      {
+        "id": "GEO-026",
+        "category": 0,
+        "question": "In which country would you line the streets of Toronto for its Santa Claus Parade? A) Australia, B) Ireland, C) The United States, D) Canada",
+        "answer": "Canada",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-026",
+        "category": 1,
+        "question": "Who narrated the BBC adaptation of The Gruffalo that first aired on Christmas Day 2009?",
+        "answer": "Helena Bonham Carter",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-026",
+        "category": 2,
+        "question": "Which country gave British Christmas pantomime its 16th-century theatrical ancestor, commedia dell’arte?",
+        "answer": "Italy",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-026",
+        "category": 3,
+        "question": "In *Little Women*, which meal do the March sisters give away on Christmas Day?",
+        "answer": "Breakfast",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-026",
+        "category": 4,
+        "question": "Which cold-weather condition involves the skin itself freezing, often on the fingers or toes? A) Chilblains, B) Frostbite, C) Hypothermia, D) Windburn",
+        "answer": "Frostbite",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-026",
+        "category": 5,
+        "question": "What do Catalan children traditionally use to keep their Tió de Nadal warm after feeding it? A) A scarf, B) A blanket, C) A hot-water bottle, D) A pair of mittens",
+        "answer": "A blanket",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-027",
+    "entries": [
+      {
+        "id": "GEO-027",
+        "category": 0,
+        "question": "True or false: in the far north of Greenland, Christmas Day can pass without the sun rising.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-027",
+        "category": 1,
+        "question": "What does Eddie Murphy’s character hope to win a prize for in Candy Cane Lane? A) A gingerbread house, B) A Christmas jumper, C) A snow sculpture, D) His home’s Christmas decorations",
+        "answer": "His home’s Christmas decorations",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-027",
+        "category": 2,
+        "question": "In an old English Christmas custom, a berry was removed from which plant for each kiss shared beneath it?",
+        "answer": "Mistletoe",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-027",
+        "category": 3,
+        "question": "In Geertgen tot Sint Jans’s Christmas painting *The Nativity at Night*, which animal peers out of the stable’s shadows beside the ox?",
+        "answer": "A donkey",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-027",
+        "category": 4,
+        "question": "What term describes winter raindrops that are still liquid even though their temperature has fallen below 0°C?",
+        "answer": "Supercooled",
+        "difficulty": "medium",
+        "fact": "They can freeze almost instantly when they hit a cold path or tree.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-027",
+        "category": 5,
+        "question": "Which Australian leg-spinner bowled Andrew Strauss for his 700th Test wicket on Boxing Day 2006?",
+        "answer": "Shane Warne",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-028",
+    "entries": [
+      {
+        "id": "GEO-028",
+        "category": 0,
+        "question": "True or false: in Dutch tradition, Sinterklaas travels to the Netherlands from the North Pole.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "fact": "He arrives from Spain.",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-028",
+        "category": 1,
+        "question": "Which band recorded the original “I Wish It Could Be Christmas Everyday” in 1973?",
+        "answer": "Wizzard",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-028",
+        "category": 2,
+        "question": "Which Christmas song counting up an ever-growing list of presents appeared in the children’s book Mirth Without Mischief around 1780?",
+        "answer": "The Twelve Days of Christmas",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-028",
+        "category": 3,
+        "question": "Which member of McFly wrote *The Christmasaurus*, about a boy named William Trundle?",
+        "answer": "Tom Fletcher",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-028",
+        "category": 4,
+        "question": "Which meteor shower peaks in mid-December as Earth passes through debris left by the asteroid 3200 Phaethon?",
+        "answer": "The Geminids",
+        "difficulty": "hard",
+        "fact": "Most meteor showers come from debris left by comets.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-028",
+        "category": 5,
+        "question": "In a German-American Christmas treasure hunt, what sort of preserved food does the ornament hidden on the tree resemble?",
+        "answer": "A pickle (gherkin)",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-029",
+    "entries": [
+      {
+        "id": "GEO-029",
+        "category": 0,
+        "question": "In which ocean is Australia's Christmas Island, famous for its mass migration of red crabs?",
+        "answer": "The Indian Ocean",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-029",
+        "category": 1,
+        "question": "True or false: Brenda Lee was only 13 when she recorded “Rockin’ Around the Christmas Tree”.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-029",
+        "category": 2,
+        "question": "A prayer in which English worship book of 1549 gave Christmas pudding makers the name ‘Stir-up Sunday’?",
+        "answer": "The Book of Common Prayer",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-029",
+        "category": 3,
+        "question": "In traditional Christmas stories, which part of a house doubles as Father Christmas’s entrance from the roof?",
+        "answer": "The chimney",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-029",
+        "category": 4,
+        "question": "What feature of ordinary double glazing helps keep a house warm in winter? A) A sealed gap between panes, B) A layer of flowing water, C) A metal sheet between panes, D) A vent to the outside air",
+        "answer": "A sealed gap between panes",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-029",
+        "category": 5,
+        "question": "Which Senegalese city was the destination for the inaugural rally that left Paris on Boxing Day 1978?",
+        "answer": "Dakar",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-030",
+    "entries": [
+      {
+        "id": "GEO-030",
+        "category": 0,
+        "question": "In which Scandinavian capital can you see the Christmas lights at Tivoli Gardens?",
+        "answer": "Copenhagen",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-030",
+        "category": 1,
+        "question": "Who voices Santa in the 2024 animated film That Christmas?",
+        "answer": "Brian Cox",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-030",
+        "category": 2,
+        "question": "Before the railways, what did drovers put on turkeys’ feet to protect them on the long walk to London’s Christmas markets? A) Beeswax, B) Lanolin, C) Clay, D) Tar",
+        "answer": "Tar",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-030",
+        "category": 3,
+        "question": "In Icelandic folklore, what must you receive for Christmas to keep the Yule Cat at bay?",
+        "answer": "New clothes",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-030",
+        "category": 4,
+        "question": "What part of a tree curls into the cinnamon sticks used in mulled drinks?",
+        "answer": "The inner bark (accept bark)",
+        "difficulty": "easy",
+        "fact": "The dried curls are known as quills.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-030",
+        "category": 5,
+        "question": "In the Japanese New Year game of hanetsuki, what do players hit with decorated wooden paddles? A) A rubber ball, B) A wooden disc, C) A shuttlecock, D) A beanbag",
+        "answer": "A shuttlecock",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-031",
+    "entries": [
+      {
+        "id": "GEO-031",
+        "category": 0,
+        "question": "St Nicholas, the inspiration for Santa Claus, was Bishop of Myra. In which modern country is Myra?",
+        "answer": "Turkey (Türkiye)",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-031",
+        "category": 1,
+        "question": "Which crime-fighting duo do Del Boy and Rodney dress up as in the Only Fools and Horses Christmas special “Heroes and Villains”?",
+        "answer": "Batman and Robin",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-031",
+        "category": 2,
+        "question": "Which Shakespeare comedy, written around 1601, takes its title from the last evening of the traditional Christmas festivities?",
+        "answer": "Twelfth Night",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-031",
+        "category": 3,
+        "question": "In Matt Haig’s *A Boy Called Christmas*, who will young Nikolas grow up to be?",
+        "answer": "Father Christmas",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-031",
+        "category": 4,
+        "question": "Which gas in our atmosphere produces the green glow in the northern lights above Lapland?",
+        "answer": "Oxygen",
+        "difficulty": "medium",
+        "fact": "Higher up, the same gas can produce red light.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-031",
+        "category": 5,
+        "question": "True or false: at the 2018 Winter Olympics Ester Ledecká won gold on both skis and a snowboard.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-032",
+    "entries": [
+      {
+        "id": "GEO-032",
+        "category": 0,
+        "question": "Which river reflects the lights on Dublin's Millennium Bridge during the Christmas season?",
+        "answer": "The Liffey",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-032",
+        "category": 1,
+        "question": "In the Christmas classic It’s a Wonderful Life, what is the first name of the angel sent to help George Bailey?",
+        "answer": "Clarence",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-032",
+        "category": 2,
+        "question": "Which precious metal was cut into thin strips to make early Christmas tinsel in Germany?",
+        "answer": "Silver",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-032",
+        "category": 3,
+        "question": "Which German city’s Christkindlesmarkt fills the Hauptmarkt, the central square of its old town, during Advent? A) Berlin, B) Cologne, C) Hamburg, D) Nuremberg",
+        "answer": "Nuremberg",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-032",
+        "category": 4,
+        "question": "A tiny amount of a compound called a fulminate makes a traditional Christmas cracker snap. Which metal does it contain? A) Zinc, B) Copper, C) Silver, D) Iron",
+        "answer": "Silver",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-032",
+        "category": 5,
+        "question": "What picture do blindfolded players try to assemble in the Japanese New Year game of fukuwarai?",
+        "answer": "A face",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-033",
+    "entries": [
+      {
+        "id": "GEO-033",
+        "category": 0,
+        "question": "Which region of Spain is home to Tió de Nadal, the Christmas log with a smiling face and two legs?",
+        "answer": "Catalonia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-033",
+        "category": 1,
+        "question": "Which country singer duets with Michael Bublé on “White Christmas” on his 2011 Christmas album?",
+        "answer": "Shania Twain",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-033",
+        "category": 2,
+        "question": "Before the familiar red stripes appeared, what colour were the 19th-century sugar sticks that became Christmas candy canes? A) White, B) Green, C) Pink, D) Yellow",
+        "answer": "White",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-033",
+        "category": 3,
+        "question": "Which city completes the title *The Tailor of…* in the Christmas tale about mice who finish a waistcoat?",
+        "answer": "Gloucester",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-033",
+        "category": 4,
+        "question": "In an emperor penguin family, which parent keeps the egg warm through the Antarctic winter?",
+        "answer": "The father",
+        "difficulty": "easy",
+        "fact": "He goes without food for about nine weeks while incubating the egg.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-033",
+        "category": 5,
+        "question": "Who scored Manchester United's 82nd-minute winner against Aston Villa on Boxing Day 2023?",
+        "answer": "Rasmus Højlund",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-034",
+    "entries": [
+      {
+        "id": "GEO-034",
+        "category": 0,
+        "question": "In Venezuela's capital, people have roller-skated to church before Christmas. What's the city called?",
+        "answer": "Caracas",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-034",
+        "category": 1,
+        "question": "Which theatre hosted the 2017 world première of the Christmas show Nativity! The Musical? A) Sheffield Crucible, B) Birmingham Repertory Theatre, C) Bristol Old Vic, D) Manchester Palace Theatre",
+        "answer": "Birmingham Repertory Theatre",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-034",
+        "category": 2,
+        "question": "In which lessons did pupils at a 19th-century German boarding school make the many-pointed Moravian Christmas stars? A) Astronomy, B) Scripture, C) Geometry, D) Geography",
+        "answer": "Geometry",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-034",
+        "category": 3,
+        "question": "Which Italian region provided the landscape for Piero della Francesca’s painting of the Christmas story, *The Nativity*? A) Sicily, B) Lombardy, C) Tuscany, D) Veneto",
+        "answer": "Tuscany",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-034",
+        "category": 4,
+        "question": "What two-word name do we give the thin, transparent glaze that can be so hard to spot on a dark winter road?",
+        "answer": "Black ice",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-034",
+        "category": 5,
+        "question": "Who beat Ted Evetts just before Christmas 2019 to become the first woman to win a match at the PDC World Championship?",
+        "answer": "Fallon Sherrock",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-035",
+    "entries": [
+      {
+        "id": "GEO-035",
+        "category": 0,
+        "question": "Which named line of latitude can you step across at Santa Claus Village in Rovaniemi?",
+        "answer": "The Arctic Circle",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-035",
+        "category": 1,
+        "question": "Who plays Santa opposite the mischievous Pierce children in The Christmas Chronicles? A) Tim Allen, B) John Goodman, C) Jeff Bridges, D) Kurt Russell",
+        "answer": "Kurt Russell",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-035",
+        "category": 2,
+        "question": "Which stringed instrument accompanied the first performance of ‘Silent Night’ on Christmas Eve 1818?",
+        "answer": "Guitar",
+        "difficulty": "medium",
+        "fact": "Franz Gruber arranged the carol for organ several years later.",
+        "tricksy": true
+      },
+      {
+        "id": "ART-035",
+        "category": 3,
+        "question": "In Christmas folklore, which little helpers make toys in Santa’s workshop and look after his reindeer?",
+        "answer": "Elves",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-035",
+        "category": 4,
+        "question": "Which seeds are ground up to make the traditional marzipan layer under the icing on a Christmas cake? A) Pistachios, B) Walnuts, C) Hazelnuts, D) Almonds",
+        "answer": "Almonds",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-035",
+        "category": 5,
+        "question": "Which Brazilian scored twice for Liverpool in their 4–0 Boxing Day win at Leicester in 2019?",
+        "answer": "Roberto Firmino",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-036",
+    "entries": [
+      {
+        "id": "GEO-036",
+        "category": 0,
+        "question": "Which city in Alsace calls itself the 'Christmas Capital' and has a district called Little France?",
+        "answer": "Strasbourg",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-036",
+        "category": 1,
+        "question": "In Wallace & Gromit’s Christmas Day adventure Vengeance Most Fowl, what sort of garden ornament is Norbot?",
+        "answer": "A garden gnome",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-036",
+        "category": 2,
+        "question": "Which queen had a yew tree set up for a children’s Christmas party at Windsor in 1800?",
+        "answer": "Queen Charlotte",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "ART-036",
+        "category": 3,
+        "question": "Who wrote the 1927 Christmas poem *Journey of the Magi*?",
+        "answer": "T. S. Eliot",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-036",
+        "category": 4,
+        "question": "True or false: You can catch the ‘winter vomiting bug’ in the middle of summer.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "fact": "Norovirus can spread at any time of year.",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-036",
+        "category": 5,
+        "question": "In which country can you spend a winter night at the Icehotel in Jukkasjärvi, built with ice from the River Torne? A) Norway, B) Sweden, C) Finland, D) Iceland",
+        "answer": "Sweden",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-037",
+    "entries": [
+      {
+        "id": "GEO-037",
+        "category": 0,
+        "question": "On which South Atlantic island group do people sing Christmas Eve carols under a whalebone arch in Stanley?",
+        "answer": "The Falkland Islands",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-037",
+        "category": 1,
+        "question": "Which pop star released “Santa Tell Me” in 2014? A) Ariana Grande, B) Katy Perry, C) Rihanna, D) Selena Gomez",
+        "answer": "Ariana Grande",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-037",
+        "category": 2,
+        "question": "Which Victorian author helped shape Britain’s image of a snowy Christmas with his 1843 story about Ebenezer Scrooge?",
+        "answer": "Charles Dickens",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-037",
+        "category": 3,
+        "question": "Which dish is traditionally left out at Christmas for a Scandinavian household spirit called a nisse? A) Bread pudding, B) Cabbage soup, C) Porridge, D) Stewed apples",
+        "answer": "Porridge",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-037",
+        "category": 4,
+        "question": "What scientific term measures how much incoming light a surface reflects, scoring high for fresh snow and low for tarmac?",
+        "answer": "Albedo",
+        "difficulty": "hard",
+        "fact": "The word comes from the Latin for ‘white’.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-037",
+        "category": 5,
+        "question": "What is the name of the winter sport in which a horse pulls a skier over snow?",
+        "answer": "Skijoring",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-038",
+    "entries": [
+      {
+        "id": "GEO-038",
+        "category": 0,
+        "question": "The bridges over the Han River light up for Christmas in which East Asian capital?",
+        "answer": "Seoul",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-038",
+        "category": 1,
+        "question": "The cast of which Channel 4 drama entered the tent for The Great Christmas Bake Off in 2021? A) Skins, B) Hollyoaks, C) It’s a Sin, D) Ackley Bridge",
+        "answer": "It’s a Sin",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-038",
+        "category": 2,
+        "question": "Which Christmas table accessories did London confectioner Tom Smith develop after seeing sweets wrapped in paper in Paris?",
+        "answer": "Christmas crackers",
+        "difficulty": "easy",
+        "fact": "In 1861 Smith marketed a range called ‘Bangs of Expectation’.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-038",
+        "category": 3,
+        "question": "Which P. D. James detective features in two of the festive tales in *The Mistletoe Murder and Other Stories*?",
+        "answer": "Adam Dalgliesh",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-038",
+        "category": 4,
+        "question": "When stocking the fridge for Christmas, what's the highest temperature the UK's Food Standards Agency recommends setting it to? A) 2°C, B) 5°C, C) 8°C, D) 10°C",
+        "answer": "5°C",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-038",
+        "category": 5,
+        "question": "When Christmas mummers visit a home in Newfoundland, what must the hosts guess before offering refreshments? A) Which carol they will sing, B) What is in their bag, C) Which house they visited last, D) Who the visitors are",
+        "answer": "Who the visitors are",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-039",
+    "entries": [
+      {
+        "id": "GEO-039",
+        "category": 0,
+        "question": "In which square does the Vatican display its Christmas tree alongside a Nativity scene?",
+        "answer": "St Peter's Square",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-039",
+        "category": 1,
+        "question": "In the Christmas animation Robin Robin, what kind of animals bring up the little bird?",
+        "answer": "Mice",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-039",
+        "category": 2,
+        "question": "From which country did diplomat Joel Poinsett send the red and green Christmas plants named after him to the US in 1828?",
+        "answer": "Mexico",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-039",
+        "category": 3,
+        "question": "According to the Christmas legend in Thomas Hardy’s poem *The Oxen*, what do the farm animals do at midnight? A) Speak, B) Kneel, C) Dance, D) Sing",
+        "answer": "Kneel",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-039",
+        "category": 4,
+        "question": "A snowman can shrink on a dry, freezing day without leaving a puddle. What's the change from ice straight to water vapour called?",
+        "answer": "Sublimation",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-039",
+        "category": 5,
+        "question": "Whose tally of 86 Alpine skiing World Cup wins did Mikaela Shiffrin pass in March 2023?",
+        "answer": "Ingemar Stenmark",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-040",
+    "entries": [
+      {
+        "id": "GEO-040",
+        "category": 0,
+        "question": "In which Southeast Asian island country do star-shaped lanterns called parols light up the Christmas season?",
+        "answer": "The Philippines",
+        "difficulty": "medium",
+        "fact": "Shops can start playing Christmas carols as early as September.",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-040",
+        "category": 1,
+        "question": "Which glam rock band released “Merry Xmas Everybody” in 1973?",
+        "answer": "Slade",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-040",
+        "category": 2,
+        "question": "In which Scottish city did a clockmaker’s shop host Father Christmas in a forest of Christmas trees in 1859?",
+        "answer": "Edinburgh",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-040",
+        "category": 3,
+        "question": "In which imaginary land does the White Witch’s magic keep Father Christmas away until the Pevensie children arrive?",
+        "answer": "Narnia",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-040",
+        "category": 4,
+        "question": "Which crested winter visitor with a black eye mask and yellow-tipped tail sometimes feeds on berries in British supermarket car parks?",
+        "answer": "Waxwing (accept Bohemian waxwing)",
+        "difficulty": "medium",
+        "fact": "The numbers arriving in Britain vary with the weather and berry supplies in continental Europe.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-040",
+        "category": 5,
+        "question": "What shape is the tissue-paper hat traditionally found in a British Christmas cracker?",
+        "answer": "A crown",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-041",
+    "entries": [
+      {
+        "id": "GEO-041",
+        "category": 0,
+        "question": "Which European capital hosts its Christkindlmarkt on the Rathausplatz in front of the city hall?",
+        "answer": "Vienna",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-041",
+        "category": 1,
+        "question": "Who plays Jeronicus, the toymaker whose granddaughter gives him new hope in Jingle Jangle: A Christmas Journey?",
+        "answer": "Forest Whitaker",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-041",
+        "category": 2,
+        "question": "Joseph Grimaldi’s success in Mother Goose at Covent Garden in 1806 helped which comic role displace Harlequin as the star of Christmas pantomime?",
+        "answer": "The clown",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-041",
+        "category": 3,
+        "question": "Which street artist painted a boy catching what looks like snow on a Port Talbot garage just before Christmas 2018?",
+        "answer": "Banksy",
+        "difficulty": "medium",
+        "fact": "Look round the corner and the flakes turn out to be ash from a burning bin.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-041",
+        "category": 4,
+        "question": "Which creamy-white root vegetable often roasted at Christmas belongs to the carrot family?",
+        "answer": "Parsnip",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-041",
+        "category": 5,
+        "question": "Which England opener made an unbeaten 244 in the Boxing Day Test of 2017?",
+        "answer": "Alastair Cook",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-042",
+    "entries": [
+      {
+        "id": "GEO-042",
+        "category": 0,
+        "question": "In which North Atlantic island country do the thirteen Yule Lads come down from the mountains before Christmas?",
+        "answer": "Iceland",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-042",
+        "category": 1,
+        "question": "Which pop star released “Christmas Tree Farm” in 2019?",
+        "answer": "Taylor Swift",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-042",
+        "category": 2,
+        "question": "Which founding director of the Victoria and Albert Museum commissioned a thousand Christmas cards in 1843?",
+        "answer": "Sir Henry Cole",
+        "difficulty": "hard",
+        "fact": "The artist, John Callcott Horsley, drew a tiny self-portrait instead of signing the card he gave Cole.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-042",
+        "category": 3,
+        "question": "The Christmas cribs called szopki use models of which Polish city’s historic buildings as their backdrop?",
+        "answer": "Kraków",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-042",
+        "category": 4,
+        "question": "At which of Earth's two poles could you see the Sun at midnight on Christmas Eve?",
+        "answer": "The South Pole",
+        "difficulty": "easy",
+        "fact": "In December, the North Pole points away from the Sun.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-042",
+        "category": 5,
+        "question": "What item of clothing got Magnus Carlsen fined at the World Rapid Chess Championship that began on Boxing Day 2024? A) Trainers, B) A baseball cap, C) A hoodie, D) Jeans",
+        "answer": "Jeans",
+        "difficulty": "medium",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-043",
+    "entries": [
+      {
+        "id": "GEO-043",
+        "category": 0,
+        "question": "In which North American country did the Aztecs use the Christmas poinsettia to make purple dye?",
+        "answer": "Mexico",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-043",
+        "category": 1,
+        "question": "In The Vicar of Dibley, how many invitations to Christmas dinner does Geraldine accept because she can’t bear to say no?",
+        "answer": "Four",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-043",
+        "category": 2,
+        "question": "Which cathedral city hosted Bishop Edward Benson’s Christmas service of Nine Lessons and Carols in 1880? A) Canterbury, B) York, C) Salisbury, D) Truro",
+        "answer": "Truro",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-043",
+        "category": 3,
+        "question": "In the Dr Seuss book, what kind of animal pulls the Grinch’s sleigh on Christmas Eve? A) A reindeer, B) A donkey, C) A dog, D) A goat",
+        "answer": "A dog",
+        "difficulty": "medium",
+        "fact": "The Grinch disguises his dog Max as a reindeer.",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-043",
+        "category": 4,
+        "question": "Where should a cook put a temperature probe to check that a Christmas turkey is cooked through? A) Against the roasting tin, B) In the thickest part of the meat, C) Just under the skin, D) In the air inside the oven",
+        "answer": "In the thickest part of the meat",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-043",
+        "category": 5,
+        "question": "What is the rubber disc that ice hockey players shoot into the net called?",
+        "answer": "A puck",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-044",
+    "entries": [
+      {
+        "id": "GEO-044",
+        "category": 0,
+        "question": "In which English county have Christmas lights decorated the harbour at Mousehole since 1963?",
+        "answer": "Cornwall",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-044",
+        "category": 1,
+        "question": "Which boy band added Christmas bells to the end of their 1994 ballad “Stay Another Day”?",
+        "answer": "East 17",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-044",
+        "category": 2,
+        "question": "In the opera Hansel and Gretel, first performed at Christmas in 1893, what festive treat forms the witch’s house?",
+        "answer": "Gingerbread",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-044",
+        "category": 3,
+        "question": "In which town is the Church of the Nativity built over a grotto revered as the birthplace of Jesus?",
+        "answer": "Bethlehem",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-044",
+        "category": 4,
+        "question": "Why do flakes falling through moist air just above freezing stick together so well for making snowballs?",
+        "answer": "Their edges start to melt",
+        "difficulty": "medium",
+        "fact": "Cold, dry air produces powdery snow that doesn't stick together well.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-044",
+        "category": 5,
+        "question": "In which Christmas gift exchange do you draw a name and try to keep your identity hidden from the recipient?",
+        "answer": "Secret Santa",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-045",
+    "entries": [
+      {
+        "id": "GEO-045",
+        "category": 0,
+        "question": "The Christmas carol's Good King Wenceslas ruled Bohemia. In which modern country is that region?",
+        "answer": "Czechia (the Czech Republic)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-045",
+        "category": 1,
+        "question": "In The Muppet Christmas Carol, which Muppet plays Scrooge’s clerk Bob Cratchit?",
+        "answer": "Kermit the Frog",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-045",
+        "category": 2,
+        "question": "True or false: electric lights were used on a Christmas tree before 1890.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "fact": "In 1882 Edward Johnson strung 80 red, white and blue bulbs on his tree in New York.",
+        "tricksy": true
+      },
+      {
+        "id": "ART-045",
+        "category": 3,
+        "question": "Who recorded his own account of snowy childhood festivities in 1952 as *A Child’s Christmas in Wales*?",
+        "answer": "Dylan Thomas",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-045",
+        "category": 4,
+        "question": "What's the scientific name for the chemical reaction between wax and oxygen that keeps an Advent candle burning?",
+        "answer": "Combustion",
+        "difficulty": "medium",
+        "fact": "The flame produces water vapour as well as carbon dioxide.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-045",
+        "category": 5,
+        "question": "Which Brazilian city stages the São Silvestre road race on New Year's Eve? A) Rio de Janeiro, B) Salvador, C) São Paulo, D) Brasília",
+        "answer": "São Paulo",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-046",
+    "entries": [
+      {
+        "id": "GEO-046",
+        "category": 0,
+        "question": "In which Asian city-state does Orchard Road put on a huge Christmas light display?",
+        "answer": "Singapore",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-046",
+        "category": 1,
+        "question": "Which little lamb goes missing when Shaun the Sheep tries to get bigger stockings in The Flight Before Christmas?",
+        "answer": "Timmy",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-046",
+        "category": 2,
+        "question": "Which Christmas bird did Victorian families save for in weekly clubs, as in the Sherlock Holmes story ‘The Blue Carbuncle’?",
+        "answer": "A goose",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "ART-046",
+        "category": 3,
+        "question": "Before her animal tales made her famous, who drew a Christmas card showing two mice hiding in a coconut?",
+        "answer": "Beatrix Potter",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-046",
+        "category": 4,
+        "question": "Which vitamin can't most people in the UK make enough of from sunlight between October and early March? A) Vitamin C, B) Vitamin A, C) Vitamin K, D) Vitamin D",
+        "answer": "Vitamin D",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-046",
+        "category": 5,
+        "question": "Which vegetable traditionally forms a snowman's nose?",
+        "answer": "A carrot",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-047",
+    "entries": [
+      {
+        "id": "GEO-047",
+        "category": 0,
+        "question": "In Matthew's Christmas story, in which city do the Wise Men ask about the newborn king before going to Bethlehem?",
+        "answer": "Jerusalem",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-047",
+        "category": 1,
+        "question": "Who wrote and originally recorded “Driving Home for Christmas”?",
+        "answer": "Chris Rea",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-047",
+        "category": 2,
+        "question": "Which scientist started the Royal Institution’s Christmas Lectures for young people in 1825? A) Michael Faraday, B) Charles Darwin, C) James Clerk Maxwell, D) Humphry Davy",
+        "answer": "Michael Faraday",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-047",
+        "category": 3,
+        "question": "In an Eastern European Christmas legend, what turns to gold and silver on a poor family’s tree when the sun rises? A) Cobwebs, B) Pine cones, C) Paper chains, D) Icicles",
+        "answer": "Cobwebs",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-047",
+        "category": 4,
+        "question": "What name is given to the swirling displays of starlings that gather before roosting on winter evenings?",
+        "answer": "Murmurations",
+        "difficulty": "medium",
+        "fact": "Starlings from Scandinavia join Britain's resident birds in winter.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-047",
+        "category": 5,
+        "question": "Which stretch of water do fancy-dress swimmers brave in the New Year's Day Loony Dook at South Queensferry? A) Solway Firth, B) Moray Firth, C) Firth of Clyde, D) Firth of Forth",
+        "answer": "Firth of Forth",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-048",
+    "entries": [
+      {
+        "id": "GEO-048",
+        "category": 0,
+        "question": "Which Indian state, the smallest by area, has Christmas traditions shaped by its historic ties to Portugal?",
+        "answer": "Goa",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-048",
+        "category": 1,
+        "question": "In which language was the 2024 Christmas film The Snow Sister originally made? A) Norwegian, B) Swedish, C) Danish, D) Finnish",
+        "answer": "Norwegian",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-048",
+        "category": 2,
+        "question": "Which club beat Aston Villa 3–2 in a Football League match on Christmas Day 1889? A) Blackburn Rovers, B) Everton, C) Preston North End, D) Wolverhampton Wanderers",
+        "answer": "Preston North End",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-048",
+        "category": 3,
+        "question": "Which traditional farm building often forms the backdrop to a model Christmas crib, with an ox and a donkey inside?",
+        "answer": "A stable (accept a barn)",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-048",
+        "category": 4,
+        "question": "Which reddish star on Orion's shoulder forms the Winter Triangle with Sirius and Procyon?",
+        "answer": "Betelgeuse",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-048",
+        "category": 5,
+        "question": "Which animal gives its name to the Christmas gift swap in which you can ‘steal’ a present someone else has opened?",
+        "answer": "A white elephant",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-049",
+    "entries": [
+      {
+        "id": "GEO-049",
+        "category": 0,
+        "question": "In which African country do Orthodox Christians in Addis Ababa celebrate Christmas as Ganna in January?",
+        "answer": "Ethiopia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-049",
+        "category": 1,
+        "question": "Who played Jovie opposite Ben Forster’s Buddy in the 2015 West End production of the Christmas musical Elf?",
+        "answer": "Kimberley Walsh",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-049",
+        "category": 2,
+        "question": "Which team sport did soldiers on opposing sides play together during the Christmas Truce of 1914?",
+        "answer": "Football",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-049",
+        "category": 3,
+        "question": "In which decade did the UK first issue specially designed Christmas postage stamps? A) The 1890s, B) The 1920s, C) The 1940s, D) The 1960s",
+        "answer": "The 1960s",
+        "difficulty": "medium",
+        "fact": "The first British Christmas stamps appeared in 1966.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-049",
+        "category": 4,
+        "question": "Warm air rises above a radiator and cooler air moves in to replace it. What's this circulation called? A) Convection, B) Radiation, C) Diffraction, D) Conduction",
+        "answer": "Convection",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-049",
+        "category": 5,
+        "question": "How many turns in the air does a figure skater make in a triple Axel? A) Three and a half, B) Three, C) Two and a half, D) Four",
+        "answer": "Three and a half",
+        "difficulty": "medium",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-050",
+    "entries": [
+      {
+        "id": "GEO-050",
+        "category": 0,
+        "question": "In which town where Jesus grew up does the Christmas Eve parade end at the Church of the Annunciation?",
+        "answer": "Nazareth",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-050",
+        "category": 1,
+        "question": "True or false: Kylie Minogue’s Christmas album features a duet with Frank Sinatra on “Santa Claus Is Coming to Town”.",
+        "answer": "True. It used an earlier recording of Sinatra.",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-050",
+        "category": 2,
+        "question": "In which Scandinavian country did a postal worker start the custom of selling charity seals for Christmas envelopes in the early 1900s?",
+        "answer": "Denmark",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-050",
+        "category": 3,
+        "question": "Which author set *The Life and Adventures of Santa Claus* in and around the Forest of Burzee?",
+        "answer": "L. Frank Baum",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-050",
+        "category": 4,
+        "question": "Which spiny British mammal might spend Christmas hibernating in a nest made from fallen leaves?",
+        "answer": "Hedgehog",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-050",
+        "category": 5,
+        "question": "At which ground did Hallam meet Sheffield on Boxing Day 1860 in a pioneering inter-club football match?",
+        "answer": "Sandygate",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-051",
+    "entries": [
+      {
+        "id": "GEO-051",
+        "category": 0,
+        "question": "In which Nordic capital can you hear Christmas concerts in the cathedral in Gamla Stan, the old town?",
+        "answer": "Stockholm",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-051",
+        "category": 1,
+        "question": "Who plays the North Pole’s head of security in Red One, the Christmas film about rescuing Santa? A) Vin Diesel, B) Jason Statham, C) Dwayne Johnson, D) John Cena",
+        "answer": "Dwayne Johnson",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-051",
+        "category": 2,
+        "question": "Which author wrote the words of George V’s first Christmas radio message in 1932?",
+        "answer": "Rudyard Kipling",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-051",
+        "category": 3,
+        "question": "Which soft drink brand commissioned Haddon Sundblom’s paintings of Santa Claus for its Christmas adverts?",
+        "answer": "Coca-Cola",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-051",
+        "category": 4,
+        "question": "The 2014 Nobel Prize in Physics honoured a breakthrough that made white LED fairy lights possible. What colour LED did the winners develop?",
+        "answer": "Blue",
+        "difficulty": "medium",
+        "fact": "An efficient LED of this colour made bright, low-energy white lighting possible.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-051",
+        "category": 5,
+        "question": "In which country can fans watch a Boxing Day Test at Centurion Park?",
+        "answer": "South Africa",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-052",
+    "entries": [
+      {
+        "id": "GEO-052",
+        "category": 0,
+        "question": "On which Indonesian island do craftspeople make Christmas trees from chicken feathers? A) Java, B) Sumatra, C) Bali, D) Lombok",
+        "answer": "Bali",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-052",
+        "category": 1,
+        "question": "In the BBC Christmas serial The Box of Delights, who played Cole Hawlings, the mysterious Punch and Judy man?",
+        "answer": "Patrick Troughton",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-052",
+        "category": 2,
+        "question": "Which country began sending London a Christmas tree for Trafalgar Square in 1947 as thanks for Britain’s wartime support?",
+        "answer": "Norway",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-052",
+        "category": 3,
+        "question": "What does Joachim open one window at a time to discover the story in Jostein Gaarder’s *The Christmas Mystery*?",
+        "answer": "An Advent calendar",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-052",
+        "category": 4,
+        "question": "What do weather observers call the rough white ice that builds up on a fence as droplets of freezing fog hit it? A) Graupel, B) Glaze, C) Rime, D) Hail",
+        "answer": "Rime",
+        "difficulty": "hard",
+        "fact": "Glaze is smooth and transparent.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-052",
+        "category": 5,
+        "question": "Which winter sport combines cross-country skiing with rifle shooting?",
+        "answer": "Biathlon",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-053",
+    "entries": [
+      {
+        "id": "GEO-053",
+        "category": 0,
+        "question": "Where did the Christmas Eve custom of giving apples catch on because the fruit's name sounds like a word for peace? A) China, B) Thailand, C) Mongolia, D) South Korea",
+        "answer": "China",
+        "difficulty": "medium",
+        "fact": "In Mandarin, Christmas Eve is called 'Ping'an Ye', meaning 'peaceful evening'.",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-053",
+        "category": 1,
+        "question": "Which singer released “You’re Christmas to Me” in 2023? A) Tom Grennan, B) Lewis Capaldi, C) James Arthur, D) Sam Ryder",
+        "answer": "Sam Ryder",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-053",
+        "category": 2,
+        "question": "Which of Santa’s reindeer did copywriter Robert May invent for a department store’s Christmas promotion in 1939?",
+        "answer": "Rudolph",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-053",
+        "category": 3,
+        "question": "In Mexico’s Christmas tradition of Las Posadas, what are Mary and Joseph looking for? A) A lost lamb, B) A place to stay, C) A water supply, D) A road to Egypt",
+        "answer": "A place to stay",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-053",
+        "category": 4,
+        "question": "Which tart red fruit grows on low shrubs and is traditionally made into a sauce for Christmas turkey?",
+        "answer": "Cranberry",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-053",
+        "category": 5,
+        "question": "Who marked his 100th Test with a double century against South Africa in the 2022 Boxing Day match? A) Steve Smith, B) Usman Khawaja, C) David Warner, D) Travis Head",
+        "answer": "David Warner",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-054",
+    "entries": [
+      {
+        "id": "GEO-054",
+        "category": 0,
+        "question": "In which European country does a Christmas sheaf called a didukh represent the country's wheat fields? A) Finland, B) Albania, C) Croatia, D) Ukraine",
+        "answer": "Ukraine",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-054",
+        "category": 1,
+        "question": "In Last Christmas, what does Emilia Clarke’s character dress as for her job in a London Christmas shop? A) A snowman, B) An elf, C) A reindeer, D) A fairy",
+        "answer": "An elf",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-054",
+        "category": 2,
+        "question": "In which 1942 film did cinema audiences first hear Bing Crosby sing ‘White Christmas’?",
+        "answer": "Holiday Inn",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "ART-054",
+        "category": 3,
+        "question": "Which London cathedral did Parliament declare complete on Christmas Day 1711, although building work continued afterwards?",
+        "answer": "St Paul’s Cathedral",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-054",
+        "category": 4,
+        "question": "Which space telescope began its journey to an observing position called L2 on Christmas Day 2021?",
+        "answer": "The James Webb Space Telescope (accept Webb)",
+        "difficulty": "medium",
+        "fact": "It reached L2 on 24 January 2022.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-054",
+        "category": 5,
+        "question": "What dried fruit did players try to snatch from a bowl of burning brandy in the old Christmas Eve game of snap-dragon?",
+        "answer": "Raisins",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-055",
+    "entries": [
+      {
+        "id": "GEO-055",
+        "category": 0,
+        "question": "Riga claims a public Christmas tree dating back to 1510. Which Baltic country is it the capital of? A) Lithuania, B) Latvia, C) Estonia, D) Poland",
+        "answer": "Latvia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-055",
+        "category": 1,
+        "question": "Who proposes to Smithy in the 2019 Gavin & Stacey Christmas special?",
+        "answer": "Nessa",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-055",
+        "category": 2,
+        "question": "Which London shopping street began its Christmas lights display in 1954, five years ahead of Oxford Street? A) Bond Street, B) Regent Street, C) Carnaby Street, D) Jermyn Street",
+        "answer": "Regent Street",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "ART-055",
+        "category": 3,
+        "question": "Who wrote *The Shepherd*, about an RAF pilot trying to get home through fog on Christmas Eve 1957?",
+        "answer": "Frederick Forsyth",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-055",
+        "category": 4,
+        "question": "Why does the ice on a frozen pond float on top of the water? A) Ice contains no oxygen, B) Ice is less dense than liquid water, C) Ice has no mass, D) Ice repels liquid water",
+        "answer": "Ice is less dense than liquid water",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-055",
+        "category": 5,
+        "question": "What was the score when Sheffield Wednesday beat Sheffield United on Boxing Day 1979? A) 3–2, B) 4–0, C) 5–1, D) 6–2",
+        "answer": "4–0",
+        "difficulty": "medium",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-056",
+    "entries": [
+      {
+        "id": "GEO-056",
+        "category": 0,
+        "question": "On which Caribbean island can you buy jerk chicken at the Christmas Eve Grand Market in Port Antonio? A) Grenada, B) Barbados, C) Trinidad, D) Jamaica",
+        "answer": "Jamaica",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-056",
+        "category": 1,
+        "question": "Who completed the trio with Mariah Carey and Ariana Grande on the 2020 recording of “Oh Santa!”?",
+        "answer": "Jennifer Hudson",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-056",
+        "category": 2,
+        "question": "From the library of which royal residence did Elizabeth II deliver her first televised Christmas message in 1957? A) Buckingham Palace, B) Windsor Castle, C) Balmoral, D) Sandringham",
+        "answer": "Sandringham",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-056",
+        "category": 3,
+        "question": "Which writer and illustrator team created *The Jolly Christmas Postman*? A) Janet and Allan Ahlberg, B) Julia Donaldson and Axel Scheffler, C) Roald Dahl and Quentin Blake, D) Michael Rosen and Helen Oxenbury",
+        "answer": "Janet and Allan Ahlberg",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-056",
+        "category": 4,
+        "question": "True or false: A female reindeer can still be wearing her antlers on Christmas Eve.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "fact": "Female reindeer can keep their antlers through winter until their calves are born in spring.",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-056",
+        "category": 5,
+        "question": "Which Sega console was Christmas Nights designed to help sell in 1996?",
+        "answer": "Saturn",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-057",
+    "entries": [
+      {
+        "id": "GEO-057",
+        "category": 0,
+        "question": "Which Mediterranean country includes Gozo and calls its Christmas Nativity cribs 'presepju'? A) Malta, B) Cyprus, C) Italy, D) Greece",
+        "answer": "Malta",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-057",
+        "category": 1,
+        "question": "In Jingle All the Way, which action figure has nearly sold out by Christmas Eve?",
+        "answer": "Turbo-Man",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-057",
+        "category": 2,
+        "question": "In which part of the UK did Christmas Day only become a public holiday in 1958? A) Scotland, B) Wales, C) England, D) Northern Ireland",
+        "answer": "Scotland",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "ART-057",
+        "category": 3,
+        "question": "In E. T. A. Hoffmann’s original Christmas story *The Nutcracker and the Mouse King*, which girl takes special care of the nutcracker?",
+        "answer": "Marie",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-057",
+        "category": 4,
+        "question": "What are the small, itchy patches that can appear on fingers and toes a few hours after being out in the cold?",
+        "answer": "Chilblains",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-057",
+        "category": 5,
+        "question": "Which international tournament interrupted the 2022 Premier League season until Boxing Day?",
+        "answer": "The World Cup",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-058",
+    "entries": [
+      {
+        "id": "GEO-058",
+        "category": 0,
+        "question": "In which country might you hear 'Heri ya Krismasi' in Swahili over a Christmas barbecue of nyama choma? A) Ghana, B) Namibia, C) Kenya, D) Senegal",
+        "answer": "Kenya",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-058",
+        "category": 1,
+        "question": "Where do the Royles stay on their trip in the 2009 Christmas special of The Royle Family? A) A country cottage, B) A narrowboat, C) A caravan, D) A seaside hotel",
+        "answer": "A caravan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-058",
+        "category": 2,
+        "question": "Which giant straw animal first appeared as a Christmas decoration in the Swedish city of Gävle in 1966? A) Reindeer, B) Bear, C) Goat, D) Horse",
+        "answer": "Goat",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-058",
+        "category": 3,
+        "question": "What do the Greek goblins called kallikantzaroi try to saw down when they’re not visiting us for the twelve days of Christmas?",
+        "answer": "The tree supporting the Earth",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-058",
+        "category": 4,
+        "question": "Which molecules absorb much of the energy that makes the filling of a microwaved mince pie so hot? A) Starch, B) Protein, C) Fat, D) Water",
+        "answer": "Water",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-058",
+        "category": 5,
+        "question": "Which country shares the hosting of the Four Hills ski jumping tournament with Austria around New Year?",
+        "answer": "Germany",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-059",
+    "entries": [
+      {
+        "id": "GEO-059",
+        "category": 0,
+        "question": "In which country might you hear 'Vrolijk Kerstfeest' in Flanders and 'Joyeux Noël' in Wallonia? A) The Netherlands, B) Belgium, C) Luxembourg, D) Switzerland",
+        "answer": "Belgium",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-059",
+        "category": 1,
+        "question": "Who recorded “Snowman” and “Santa’s Coming for Us” for the album Everyday Is Christmas?",
+        "answer": "Sia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-059",
+        "category": 2,
+        "question": "Which Raymond Briggs picture book became a Christmas television tradition after its animated version aired on Boxing Day 1982?",
+        "answer": "The Snowman",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-059",
+        "category": 3,
+        "question": "Which Dutch artist painted the family festive scene *The Feast of Saint Nicholas*, now in Amsterdam’s Rijksmuseum?",
+        "answer": "Jan Steen",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-059",
+        "category": 4,
+        "question": "Which aromatic compound in the cloves used to stud a Christmas orange also has a mild local anaesthetic effect?",
+        "answer": "Eugenol",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-059",
+        "category": 5,
+        "question": "Which Japanese city's snow festival began in 1950 with six snow statues built by local students? A) Nagano, B) Sendai, C) Aomori, D) Sapporo",
+        "answer": "Sapporo",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-060",
+    "entries": [
+      {
+        "id": "GEO-060",
+        "category": 0,
+        "question": "In which South American country does Cuenca hold its Christmas Eve parade of the Travelling Child? A) Ecuador, B) Peru, C) Argentina, D) Bolivia",
+        "answer": "Ecuador",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-060",
+        "category": 1,
+        "question": "In A Castle for Christmas, where does a bestselling author fall for a castle owned by a grumpy duke? A) France, B) Ireland, C) Wales, D) Scotland",
+        "answer": "Scotland",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-060",
+        "category": 2,
+        "question": "In which Asian country did a 1974 KFC advertising campaign help make fried chicken a Christmas tradition?",
+        "answer": "Japan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-060",
+        "category": 3,
+        "question": "True or false: J. R. R. Tolkien wrote the illustrated *Letters from Father Christmas* for a newspaper.",
+        "answer": "False.",
+        "difficulty": "medium",
+        "fact": "He wrote them for his own children between 1920 and 1943.",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-060",
+        "category": 4,
+        "question": "What do the fibres of a fluffy Christmas jumper trap to slow down heat loss?",
+        "answer": "Pockets of air",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-060",
+        "category": 5,
+        "question": "Which Australian debutant took six wickets for seven runs in England's second innings of the 2021 Boxing Day Test?",
+        "answer": "Scott Boland",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-061",
+    "entries": [
+      {
+        "id": "GEO-061",
+        "category": 0,
+        "question": "In which country do families traditionally share a wafer called opłatek at the Christmas Eve meal known as Wigilia? A) Slovakia, B) Hungary, C) Poland, D) Lithuania",
+        "answer": "Poland",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-061",
+        "category": 1,
+        "question": "Which singer joined the Pogues on their 1987 Christmas song “Fairytale of New York”?",
+        "answer": "Kirsty MacColl",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-061",
+        "category": 2,
+        "question": "Which wartime system still limited how much food British families could buy for Christmas dinner in the late 1940s?",
+        "answer": "Rationing",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-061",
+        "category": 3,
+        "question": "How many reindeer pull the sleigh in the poem usually known as *The Night Before Christmas*?",
+        "answer": "Eight",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-061",
+        "category": 4,
+        "question": "What's the term for the way an Arctic fox's white winter coat helps it blend into the snow?",
+        "answer": "Camouflage",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-061",
+        "category": 5,
+        "question": "Which organisation runs the Christmas Eve Santa tracker that grew out of a North American air defence tradition? A) NORAD, B) NASA, C) NATO, D) ESA",
+        "answer": "NORAD",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-062",
+    "entries": [
+      {
+        "id": "GEO-062",
+        "category": 0,
+        "question": "Christmas Eve crowds gather near the cathedral in Ho Chi Minh City. What was the city formerly called? A) Rangoon, B) Batavia, C) Peking, D) Saigon",
+        "answer": "Saigon",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-062",
+        "category": 1,
+        "question": "Who plays Phil Davis, Bing Crosby’s performing partner in the film White Christmas?",
+        "answer": "Danny Kaye",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-062",
+        "category": 2,
+        "question": "What did Bob Geldof and Midge Ure call the group they assembled for a Christmas charity single in 1984?",
+        "answer": "Band Aid",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-062",
+        "category": 3,
+        "question": "Who wrote *A Christmas Memory*, the short story in which Buddy and his friend gather pecans for their fruitcakes?",
+        "answer": "Truman Capote",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-062",
+        "category": 4,
+        "question": "What feature of Earth's axis explains why Christmas falls in summer in Australia and winter in Britain?",
+        "answer": "Its tilt",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-062",
+        "category": 5,
+        "question": "What do snowboarders call the stance in which the right foot usually leads?",
+        "answer": "Goofy",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-063",
+    "entries": [
+      {
+        "id": "GEO-063",
+        "category": 0,
+        "question": "Which country hosts the Christmas bell-ringing processions of the Bernese Oberland? A) Austria, B) Switzerland, C) Germany, D) Slovenia",
+        "answer": "Switzerland",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-063",
+        "category": 1,
+        "question": "Who voiced Father Christmas in the British version of the 1991 cartoon based on Raymond Briggs’s books?",
+        "answer": "Mel Smith",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-063",
+        "category": 2,
+        "question": "After the brass threepenny bit appeared in 1937, which silver coin became a favourite to hide in British Christmas puddings?",
+        "answer": "A sixpence",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-063",
+        "category": 3,
+        "question": "In the familiar Christmas counting rhyme, what bird sits in a pear tree on the first day?",
+        "answer": "A partridge",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-063",
+        "category": 4,
+        "question": "Although it's often called ‘tin foil’, which metal is the kitchen foil used to cover a Christmas turkey usually made from? A) Aluminium, B) Zinc, C) Tin, D) Stainless steel",
+        "answer": "Aluminium",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-063",
+        "category": 5,
+        "question": "Which charity launched the UK's Christmas Jumper Day in 2012? A) Children in Need, B) Save the Children, C) Comic Relief, D) Barnardo's",
+        "answer": "Save the Children",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-064",
+    "entries": [
+      {
+        "id": "GEO-064",
+        "category": 0,
+        "question": "True or false: snow must settle on the ground somewhere in the UK for the Met Office to declare a white Christmas.",
+        "answer": "False.",
+        "difficulty": "medium",
+        "fact": "A single snowflake officially observed falling on Christmas Day is enough.",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-064",
+        "category": 1,
+        "question": "Which Christmas favourite was first published in 1857 as “The One Horse Open Sleigh”?",
+        "answer": "Jingle Bells",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-064",
+        "category": 2,
+        "question": "Which singing family recorded the Christmas song ‘Carol of the Drum’, later known as ‘The Little Drummer Boy’, in 1951?",
+        "answer": "The Trapp Family Singers (the von Trapps)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-064",
+        "category": 3,
+        "question": "What special feature of the dress Matthew gives Anne for Christmas delights her in *Anne of Green Gables*?",
+        "answer": "Puffed sleeves",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-064",
+        "category": 4,
+        "question": "Which poisonous gas with no colour or smell can come from a faulty boiler or a wood fire in winter?",
+        "answer": "Carbon monoxide",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-064",
+        "category": 5,
+        "question": "True or false: in singles luge the rider goes down the ice track head first.",
+        "answer": "False. Feet first.",
+        "difficulty": "medium",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-065",
+    "entries": [
+      {
+        "id": "GEO-065",
+        "category": 0,
+        "question": "True or false: in the Malaysian state of Sabah, Christmas Eve as well as Christmas Day is a public holiday.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-065",
+        "category": 1,
+        "question": "True or false: In The Princess Switch, the lookalike who swaps places with Stacy just before Christmas is already a princess.",
+        "answer": "False. She’s a duchess.",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-065",
+        "category": 2,
+        "question": "What instrument did the Gemini 6 astronauts play alongside sleigh bells for their Christmas performance from space in 1965? A) Recorder, B) Harmonica, C) Ukulele, D) Tin whistle",
+        "answer": "Harmonica",
+        "difficulty": "medium",
+        "fact": "They told mission control they had spotted a sleigh before launching into ‘Jingle Bells’.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-065",
+        "category": 3,
+        "question": "In Jan Gossaert’s Christmas scene *The Adoration of the Kings*, where on King Balthasar’s outfit did the painter sign his name? A) On a shoe, B) On a belt, C) On a cuff, D) On a hat",
+        "answer": "On a hat",
+        "difficulty": "medium",
+        "fact": "He also signed the silver collar of the king’s attendant.",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-065",
+        "category": 4,
+        "question": "On what date does meteorological winter start every year in the UK?",
+        "answer": "1 December",
+        "difficulty": "medium",
+        "fact": "Fixed three-month seasons help meteorologists compare weather statistics across years.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-065",
+        "category": 5,
+        "question": "What shape do you make by lying on your back in fresh snow and sweeping your arms and legs out and in?",
+        "answer": "A snow angel",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-066",
+    "entries": [
+      {
+        "id": "GEO-066",
+        "category": 0,
+        "question": "Which Italian city's Via San Gregorio Armeno is famous for its workshops making Nativity scenes?",
+        "answer": "Naples",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-066",
+        "category": 1,
+        "question": "What unusual product does Ebenezer Blackadder sell in his Victorian shop in Blackadder’s Christmas Carol?",
+        "answer": "Moustaches",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-066",
+        "category": 2,
+        "question": "True or false: pictures of Santa in a red suit existed before Haddon Sundblom’s Christmas adverts for Coca-Cola in the 1930s.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "ART-066",
+        "category": 3,
+        "question": "In *The Elf on the Shelf*, where does the elf fly each night before Christmas to report to Santa?",
+        "answer": "The North Pole",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-066",
+        "category": 4,
+        "question": "How does the shiny lining of a vacuum flask help keep hot chocolate warm on a winter walk? A) It produces steam, B) It heats the drink electrically, C) It reflects heat radiation back in, D) It raises the drink's boiling point",
+        "answer": "It reflects heat radiation back in",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-066",
+        "category": 5,
+        "question": "Which Swiss player partnered Belinda Bencic against Serena Williams and Frances Tiafoe on New Year's Day 2019?",
+        "answer": "Roger Federer",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-067",
+    "entries": [
+      {
+        "id": "GEO-067",
+        "category": 0,
+        "question": "In which Irish county do the Wren Boys parade through Dingle the day after Christmas?",
+        "answer": "County Kerry",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-067",
+        "category": 1,
+        "question": "In Gremlins, the trouble on Christmas Eve starts when the rules are broken. After what time must a mogwai never be fed? A) Noon, B) Midnight, C) Sunset, D) Sunrise",
+        "answer": "Midnight",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-067",
+        "category": 2,
+        "question": "Which band scored their first UK Christmas number one in 1963 with ‘I Want to Hold Your Hand’?",
+        "answer": "The Beatles",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-067",
+        "category": 3,
+        "question": "How is the Snow Maiden related to Ded Moroz, the Slavic counterpart of Father Christmas?",
+        "answer": "She’s his granddaughter",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-067",
+        "category": 4,
+        "question": "Which traditional Christmas tree has sweet-smelling, square-sided needles and a Scandinavian country in its name?",
+        "answer": "Norway spruce",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-067",
+        "category": 5,
+        "question": "Which two children from a Grimm fairy tale might you add to a Christmas gingerbread house with an edible roof?",
+        "answer": "Hansel and Gretel",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-068",
+    "entries": [
+      {
+        "id": "GEO-068",
+        "category": 0,
+        "question": "From which Finnish city is the Declaration of Christmas Peace broadcast at noon on Christmas Eve?",
+        "answer": "Turku",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-068",
+        "category": 1,
+        "question": "In which language was the Christmas carol “Silent Night” originally written? A) German, B) Italian, C) Latin, D) French",
+        "answer": "German",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-068",
+        "category": 2,
+        "question": "When the Soviet Union brought back decorated fir trees in 1935, which holiday did they celebrate instead of Christmas?",
+        "answer": "New Year",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-068",
+        "category": 3,
+        "question": "Which Danish storyteller wrote *The Fir Tree*, about an impatient little tree that ends up decorated for Christmas? A) Jacob Grimm, B) Charles Perrault, C) Hans Christian Andersen, D) Oscar Wilde",
+        "answer": "Hans Christian Andersen",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-068",
+        "category": 4,
+        "question": "Which climate pattern affecting British winters is measured by the air pressure difference between Iceland and the Azores?",
+        "answer": "North Atlantic Oscillation (accept NAO)",
+        "difficulty": "hard",
+        "fact": "Its positive phase tends to bring stronger westerly winds and milder, wetter weather to Britain.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-068",
+        "category": 5,
+        "question": "What distance do runners cover in Madrid's San Silvestre Vallecana on 31 December? A) 5 km, B) 10 km, C) 15 km, D) 20 km",
+        "answer": "10 km",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-069",
+    "entries": [
+      {
+        "id": "GEO-069",
+        "category": 0,
+        "question": "Which Swedish city builds a giant straw goat for the start of Advent?",
+        "answer": "Gävle",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-069",
+        "category": 1,
+        "question": "Who joins Sabrina Carpenter for living-room karaoke in her Netflix special A Nonsense Christmas? A) Olivia Rodrigo, B) Billie Eilish, C) Miley Cyrus, D) Chappell Roan",
+        "answer": "Chappell Roan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-069",
+        "category": 2,
+        "question": "The people of Foula have celebrated Christmas on 6 January since 1900. To which Scottish island group does Foula belong?",
+        "answer": "Shetland",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-069",
+        "category": 3,
+        "question": "Which poet included *The Christmas Life* in her illustrated collection *Christmas Poems*?",
+        "answer": "Wendy Cope",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-069",
+        "category": 4,
+        "question": "In a homemade baking powder for Christmas biscuits, which ingredient provides the acid that reacts with bicarbonate of soda? A) Cornflour, B) Icing sugar, C) Rice flour, D) Cream of tartar",
+        "answer": "Cream of tartar",
+        "difficulty": "medium",
+        "fact": "Cornflour or rice flour can help keep the mixture dry.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-069",
+        "category": 5,
+        "question": "In Spain, what fruit do people try to eat in time with the twelve strokes of midnight on New Year's Eve?",
+        "answer": "Grapes",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-070",
+    "entries": [
+      {
+        "id": "GEO-070",
+        "category": 0,
+        "question": "Which English city has a Christmas Village in Old Eldon Square and festive shopping at Grainger Market?",
+        "answer": "Newcastle upon Tyne (Newcastle)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-070",
+        "category": 1,
+        "question": "In Arthur Christmas, how is Arthur related to Santa?",
+        "answer": "He’s Santa’s youngest son",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-070",
+        "category": 2,
+        "question": "Which Caribbean country restored Christmas as a public holiday under Fidel Castro around the time of a papal visit in 1998?",
+        "answer": "Cuba",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-070",
+        "category": 3,
+        "question": "Where is the English manor house that Ashley visits in Peter Swanson’s *The Christmas Guest*? A) The Lake District, B) The Yorkshire Dales, C) The Cotswolds, D) The New Forest",
+        "answer": "The Cotswolds",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-070",
+        "category": 4,
+        "question": "Which two-word festive greeting did Neil Papworth send in the world's first SMS text message in December 1992?",
+        "answer": "Merry Christmas",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-070",
+        "category": 5,
+        "question": "Which sport did teams play in Davos from Boxing Day to New Year's Eve for the 2024 Spengler Cup? A) Curling, B) Ice hockey, C) Bandy, D) Ice stock sport",
+        "answer": "Ice hockey",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-071",
+    "entries": [
+      {
+        "id": "GEO-071",
+        "category": 0,
+        "question": "In which Austrian town near Salzburg was 'Silent Night' first performed on Christmas Eve 1818?",
+        "answer": "Oberndorf (Oberndorf bei Salzburg)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-071",
+        "category": 1,
+        "question": "Which country singer joins Gwen Stefani on “You Make It Feel Like Christmas”?",
+        "answer": "Blake Shelton",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-071",
+        "category": 2,
+        "question": "At fashionable Edwardian parties, the dyed feathers of which large bird were used to make artificial Christmas trees? A) Peacock, B) Swan, C) Turkey, D) Ostrich",
+        "answer": "Ostrich",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-071",
+        "category": 3,
+        "question": "How many Yule Lads visit children in the traditional Icelandic countdown to Christmas?",
+        "answer": "Thirteen",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-071",
+        "category": 4,
+        "question": "The European spacecraft that delivered the Beagle 2 lander entered orbit around which planet on Christmas Day 2003?",
+        "answer": "Mars",
+        "difficulty": "medium",
+        "fact": "The lander was named after the ship on which Charles Darwin sailed.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-071",
+        "category": 5,
+        "question": "What broad frames can winter walkers strap to their boots to spread their weight over deep snow?",
+        "answer": "Snowshoes",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-072",
+    "entries": [
+      {
+        "id": "GEO-072",
+        "category": 0,
+        "question": "A week before Orthodox Christmas in Georgia, Grandfather Snow brings children presents. From which mountain range does he descend?",
+        "answer": "The Caucasus",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-072",
+        "category": 1,
+        "question": "Which Christmas pantomime starring Elaine Paige and Gary Wilmot opened at the London Palladium in December 2017?",
+        "answer": "Dick Whittington",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-072",
+        "category": 2,
+        "question": "How did Britain’s wartime Airgraph service save space when flying Christmas letters overseas in the 1940s? A) Photographing letters on film, B) Printing letters on silk, C) Copying letters in shorthand, D) Recording letters on tape",
+        "answer": "Photographing letters on film",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-072",
+        "category": 3,
+        "question": "Where does Pieter Bruegel the Elder set the Christmas story in *The Census at Bethlehem*? A) An Italian hillside, B) A Dutch harbour, C) A Flemish village, D) A Spanish courtyard",
+        "answer": "A Flemish village",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-072",
+        "category": 4,
+        "question": "In a gas boiler warming a house in winter, which component transfers heat from the hot gases to the radiator water without mixing them? A) Expansion vessel, B) Heat exchanger, C) Circulation pump, D) Pressure relief valve",
+        "answer": "Heat exchanger",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-072",
+        "category": 5,
+        "question": "How far do you go at a standard Christmas Day parkrun, whether you run or walk?",
+        "answer": "5 kilometres",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-073",
+    "entries": [
+      {
+        "id": "GEO-073",
+        "category": 0,
+        "question": "In the Seychelles, which capital city draws visitors to see its Christmas lights?",
+        "answer": "Victoria",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-073",
+        "category": 1,
+        "question": "Who played Kris Kringle in the original 1947 Christmas film Miracle on 34th Street?",
+        "answer": "Edmund Gwenn",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-073",
+        "category": 2,
+        "question": "A party trend in Vancouver in 2001 invited guests to wear ‘ugly’ Christmas versions of which knitted garment?",
+        "answer": "Jumpers (sweaters)",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-073",
+        "category": 3,
+        "question": "Which author sent Jack on a Christmas Eve search for his lost toy in *The Christmas Pig*?",
+        "answer": "J. K. Rowling",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-073",
+        "category": 4,
+        "question": "Which circulatory condition can make fingers turn white in the cold as their blood supply is reduced?",
+        "answer": "Raynaud's phenomenon (accept Raynaud's)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-073",
+        "category": 5,
+        "question": "What do Filipino craftspeople traditionally use with paper to make a Christmas lantern called a parol? A) Willow, B) Cork, C) Birch bark, D) Bamboo",
+        "answer": "Bamboo",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-074",
+    "entries": [
+      {
+        "id": "GEO-074",
+        "category": 0,
+        "question": "Which English county recorded a Christmas Day temperature of 15.6°C at Killerton in 1920?",
+        "answer": "Devon",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-074",
+        "category": 1,
+        "question": "Which vocal group released the album That’s Christmas to Me in 2014? A) Pentatonix, B) The King’s Singers, C) The Overtones, D) Il Divo",
+        "answer": "Pentatonix",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-074",
+        "category": 2,
+        "question": "Which Christmas tradition involving a toy that moves overnight took its name from a children’s book published in 2005?",
+        "answer": "The Elf on the Shelf",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-074",
+        "category": 3,
+        "question": "In which Finnish city would you find the festive buildings of Santa Claus Village? A) Rovaniemi, B) Oulu, C) Tampere, D) Turku",
+        "answer": "Rovaniemi",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-074",
+        "category": 4,
+        "question": "The vanilla pod used to flavour Christmas custard comes from a climbing member of which flower family?",
+        "answer": "The orchid family",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-074",
+        "category": 5,
+        "question": "Which British ice dancers performed to Ravel's Boléro at the 1984 Winter Olympics?",
+        "answer": "Torvill and Dean",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-075",
+    "entries": [
+      {
+        "id": "GEO-075",
+        "category": 0,
+        "question": "Which Canadian province sends Boston a Christmas tree in thanks for help after the Halifax Explosion?",
+        "answer": "Nova Scotia",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-075",
+        "category": 1,
+        "question": "What creatures snatch baby Lulubelle in the 2023 Doctor Who Christmas special “The Church on Ruby Road”?",
+        "answer": "Goblins",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-075",
+        "category": 2,
+        "question": "In which pair of consecutive years did more than 40% of UK weather stations report snow on the ground on Christmas morning? A) 2004 and 2005, B) 2007 and 2008, C) 2009 and 2010, D) 2012 and 2013",
+        "answer": "2009 and 2010",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-075",
+        "category": 3,
+        "question": "Which fashion house used bows made from its spare fabric to decorate the 2025 Christmas tree at Claridge’s in London? A) Chanel, B) Burberry, C) Dior, D) Gucci",
+        "answer": "Burberry",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-075",
+        "category": 4,
+        "question": "Which metal was widely used for the fine glowing filaments in old-fashioned incandescent Christmas lights? A) Lead, B) Copper, C) Tungsten, D) Nickel",
+        "answer": "Tungsten",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-075",
+        "category": 5,
+        "question": "Which football formation takes its nickname from the shape of a Christmas tree? A) 4-3-2-1, B) 4-2-3-1, C) 4-3-1-2, D) 4-1-4-1",
+        "answer": "4-3-2-1",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-076",
+    "entries": [
+      {
+        "id": "GEO-076",
+        "category": 0,
+        "question": "In which Greek city has a three-masted ship been displayed beside the Christmas tree in Aristotelous Square?",
+        "answer": "Thessaloniki",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-076",
+        "category": 1,
+        "question": "Who plays Frank Cross, the TV executive visited by ghosts on Christmas Eve in Scrooged? A) Steve Martin, B) Bill Murray, C) Dan Aykroyd, D) Chevy Chase",
+        "answer": "Bill Murray",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-076",
+        "category": 2,
+        "question": "In 2011, Italian volunteers made a 51-metre version of which Christmas gift holder and filled it with balloons containing sweets?",
+        "answer": "A Christmas stocking",
+        "difficulty": "easy",
+        "fact": "It measured more than 21 metres from heel to toe.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-076",
+        "category": 3,
+        "question": "Which Barcelona basilica has a Nativity façade celebrating the birth of Jesus?",
+        "answer": "Sagrada Família",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-076",
+        "category": 4,
+        "question": "True or false: A pear tree is a typical perch for a British grey partridge.",
+        "answer": "False.",
+        "difficulty": "medium",
+        "fact": "Despite the carol, grey partridges are ground birds. They often gather in groups called coveys.",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-076",
+        "category": 5,
+        "question": "What powers the spinning figures on a traditional German wooden Christmas pyramid?",
+        "answer": "Heat from candles",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-077",
+    "entries": [
+      {
+        "id": "GEO-077",
+        "category": 0,
+        "question": "In which country does the Day of the Little Candles on 7 December mark the start of Christmas celebrations? A) Venezuela, B) Guatemala, C) Paraguay, D) Colombia",
+        "answer": "Colombia",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-077",
+        "category": 1,
+        "question": "Which pastry treats did LadBaby promise “for Everyone” in the title of their 2021 Christmas charity single?",
+        "answer": "Sausage rolls",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-077",
+        "category": 2,
+        "question": "In which country did 18,112 people dressed as Santa gather in the city of Thrissur just after Christmas in 2014? A) Thailand, B) India, C) Nepal, D) Sri Lanka",
+        "answer": "India",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-077",
+        "category": 3,
+        "question": "Whom does Tolly cross the floodwaters to spend Christmas with in *The Children of Green Knowe*? A) His great-grandmother, B) His school friend, C) His uncle, D) His older brother",
+        "answer": "His great-grandmother",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-077",
+        "category": 4,
+        "question": "What kind of invisible radiation does a thermal camera detect to show where heat escapes from a house in winter?",
+        "answer": "Infrared",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-077",
+        "category": 5,
+        "question": "What do Icelandic children put by the window for the Yule Lads to leave little presents in? A) Shoes, B) Hats, C) Mittens, D) Baskets",
+        "answer": "Shoes",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-078",
+    "entries": [
+      {
+        "id": "GEO-078",
+        "category": 0,
+        "question": "In which West African country might you hear Christmas greetings in both Akan and Dagbani? A) Liberia, B) Ghana, C) Benin, D) Sierra Leone",
+        "answer": "Ghana",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-078",
+        "category": 1,
+        "question": "What does Charlie Brown choose for the Christmas play in A Charlie Brown Christmas? A) A silver tree, B) A pink aluminium tree, C) A small real tree, D) A tall plastic tree",
+        "answer": "A small real tree",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-078",
+        "category": 2,
+        "question": "Which space telescope began its journey on Christmas Day 2021 aboard an Ariane 5 rocket from French Guiana?",
+        "answer": "James Webb Space Telescope",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-078",
+        "category": 3,
+        "question": "Which crystal company supplied the three million crystals on the star unveiled for the Rockefeller Center Christmas tree in 2018?",
+        "answer": "Swarovski",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-078",
+        "category": 4,
+        "question": "NASA's Parker probe passed closer than any previous spacecraft to which object on Christmas Eve 2024? A) The Sun, B) Jupiter, C) Halley's Comet, D) Saturn",
+        "answer": "The Sun",
+        "difficulty": "easy",
+        "fact": "A signal received on Boxing Day confirmed that the spacecraft had survived.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-078",
+        "category": 5,
+        "question": "True or false: hearing a cover of Last Christmas knocks you out of Whamageddon.",
+        "answer": "False. Only the original counts.",
+        "difficulty": "medium",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-079",
+    "entries": [
+      {
+        "id": "GEO-079",
+        "category": 0,
+        "question": "In which capital is the Christmas tree known as the Tonatsar put up in Republic Square? A) Yerevan, B) Tbilisi, C) Chișinău, D) Sofia",
+        "answer": "Yerevan",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-079",
+        "category": 1,
+        "question": "Whose song “River” did Ellie Goulding cover for her Songbook for Christmas?",
+        "answer": "Joni Mitchell",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-079",
+        "category": 2,
+        "question": "How many consecutive UK Christmas number ones had LadBaby clocked up when ‘Food Aid’ topped the chart in 2022?",
+        "answer": "Five",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-079",
+        "category": 3,
+        "question": "True or false: In *Alice’s Adventures in Wonderland*, Alice considers sending Christmas presents to her own feet.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "fact": "She plans to send them a new pair of boots every year.",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-079",
+        "category": 4,
+        "question": "What botanical term describes the bright red modified leaves that look like petals on a Christmas poinsettia?",
+        "answer": "Bracts",
+        "difficulty": "hard",
+        "fact": "The actual flowers are tiny and yellow.",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-079",
+        "category": 5,
+        "question": "In the Welsh Christmas custom of Mari Lwyd, which animal's skull is traditionally decorated and mounted on a pole?",
+        "answer": "Horse",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-080",
+    "entries": [
+      {
+        "id": "GEO-080",
+        "category": 0,
+        "question": "In which Portuguese region are the Christmas fritters called filhós traditionally rolled into balls with grated carrot? A) Minho, B) Beira, C) Alentejo, D) Algarve",
+        "answer": "Alentejo",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-080",
+        "category": 1,
+        "question": "Which winter sport is Lindsay Lohan’s character doing when she loses her memory in Falling for Christmas?",
+        "answer": "Skiing",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-080",
+        "category": 2,
+        "question": "In his first Christmas message as king in 2022, Charles III spoke from St George’s Chapel at which castle?",
+        "answer": "Windsor Castle",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-080",
+        "category": 3,
+        "question": "In the Christmas verses about Good King Wenceslas, how does the page manage to keep going through the snow? A) He rides a pony, B) He borrows a cloak, C) He lights a torch, D) He follows the king’s footprints",
+        "answer": "He follows the king’s footprints",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-080",
+        "category": 4,
+        "question": "Which animal completes the name ‘sun ___’ for the bright spots that ice crystals can create on either side of the winter Sun?",
+        "answer": "Dogs",
+        "difficulty": "medium",
+        "fact": "The scientific term for these patches of light is parhelia.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-080",
+        "category": 5,
+        "question": "Which fruit forms the base of a traditional Christingle decorated with red ribbon and a candle?",
+        "answer": "An orange",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  }
+]

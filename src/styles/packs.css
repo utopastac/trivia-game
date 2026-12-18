@@ -1,0 +1,98 @@
+/* The table, setup preview and individual boxes each own their edition. */
+[data-pack] {
+  --linen:
+    linear-gradient(175deg, #ffffff26, transparent 45%, #07112b55),
+    repeating-linear-gradient(45deg, #ffffff0e 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(-45deg, #090f3b1c 0 1px, transparent 1px 4px);
+  --pack-face: var(--linen), var(--pack-accent);
+}
+
+[data-pack='pub-quiz'] {
+  --pack-accent: #633519;
+  --pack-hover: #804723;
+  --pack-band: #663216;
+  --pack-deep: #351603;
+  --pack-ink: #412311;
+  --pack-foil: #ffdf96;
+  --pack-edge: #eab760;
+  --pack-font: 'Baskerville', 'Palatino Linotype', Georgia, serif;
+  --pack-weight: 700;
+  --pack-spacing: 0.015em;
+  --pack-case: none;
+  --pack-emblem: url('../assets/packs/pub-quiz.svg') center / contain no-repeat;
+  --pack-face:
+    repeating-linear-gradient(90deg, #ffcb7309 0 6px, transparent 6px 12px),
+    var(--linen), var(--pack-accent);
+}
+
+[data-pack='christmas'] {
+  --pack-accent: #a21c20;
+  --pack-hover: #bd292c;
+  --pack-band: #a61f20;
+  --pack-deep: #5d1012;
+  --pack-ink: #243c2e;
+  --pack-foil: #ffe9b5;
+  --pack-edge: #f3c880;
+  --pack-font: 'Palatino', 'Book Antiqua', Georgia, serif;
+  --pack-weight: 700;
+  --pack-spacing: 0.035em;
+  --pack-case: none;
+  --pack-emblem: url('../assets/packs/christmas.svg') center / contain no-repeat;
+  --plaid: #102c22a6 0 5px, transparent 5px 8px, #ffe3a73d 8px 9px, transparent 9px 24px;
+  --pack-face:
+    repeating-linear-gradient(45deg, var(--plaid)),
+    repeating-linear-gradient(-45deg, var(--plaid)),
+    var(--linen), var(--pack-accent);
+}
+
+[data-pack='classic'] {
+  --pack-accent: #253e9d;
+  --pack-hover: #314db6;
+  --pack-band: #324ab7;
+  --pack-deep: #142867;
+  --pack-ink: #192952;
+  --pack-foil: #ffda7b;
+  --pack-edge: #e9c56f;
+  --pack-font: Georgia, 'Times New Roman', serif;
+  --pack-weight: 700;
+  --pack-spacing: 0.015em;
+  --pack-case: none;
+  --pack-emblem: url('../assets/packs/classic.svg') center / contain no-repeat;
+}
+
+[data-pack='2026'] {
+  --pack-accent: #982548;
+  --pack-hover: #ae3456;
+  --pack-band: #8d1f40;
+  --pack-deep: #58112e;
+  --pack-ink: #49172b;
+  --pack-foil: #ffe7b3;
+  --pack-edge: #f2ce90;
+  --pack-font: 'Futura', 'Avenir Next', 'Century Gothic', system-ui, sans-serif;
+  --pack-weight: 700;
+  --pack-spacing: 0.09em;
+  --pack-case: uppercase;
+  --pack-emblem: url('../assets/packs/2026.svg') center / contain no-repeat;
+  --pack-face:
+    repeating-conic-gradient(from -3deg at 50% 120%, #ffe6b00b 0 6deg, transparent 6deg 12deg),
+    var(--linen), var(--pack-accent);
+}
+
+[data-pack='children-7-12'] {
+  --pack-accent: #006559;
+  --pack-hover: #007769;
+  --pack-band: #006b61;
+  --pack-deep: #043e39;
+  --pack-ink: #123d39;
+  --pack-foil: #ffe17b;
+  --pack-edge: #f7c75d;
+  --pack-font: ui-rounded, 'Arial Rounded MT Bold', 'Trebuchet MS', system-ui, sans-serif;
+  --pack-weight: 800;
+  --pack-spacing: 0.01em;
+  --pack-case: none;
+  --pack-emblem: url('../assets/packs/children-7-12.svg') center / contain no-repeat;
+  --pack-face:
+    radial-gradient(circle, #ffefba26 1px, transparent 1.5px) 0 0 / 25px 25px,
+    radial-gradient(circle, #fff6d31c 1px, transparent 1.5px) 12px 12px / 25px 25px,
+    var(--linen), var(--pack-accent);
+}

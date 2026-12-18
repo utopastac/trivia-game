@@ -1,0 +1,16 @@
+@import './reset.css';
+@import './typography.css';
+@import './tokens.css';
+@import './packs.css';
+@import './tables.css';
+
+body {
+  background-color: var(--table-base);
+  color: var(--color-text);
+  min-height: 100dvh;
+}
+
+#root {
+  min-height: 100dvh;
+  overflow: hidden;
+}

@@ -1,0 +1,4259 @@
+[
+  {
+    "id": "card-001",
+    "entries": [
+      {
+        "id": "GEO-001",
+        "category": 0,
+        "question": "What is the largest continent? A) Asia, B) Africa, C) Europe, D) South America",
+        "answer": "Asia",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-001",
+        "category": 1,
+        "question": "Which film features the toys Woody and Buzz Lightyear? A) Toy Story, B) Finding Dory, C) Cars, D) Monsters, Inc.",
+        "answer": "Toy Story",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-001",
+        "category": 2,
+        "question": "Which ancient civilisation built the pyramids at Giza? A) Ancient Egyptians, B) Ancient Greeks, C) Romans, D) Maya",
+        "answer": "Ancient Egyptians",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-001",
+        "category": 3,
+        "question": "Who wrote the Harry Potter books? A) J. K. Rowling, B) Enid Blyton, C) Jacqueline Wilson, D) Cressida Cowell",
+        "answer": "J. K. Rowling",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-001",
+        "category": 4,
+        "question": "Which planet is known as the Red Planet? A) Mars, B) Venus, C) Mercury, D) Jupiter",
+        "answer": "Mars",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-001",
+        "category": 5,
+        "question": "How many players are on the pitch in a full-sized football team, including the goalkeeper? A) 11, B) 9, C) 10, D) 12",
+        "answer": "11",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-002",
+    "entries": [
+      {
+        "id": "GEO-002",
+        "category": 0,
+        "question": "Which ocean lies between Africa and Australia? A) Atlantic Ocean, B) Pacific Ocean, C) Arctic Ocean, D) Indian Ocean",
+        "answer": "Indian Ocean",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-002",
+        "category": 1,
+        "question": "What is the name of the snowman in Frozen? A) Sven, B) Kristoff, C) Hans, D) Olaf",
+        "answer": "Olaf",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-002",
+        "category": 2,
+        "question": "Who was the first person to walk on the Moon? A) Buzz Aldrin, B) Yuri Gagarin, C) Michael Collins, D) Neil Armstrong",
+        "answer": "Neil Armstrong",
+        "difficulty": "easy",
+        "fact": "He stepped onto the Moon in 1969.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-002",
+        "category": 3,
+        "question": "Who painted the Mona Lisa? A) Michelangelo, B) Raphael, C) Sandro Botticelli, D) Leonardo da Vinci",
+        "answer": "Leonardo da Vinci",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-002",
+        "category": 4,
+        "question": "What gas do plants take in from the air to make food? A) Oxygen, B) Nitrogen, C) Hydrogen, D) Carbon dioxide",
+        "answer": "Carbon dioxide",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-002",
+        "category": 5,
+        "question": "Which sport uses a racket and a shuttlecock? A) Tennis, B) Squash, C) Table tennis, D) Badminton",
+        "answer": "Badminton",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-003",
+    "entries": [
+      {
+        "id": "GEO-003",
+        "category": 0,
+        "question": "What is the capital of France? A) Rome, B) Lisbon, C) Paris, D) Madrid",
+        "answer": "Paris",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-003",
+        "category": 1,
+        "question": "Which singer released the song Shake It Off? A) Katy Perry, B) Miley Cyrus, C) Taylor Swift, D) Olivia Rodrigo",
+        "answer": "Taylor Swift",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-003",
+        "category": 2,
+        "question": "A wall divided which German city until 1989? A) Hamburg, B) Munich, C) Berlin, D) Frankfurt",
+        "answer": "Berlin",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-003",
+        "category": 3,
+        "question": "What is the name of the wooden puppet who wants to be a real boy? A) Alice, B) The Little Mermaid, C) Pinocchio, D) Peter Pan",
+        "answer": "Pinocchio",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-003",
+        "category": 4,
+        "question": "What is the closest star to Earth? A) Proxima Centauri, B) Polaris, C) The Sun, D) Sirius",
+        "answer": "The Sun",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-003",
+        "category": 5,
+        "question": "What colour card means a football player is sent off? A) Blue, B) Green, C) Red, D) Yellow",
+        "answer": "Red",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-004",
+    "entries": [
+      {
+        "id": "GEO-004",
+        "category": 0,
+        "question": "Which country is home to the pyramids at Giza? A) Morocco, B) Egypt, C) Jordan, D) Greece",
+        "answer": "Egypt",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-004",
+        "category": 1,
+        "question": "What is the name of the school Harry Potter attends? A) Miss Cackle's Academy, B) Hogwarts, C) Camp Half-Blood, D) Nevermore Academy",
+        "answer": "Hogwarts",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-004",
+        "category": 2,
+        "question": "Who was the first president of the United States? A) John Adams, B) George Washington, C) Abraham Lincoln, D) Thomas Jefferson",
+        "answer": "George Washington",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-004",
+        "category": 3,
+        "question": "Who wrote *The Cat in the Hat*? A) Michael Bond, B) Dr Seuss, C) Judith Kerr, D) Roald Dahl",
+        "answer": "Dr Seuss",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-004",
+        "category": 4,
+        "question": "How many legs does a spider have? A) Twelve, B) Eight, C) Six, D) Ten",
+        "answer": "Eight",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-004",
+        "category": 5,
+        "question": "In which sport do players try to score a goal by shooting a puck? A) Basketball, B) Ice hockey, C) Field hockey, D) Football",
+        "answer": "Ice hockey",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-005",
+    "entries": [
+      {
+        "id": "GEO-005",
+        "category": 0,
+        "question": "What is the capital of Japan? A) Tokyo, B) Seoul, C) Beijing, D) Bangkok",
+        "answer": "Tokyo",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-005",
+        "category": 1,
+        "question": "Which animal leads the Squirrel Club in Hey Duggee? A) A fox, B) A squirrel, C) A dog, D) A bear",
+        "answer": "A dog",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-005",
+        "category": 2,
+        "question": "Which Roman city was buried when Mount Vesuvius erupted in AD 79? A) Pompeii, B) Rome, C) Athens, D) Carthage",
+        "answer": "Pompeii",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-005",
+        "category": 3,
+        "question": "Which artist painted *The Starry Night*? A) Vincent van Gogh, B) Claude Monet, C) Pablo Picasso, D) Edvard Munch",
+        "answer": "Vincent van Gogh",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-005",
+        "category": 4,
+        "question": "What is frozen water called? A) Ice, B) Water vapour, C) Liquid water, D) Carbon dioxide",
+        "answer": "Ice",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-005",
+        "category": 5,
+        "question": "Which running race is just over 42 kilometres long? A) Marathon, B) Half marathon, C) 10K, D) 5K",
+        "answer": "Marathon",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-006",
+    "entries": [
+      {
+        "id": "GEO-006",
+        "category": 0,
+        "question": "On which continent is Brazil? A) Africa, B) Asia, C) Europe, D) South America",
+        "answer": "South America",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-006",
+        "category": 1,
+        "question": "Which band sang Yellow Submarine? A) ABBA, B) Queen, C) The Rolling Stones, D) The Beatles",
+        "answer": "The Beatles",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-006",
+        "category": 2,
+        "question": "Which battle did William the Conqueror win in 1066? A) The Battle of Waterloo, B) The Battle of Bosworth, C) The Battle of Agincourt, D) The Battle of Hastings",
+        "answer": "The Battle of Hastings",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-006",
+        "category": 3,
+        "question": "Which bear loves honey in A. A. Milne’s stories? A) Paddington Bear, B) Rupert Bear, C) Baloo, D) Winnie-the-Pooh",
+        "answer": "Winnie-the-Pooh",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-006",
+        "category": 4,
+        "question": "Which part of a plant takes in water from the soil? A) Leaves, B) Stem, C) Petals, D) Roots",
+        "answer": "Roots",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-006",
+        "category": 5,
+        "question": "Which sport is played at Wimbledon? A) Badminton, B) Squash, C) Cricket, D) Tennis",
+        "answer": "Tennis",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-007",
+    "entries": [
+      {
+        "id": "GEO-007",
+        "category": 0,
+        "question": "Which ocean is the largest? A) Indian Ocean, B) Arctic Ocean, C) Pacific Ocean, D) Atlantic Ocean",
+        "answer": "Pacific Ocean",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-007",
+        "category": 1,
+        "question": "What is the name of Mufasa's son in The Lion King? A) Scar, B) Timon, C) Simba, D) Zazu",
+        "answer": "Simba",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-007",
+        "category": 2,
+        "question": "Which queen ruled ancient Egypt and met Julius Caesar? A) Hatshepsut, B) Boudica, C) Cleopatra, D) Nefertiti",
+        "answer": "Cleopatra",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-007",
+        "category": 3,
+        "question": "Who wrote Matilda and The BFG? A) Enid Blyton, B) C. S. Lewis, C) Roald Dahl, D) J. K. Rowling",
+        "answer": "Roald Dahl",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-007",
+        "category": 4,
+        "question": "What force pulls objects towards Earth? A) Magnetism, B) Wind, C) Gravity, D) Friction",
+        "answer": "Gravity",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-007",
+        "category": 5,
+        "question": "Which men's football tournament brings national teams from around the world together every four years? A) Premier League, B) Champions League, C) FIFA World Cup, D) FA Cup",
+        "answer": "FIFA World Cup",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-008",
+    "entries": [
+      {
+        "id": "GEO-008",
+        "category": 0,
+        "question": "What is the capital of Italy? A) Athens, B) Rome, C) Paris, D) Madrid",
+        "answer": "Rome",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-008",
+        "category": 1,
+        "question": "Which colour goes twice before “Grass” in the title of a George Ezra hit? A) Blue, B) Green, C) Yellow, D) Red",
+        "answer": "Green",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-008",
+        "category": 2,
+        "question": "Which country became independent from Sudan in 2011? A) Botswana, B) South Sudan, C) Eritrea, D) Namibia",
+        "answer": "South Sudan",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-008",
+        "category": 3,
+        "question": "Which artist painted the ceiling of the Sistine Chapel? A) Raphael, B) Michelangelo, C) Leonardo da Vinci, D) Donatello",
+        "answer": "Michelangelo",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-008",
+        "category": 4,
+        "question": "Which planet is famous for its wide, bright rings? A) Mars, B) Saturn, C) Jupiter, D) Neptune",
+        "answer": "Saturn",
+        "difficulty": "easy",
+        "fact": "The rings are made mostly of pieces of ice.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-008",
+        "category": 5,
+        "question": "Which board game has kings, queens, bishops and knights? A) Backgammon, B) Chess, C) Draughts, D) Go",
+        "answer": "Chess",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-009",
+    "entries": [
+      {
+        "id": "GEO-009",
+        "category": 0,
+        "question": "Which country has a maple leaf on its flag? A) Canada, B) United States, C) Australia, D) New Zealand",
+        "answer": "Canada",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-009",
+        "category": 1,
+        "question": "What kind of animal is Paddington? A) Bear, B) Raccoon, C) Dog, D) Fox",
+        "answer": "Bear",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-009",
+        "category": 2,
+        "question": "Who was queen of England when Spain sent a fleet of ships called the Armada in 1588? A) Elizabeth I, B) Mary I, C) Elizabeth II, D) Victoria",
+        "answer": "Elizabeth I",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-009",
+        "category": 3,
+        "question": "What is the name of the girl who visits Wonderland? A) Alice, B) Dorothy, C) Wendy Darling, D) Matilda Wormwood",
+        "answer": "Alice",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-009",
+        "category": 4,
+        "question": "What do bees collect from flowers to make honey? A) Nectar, B) Pollen, C) Sap, D) Leaves",
+        "answer": "Nectar",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-009",
+        "category": 5,
+        "question": "How many rings are on the Olympic flag? A) Five, B) Four, C) Six, D) Seven",
+        "answer": "Five",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-010",
+    "entries": [
+      {
+        "id": "GEO-010",
+        "category": 0,
+        "question": "What is the world's highest mountain above sea level? A) K2, B) Mount Kilimanjaro, C) Aconcagua, D) Mount Everest",
+        "answer": "Mount Everest",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-010",
+        "category": 1,
+        "question": "Which superhero is also known as Peter Parker? A) Batman, B) Superman, C) Iron Man, D) Spider-Man",
+        "answer": "Spider-Man",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-010",
+        "category": 2,
+        "question": "Which scientist wrote On the Origin of Species? A) Alfred Russel Wallace, B) Isaac Newton, C) Louis Pasteur, D) Charles Darwin",
+        "answer": "Charles Darwin",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-010",
+        "category": 3,
+        "question": "Who wrote The Hobbit? A) C. S. Lewis, B) Roald Dahl, C) J. K. Rowling, D) J. R. R. Tolkien",
+        "answer": "J. R. R. Tolkien",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-010",
+        "category": 4,
+        "question": "What is the largest animal on Earth? A) African elephant, B) Giraffe, C) Whale shark, D) Blue whale",
+        "answer": "Blue whale",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-010",
+        "category": 5,
+        "question": "Which sport uses a bat, a ball and wickets? A) Rounders, B) Hockey, C) Tennis, D) Cricket",
+        "answer": "Cricket",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-011",
+    "entries": [
+      {
+        "id": "GEO-011",
+        "category": 0,
+        "question": "What is the capital of Wales? A) Belfast, B) Swansea, C) Cardiff, D) Newport",
+        "answer": "Cardiff",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-011",
+        "category": 1,
+        "question": "Where does Mildred Hubble learn magic in the TV series The Worst Witch? A) Nevermore Academy, B) Camp Half-Blood, C) Miss Cackle's Academy, D) Hogwarts",
+        "answer": "Miss Cackle's Academy",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-011",
+        "category": 2,
+        "question": "Which ship hit an iceberg and sank on its first voyage in 1912? A) Britannic, B) Olympic, C) Titanic, D) Lusitania",
+        "answer": "Titanic",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-011",
+        "category": 3,
+        "question": "Which artist painted The Scream? A) Pablo Picasso, B) Claude Monet, C) Edvard Munch, D) Vincent van Gogh",
+        "answer": "Edvard Munch",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-011",
+        "category": 4,
+        "question": "Which gas do humans need to breathe to stay alive? A) Nitrogen, B) Hydrogen, C) Oxygen, D) Carbon dioxide",
+        "answer": "Oxygen",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-011",
+        "category": 5,
+        "question": "What do BMX riders race over jumps and round steep bends? A) Bicycles, B) Scooters, C) Motorbikes, D) Skateboards",
+        "answer": "Bicycles",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-012",
+    "entries": [
+      {
+        "id": "GEO-012",
+        "category": 0,
+        "question": "What is the capital of Australia? A) Brisbane, B) Canberra, C) Sydney, D) Melbourne",
+        "answer": "Canberra",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-012",
+        "category": 1,
+        "question": "Which singer had a hit with “As It Was”? A) Ed Sheeran, B) Harry Styles, C) Niall Horan, D) Zayn Malik",
+        "answer": "Harry Styles",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-012",
+        "category": 2,
+        "question": "Which leader used peaceful protests to help India win independence from Britain? A) Winston Churchill, B) Mahatma Gandhi, C) Nelson Mandela, D) Martin Luther King Jr",
+        "answer": "Mahatma Gandhi",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-012",
+        "category": 3,
+        "question": "What does Paddington Bear like to put in his sandwiches? A) Jam, B) Marmalade, C) Honey, D) Cheese",
+        "answer": "Marmalade",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-012",
+        "category": 4,
+        "question": "What device helps a phone work out its location using signals from satellites? A) Barometer, B) GPS receiver, C) Compass, D) Thermometer",
+        "answer": "GPS receiver",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-012",
+        "category": 5,
+        "question": "What colour are the bright balls normally used in professional tennis? A) Orange, B) Yellow, C) White, D) Pink",
+        "answer": "Yellow",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-013",
+    "entries": [
+      {
+        "id": "GEO-013",
+        "category": 0,
+        "question": "Which country is shaped like a boot? A) Italy, B) Spain, C) Greece, D) Portugal",
+        "answer": "Italy",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-013",
+        "category": 1,
+        "question": "Which small animal outwits the fox in The Gruffalo? A) A mouse, B) A squirrel, C) A frog, D) A hedgehog",
+        "answer": "A mouse",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-013",
+        "category": 2,
+        "question": "Which city on the River Tiber grew to rule a huge empire in ancient times? A) Rome, B) Athens, C) Constantinople, D) Alexandria",
+        "answer": "Rome",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-013",
+        "category": 3,
+        "question": "What kind of animal is Charlotte in *Charlotte’s Web*? A) A spider, B) A pig, C) A sheep, D) A rat",
+        "answer": "A spider",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-013",
+        "category": 4,
+        "question": "What is the hard outer layer of the Earth called? A) Crust, B) Mantle, C) Outer core, D) Atmosphere",
+        "answer": "Crust",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-013",
+        "category": 5,
+        "question": "What nickname do fans use for the England women's football team? A) The Roses, B) The Swans, C) The Lionesses, D) The Dragons",
+        "answer": "The Lionesses",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-014",
+    "entries": [
+      {
+        "id": "GEO-014",
+        "category": 0,
+        "question": "Which city's harbour has the Statue of Liberty? A) Sydney, B) Liverpool, C) San Francisco, D) New York",
+        "answer": "New York",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-014",
+        "category": 1,
+        "question": "Which group sang the hit song Dancing Queen? A) The Bee Gees, B) Queen, C) The Beatles, D) ABBA",
+        "answer": "ABBA",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-014",
+        "category": 2,
+        "question": "Who was the first woman to fly solo across the Atlantic Ocean? A) Bessie Coleman, B) Harriet Quimby, C) Valentina Tereshkova, D) Amelia Earhart",
+        "answer": "Amelia Earhart",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-014",
+        "category": 3,
+        "question": "What does a boy build in Raymond Briggs’s picture book about a friend who comes to life at night? A) A robot, B) A sandcastle, C) A scarecrow, D) A snowman",
+        "answer": "A snowman",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-014",
+        "category": 4,
+        "question": "Which animal is the tallest living land animal? A) Elephant, B) Ostrich, C) Camel, D) Giraffe",
+        "answer": "Giraffe",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-014",
+        "category": 5,
+        "question": "Which Japanese martial art involves throws and has a name meaning ‘gentle way’? A) Karate, B) Taekwondo, C) Aikido, D) Judo",
+        "answer": "Judo",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-015",
+    "entries": [
+      {
+        "id": "GEO-015",
+        "category": 0,
+        "question": "Which river flows through London? A) Danube, B) Tiber, C) River Thames, D) River Seine",
+        "answer": "River Thames",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-015",
+        "category": 1,
+        "question": "What colour are the Smurfs? A) Green, B) Purple, C) Pink, D) Blue",
+        "answer": "Blue",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-015",
+        "category": 2,
+        "question": "Which queen ruled Britain from 1837 to 1901? A) Queen Anne, B) Elizabeth II, C) Queen Victoria, D) Elizabeth I",
+        "answer": "Queen Victoria",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-015",
+        "category": 3,
+        "question": "Which girl with red plaits is strong enough to lift a horse? A) Heidi, B) Alice, C) Pippi Longstocking, D) Wendy Darling",
+        "answer": "Pippi Longstocking",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-015",
+        "category": 4,
+        "question": "What do you call a baby frog before it grows legs? A) Chick, B) Caterpillar, C) Tadpole, D) Calf",
+        "answer": "Tadpole",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-015",
+        "category": 5,
+        "question": "Which sport has teams of five on court trying to shoot a ball through a hoop? A) Netball, B) Handball, C) Basketball, D) Volleyball",
+        "answer": "Basketball",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-016",
+    "entries": [
+      {
+        "id": "GEO-016",
+        "category": 0,
+        "question": "Which ocean lies to the west of Scotland? A) Arctic Ocean, B) Atlantic Ocean, C) Pacific Ocean, D) Indian Ocean",
+        "answer": "Atlantic Ocean",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-016",
+        "category": 1,
+        "question": "What is Bluey's little sister called? A) Muffin, B) Bingo, C) Chilli, D) Socks",
+        "answer": "Bingo",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-016",
+        "category": 2,
+        "question": "What was the name of the international climate agreement adopted in 2015? A) Geneva Convention, B) Paris Agreement, C) Kyoto Protocol, D) Montreal Protocol",
+        "answer": "Paris Agreement",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-016",
+        "category": 3,
+        "question": "Which artist is famous for painting water lilies at Giverny? A) Vincent van Gogh, B) Claude Monet, C) Pierre-Auguste Renoir, D) Edgar Degas",
+        "answer": "Claude Monet",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-016",
+        "category": 4,
+        "question": "Which planet is closest to the Sun? A) Mars, B) Mercury, C) Venus, D) Earth",
+        "answer": "Mercury",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-016",
+        "category": 5,
+        "question": "In which playground game do you jump along numbered squares, often on one foot? A) Tag, B) Hopscotch, C) Rounders, D) Hide-and-seek",
+        "answer": "Hopscotch",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-017",
+    "entries": [
+      {
+        "id": "GEO-017",
+        "category": 0,
+        "question": "What is the capital of Spain? A) Madrid, B) Barcelona, C) Lisbon, D) Rome",
+        "answer": "Madrid",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-017",
+        "category": 1,
+        "question": "In Room on the Broom, which pet is cross when the witch gives other animals a lift? A) Her cat, B) Her owl, C) Her rabbit, D) Her bat",
+        "answer": "Her cat",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-017",
+        "category": 2,
+        "question": "What was the name of the first artificial satellite launched into space? A) Sputnik 1, B) Explorer 1, C) Apollo 11, D) Vostok 1",
+        "answer": "Sputnik 1",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-017",
+        "category": 3,
+        "question": "Who wrote *The Jungle Book*? A) Rudyard Kipling, B) Robert Louis Stevenson, C) Lewis Carroll, D) Arthur Conan Doyle",
+        "answer": "Rudyard Kipling",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-017",
+        "category": 4,
+        "question": "What is the process called when water changes into water vapour? A) Evaporation, B) Condensation, C) Freezing, D) Melting",
+        "answer": "Evaporation",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-017",
+        "category": 5,
+        "question": "Which country hosted the 2016 Summer Olympics? A) Brazil, B) China, C) Japan, D) Greece",
+        "answer": "Brazil",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-018",
+    "entries": [
+      {
+        "id": "GEO-018",
+        "category": 0,
+        "question": "Which country is home to the Taj Mahal? A) China, B) South Korea, C) Thailand, D) India",
+        "answer": "India",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-018",
+        "category": 1,
+        "question": "Which band released the song What Makes You Beautiful? A) The Wanted, B) BTS, C) Westlife, D) One Direction",
+        "answer": "One Direction",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-018",
+        "category": 2,
+        "question": "Who was the first emperor of China? A) Kublai Khan, B) Wu Zetian, C) Sun Yat-sen, D) Qin Shi Huang",
+        "answer": "Qin Shi Huang",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-018",
+        "category": 3,
+        "question": "What stretches out on either side of the *Angel of the North* in Gateshead? A) Antlers, B) Flags, C) Sails, D) Wings",
+        "answer": "Wings",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-018",
+        "category": 4,
+        "question": "Which part of the body pumps blood around the body? A) Lungs, B) Brain, C) Stomach, D) Heart",
+        "answer": "Heart",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-018",
+        "category": 5,
+        "question": "What soft material do potters shape into bowls before baking them in a very hot oven? A) Wax, B) Chalk, C) Plaster, D) Clay",
+        "answer": "Clay",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-019",
+    "entries": [
+      {
+        "id": "GEO-019",
+        "category": 0,
+        "question": "Which icy continent is surrounded by the Southern Ocean? A) Europe, B) North America, C) Antarctica, D) Asia",
+        "answer": "Antarctica",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-019",
+        "category": 1,
+        "question": "Which TV hero puts out fires in the Welsh town of Pontypandy? A) Postman Pat, B) Bob the Builder, C) Fireman Sam, D) Peter Rabbit",
+        "answer": "Fireman Sam",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-019",
+        "category": 2,
+        "question": "Which city held the first modern Olympic Games in 1896? A) Rome, B) London, C) Athens, D) Paris",
+        "answer": "Athens",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-019",
+        "category": 3,
+        "question": "Who wrote the picture book *The Gruffalo*? A) Judith Kerr, B) Beatrix Potter, C) Julia Donaldson, D) Michael Rosen",
+        "answer": "Julia Donaldson",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-019",
+        "category": 4,
+        "question": "What is the name of the galaxy that contains our Solar System? A) Whirlpool Galaxy, B) Orion Nebula, C) Milky Way, D) Andromeda Galaxy",
+        "answer": "Milky Way",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-019",
+        "category": 5,
+        "question": "In which game do two teams pull on opposite ends of the same rope? A) Rounders, B) Dodgeball, C) Tug of war, D) Tag",
+        "answer": "Tug of war",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-020",
+    "entries": [
+      {
+        "id": "GEO-020",
+        "category": 0,
+        "question": "Which country has the city of Rio de Janeiro? A) Colombia, B) Brazil, C) Argentina, D) Chile",
+        "answer": "Brazil",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-020",
+        "category": 1,
+        "question": "What does the G stand for in the film title The BFG? A) Giant, B) Goblin, C) Gorilla, D) Ghost",
+        "answer": "Giant",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-020",
+        "category": 2,
+        "question": "Who became South Africa’s first Black president in 1994? A) F. W. de Klerk, B) Nelson Mandela, C) Desmond Tutu, D) Thabo Mbeki",
+        "answer": "Nelson Mandela",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-020",
+        "category": 3,
+        "question": "Which artist painted Girl with a Pearl Earring? A) Caravaggio, B) Johannes Vermeer, C) Rembrandt, D) Vincent van Gogh",
+        "answer": "Johannes Vermeer",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-020",
+        "category": 4,
+        "question": "Which bird is famous for being unable to fly and living in Antarctica? A) Emu, B) Emperor penguin, C) Ostrich, D) Kiwi",
+        "answer": "Emperor penguin",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-020",
+        "category": 5,
+        "question": "How many tall sticks, called stumps, make up one cricket wicket? A) Five, B) Three, C) Two, D) Four",
+        "answer": "Three",
+        "difficulty": "easy",
+        "fact": "Two smaller sticks called bails rest on top.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-021",
+    "entries": [
+      {
+        "id": "GEO-021",
+        "category": 0,
+        "question": "What is the capital of China? A) Beijing, B) Shanghai, C) Tokyo, D) Seoul",
+        "answer": "Beijing",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-021",
+        "category": 1,
+        "question": "Who sang the hit song “Shivers”? A) Ed Sheeran, B) George Ezra, C) Lewis Capaldi, D) Harry Styles",
+        "answer": "Ed Sheeran",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-021",
+        "category": 2,
+        "question": "What canal opened in Egypt in 1869 to connect the Mediterranean Sea and the Red Sea? A) Suez Canal, B) Panama Canal, C) Kiel Canal, D) Corinth Canal",
+        "answer": "Suez Canal",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-021",
+        "category": 3,
+        "question": "What is the name of the lion in the Narnia books? A) Aslan, B) Shere Khan, C) Bagheera, D) Baloo",
+        "answer": "Aslan",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-021",
+        "category": 4,
+        "question": "What do we call animals that eat only plants? A) Herbivores, B) Carnivores, C) Omnivores, D) Insectivores",
+        "answer": "Herbivores",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-021",
+        "category": 5,
+        "question": "Which sport includes the events vault, beam and floor exercise? A) Gymnastics, B) Diving, C) Athletics, D) Figure skating",
+        "answer": "Gymnastics",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-022",
+    "entries": [
+      {
+        "id": "GEO-022",
+        "category": 0,
+        "question": "In the Robin Hood stories, which forest does Robin live in? A) New Forest, B) Black Forest, C) Forest of Dean, D) Sherwood Forest",
+        "answer": "Sherwood Forest",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-022",
+        "category": 1,
+        "question": "What kind of bird is Feathers McGraw in Wallace and Gromit's The Wrong Trousers? A) A chicken, B) A duck, C) A parrot, D) A penguin",
+        "answer": "A penguin",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-022",
+        "category": 2,
+        "question": "Which nurse was known as the Lady with the Lamp? A) Mary Seacole, B) Edith Cavell, C) Elizabeth Fry, D) Florence Nightingale",
+        "answer": "Florence Nightingale",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-022",
+        "category": 3,
+        "question": "What does the very hungry caterpillar become at the end of Eric Carle’s book? A) A beetle, B) A moth, C) A dragonfly, D) A butterfly",
+        "answer": "A butterfly",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-022",
+        "category": 4,
+        "question": "Which ocean animal has eight arms? A) Jellyfish, B) Sea star, C) Crab, D) Octopus",
+        "answer": "Octopus",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-022",
+        "category": 5,
+        "question": "Which football player can catch an opponent's shot with their hands inside their own penalty area? A) Striker, B) Winger, C) Midfielder, D) Goalkeeper",
+        "answer": "Goalkeeper",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-023",
+    "entries": [
+      {
+        "id": "GEO-023",
+        "category": 0,
+        "question": "What is the world's largest hot desert? A) Kalahari Desert, B) Arabian Desert, C) Sahara Desert, D) Gobi Desert",
+        "answer": "Sahara Desert",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-023",
+        "category": 1,
+        "question": "Whose vegetable garden does Peter Rabbit visit with Flopsy, Mopsy and Cotton-Tail? A) Mr Brown's, B) Mr Bean's, C) Mr McGregor's, D) Mr Fox's",
+        "answer": "Mr McGregor's",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-023",
+        "category": 2,
+        "question": "Which explorer led the British team that reached the South Pole just after the Norwegian team? A) Roald Amundsen, B) Edmund Hillary, C) Robert Falcon Scott, D) Ernest Shackleton",
+        "answer": "Robert Falcon Scott",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-023",
+        "category": 3,
+        "question": "Which artist painted Guernica? A) Henri Matisse, B) Georges Braque, C) Pablo Picasso, D) Salvador Dalí",
+        "answer": "Pablo Picasso",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-023",
+        "category": 4,
+        "question": "What is the name of the force that slows things when they rub together? A) Magnetism, B) Buoyancy, C) Friction, D) Gravity",
+        "answer": "Friction",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-023",
+        "category": 5,
+        "question": "In which sport do players use their hands or arms to hit a ball over a high net? A) Tennis, B) Netball, C) Volleyball, D) Badminton",
+        "answer": "Volleyball",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-024",
+    "entries": [
+      {
+        "id": "GEO-024",
+        "category": 0,
+        "question": "What is the capital of Scotland? A) Glasgow, B) Edinburgh, C) Aberdeen, D) Dundee",
+        "answer": "Edinburgh",
+        "difficulty": "easy",
+        "fact": "The city's castle stands on an old volcano.",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-024",
+        "category": 1,
+        "question": "Which TV team explores the sea with Captain Barnacles? A) The Wombles, B) The Octonauts, C) The Clangers, D) The Smurfs",
+        "answer": "The Octonauts",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-024",
+        "category": 2,
+        "question": "Which ancient Greek city was known for training boys to be soldiers? A) Troy, B) Sparta, C) Athens, D) Corinth",
+        "answer": "Sparta",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-024",
+        "category": 3,
+        "question": "Which girl travels to the Land of Oz with her dog Toto? A) Mary Lennox, B) Dorothy, C) Alice, D) Wendy Darling",
+        "answer": "Dorothy",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-024",
+        "category": 4,
+        "question": "Which planet is the largest in our Solar System? A) Uranus, B) Jupiter, C) Saturn, D) Neptune",
+        "answer": "Jupiter",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-024",
+        "category": 5,
+        "question": "Which Olympic sport includes freestyle, backstroke, breaststroke and butterfly races? A) Rowing, B) Swimming, C) Diving, D) Water polo",
+        "answer": "Swimming",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-025",
+    "entries": [
+      {
+        "id": "GEO-025",
+        "category": 0,
+        "question": "True or false: Athens is the capital of Greece.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-025",
+        "category": 1,
+        "question": "True or false: The Clangers live on a planet of their own in outer space.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-025",
+        "category": 2,
+        "question": "True or false: some stones used to build Stonehenge in England came from Wales.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-025",
+        "category": 3,
+        "question": "True or false: *Anne of Green Gables* is set in Canada.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "fact": "Anne goes to live on Prince Edward Island.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-025",
+        "category": 4,
+        "question": "True or false: A geologist studies rocks.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-025",
+        "category": 5,
+        "question": "True or false: the seeds used to play conkers come from horse chestnut trees.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-026",
+    "entries": [
+      {
+        "id": "GEO-026",
+        "category": 0,
+        "question": "True or false: The Mediterranean Sea lies between Europe and Africa.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-026",
+        "category": 1,
+        "question": "True or false: In the film The Snowman, the boy travels to the North Pole.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-026",
+        "category": 2,
+        "question": "True or false: France gave the Statue of Liberty to Canada.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "fact": "It went to the United States.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-026",
+        "category": 3,
+        "question": "True or false: Rodin’s sculpture *The Thinker* shows a man standing up.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "fact": "He is sitting with his chin resting on his hand.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-026",
+        "category": 4,
+        "question": "True or false: Plants use photosynthesis to take food from the soil instead of making it.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-026",
+        "category": 5,
+        "question": "True or false: the blades under ice skates are made of metal.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-027",
+    "entries": [
+      {
+        "id": "GEO-027",
+        "category": 0,
+        "question": "True or false: The Great Wall is in Japan.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-027",
+        "category": 1,
+        "question": "True or false: In the film Coco, Miguel dreams of becoming a footballer.",
+        "answer": "False. He wants to be a musician.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-027",
+        "category": 2,
+        "question": "True or false: the James Webb Space Telescope set off for space on Christmas Day in 2021.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-027",
+        "category": 3,
+        "question": "True or false: the little prince in Antoine de Saint-Exupéry’s story comes from a tiny planet.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-027",
+        "category": 4,
+        "question": "True or false: Oxygen makes up most of Earth's atmosphere.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-027",
+        "category": 5,
+        "question": "True or false: every end of a traditional domino must have at least one spot.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "fact": "Some ends are blank.",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-028",
+    "entries": [
+      {
+        "id": "GEO-028",
+        "category": 0,
+        "question": "True or false: England shares a land border with Northern Ireland.",
+        "answer": "False. The Irish Sea lies between them.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-028",
+        "category": 1,
+        "question": "True or false: In the musical Chitty Chitty Bang Bang, the flying vehicle is a train.",
+        "answer": "False. It's a car.",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-028",
+        "category": 2,
+        "question": "True or false: the Vikings built Hadrian’s Wall in northern England.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "fact": "The Romans built it on the orders of Emperor Hadrian.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-028",
+        "category": 3,
+        "question": "True or false: in the *Odyssey*, it takes Odysseus just one week to sail home after the Trojan War.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "fact": "The journey takes ten years.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-028",
+        "category": 4,
+        "question": "True or false: The chemical formula for water is H₂O.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-028",
+        "category": 5,
+        "question": "True or false: in rugby sevens, each team starts with 15 players on the pitch.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "fact": "A full team on the pitch has seven players.",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-029",
+    "entries": [
+      {
+        "id": "GEO-029",
+        "category": 0,
+        "question": "What is the capital of New Zealand?",
+        "answer": "Wellington",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-029",
+        "category": 1,
+        "question": "Which actor plays the title character in the 2023 film Wonka?",
+        "answer": "Timothée Chalamet",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-029",
+        "category": 2,
+        "question": "Which explorer sailed from Spain to the Caribbean in 1492?",
+        "answer": "Christopher Columbus",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-029",
+        "category": 3,
+        "question": "What is the name of the schoolgirl who struggles with spells in Jill Murphy’s *The Worst Witch*?",
+        "answer": "Mildred Hubble (Mildred)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-029",
+        "category": 4,
+        "question": "Which spiny British mammal sleeps through much of the winter in a nest of leaves?",
+        "answer": "Hedgehog",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-029",
+        "category": 5,
+        "question": "In chess, what do you call it when a king is under attack and there is no way to save it?",
+        "answer": "Checkmate",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-030",
+    "entries": [
+      {
+        "id": "GEO-030",
+        "category": 0,
+        "question": "Which river flows through Egypt into the Mediterranean Sea?",
+        "answer": "Nile River",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-030",
+        "category": 1,
+        "question": "Which animated film features a family with magical gifts called the Madrigals?",
+        "answer": "Encanto",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-030",
+        "category": 2,
+        "question": "Who was the first woman to win a Nobel Prize?",
+        "answer": "Marie Curie",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-030",
+        "category": 3,
+        "question": "Which Japanese artist made the woodblock print *The Great Wave off Kanagawa*?",
+        "answer": "Hokusai (Katsushika Hokusai)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-030",
+        "category": 4,
+        "question": "What is the name of the layer of gases surrounding Earth?",
+        "answer": "Atmosphere",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-030",
+        "category": 5,
+        "question": "What two colours make up the squares on the flag that signals the end of a Formula 1 race?",
+        "answer": "Black and white",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-031",
+    "entries": [
+      {
+        "id": "GEO-031",
+        "category": 0,
+        "question": "What is the capital of South Korea?",
+        "answer": "Seoul",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-031",
+        "category": 1,
+        "question": "Who sang “Dance the Night” for the film Barbie?",
+        "answer": "Dua Lipa",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-031",
+        "category": 2,
+        "question": "Who was caught guarding barrels of gunpowder under Parliament in 1605?",
+        "answer": "Guy Fawkes",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-031",
+        "category": 3,
+        "question": "What is the name of the girl who finds a secret garden in Frances Hodgson Burnett's story?",
+        "answer": "Mary Lennox",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-031",
+        "category": 4,
+        "question": "What do astronomers call a huge cloud of gas and dust where stars can form?",
+        "answer": "Nebula",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-031",
+        "category": 5,
+        "question": "A defender kicks the ball over their own goal line, wide of the goal. What kick does the other team get?",
+        "answer": "A corner kick",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-032",
+    "entries": [
+      {
+        "id": "GEO-032",
+        "category": 0,
+        "question": "Which country is home to Petra?",
+        "answer": "Jordan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-032",
+        "category": 1,
+        "question": "Who plays Mr Bean in the live-action TV series?",
+        "answer": "Rowan Atkinson",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-032",
+        "category": 2,
+        "question": "Which great fire began in Pudding Lane in 1666?",
+        "answer": "The Great Fire of London",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-032",
+        "category": 3,
+        "question": "Which ancient Greek storyteller is famous for fables about animals?",
+        "answer": "Aesop",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-032",
+        "category": 4,
+        "question": "What is the name of the tiny building block that makes up living things?",
+        "answer": "Cell",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-032",
+        "category": 5,
+        "question": "What do tennis players call a score of 40 all?",
+        "answer": "Deuce",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-033",
+    "entries": [
+      {
+        "id": "GEO-033",
+        "category": 0,
+        "question": "Which mountain range includes Mount Everest?",
+        "answer": "Himalayas",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-033",
+        "category": 1,
+        "question": "In Miraculous, which superhero does Marinette become?",
+        "answer": "Ladybug",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-033",
+        "category": 2,
+        "question": "Which country was hit by a huge earthquake and tsunami near Fukushima in 2011?",
+        "answer": "Japan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-033",
+        "category": 3,
+        "question": "Who wrote the book The Wind in the Willows?",
+        "answer": "Kenneth Grahame",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-033",
+        "category": 4,
+        "question": "Which metal has the chemical symbol Au?",
+        "answer": "Gold",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-033",
+        "category": 5,
+        "question": "What is the name of the Test cricket series between England and Australia?",
+        "answer": "The Ashes",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-034",
+    "entries": [
+      {
+        "id": "GEO-034",
+        "category": 0,
+        "question": "Which country is home to Marrakech?",
+        "answer": "Morocco",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-034",
+        "category": 1,
+        "question": "Which K-pop group released the song Dynamite?",
+        "answer": "BTS",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-034",
+        "category": 2,
+        "question": "Which queen of France was married to King Louis XVI?",
+        "answer": "Marie Antoinette",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-034",
+        "category": 3,
+        "question": "Which artist painted The Birth of Venus?",
+        "answer": "Sandro Botticelli",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-034",
+        "category": 4,
+        "question": "What is the name of the closest planet to Earth in size?",
+        "answer": "Venus",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-034",
+        "category": 5,
+        "question": "Which number puzzle uses the digits 1 to 9 in every row, column and small box?",
+        "answer": "Sudoku",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-035",
+    "entries": [
+      {
+        "id": "GEO-035",
+        "category": 0,
+        "question": "What is the capital of Argentina?",
+        "answer": "Buenos Aires",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-035",
+        "category": 1,
+        "question": "In Chicken Run, what is the name of the hen who plans the escape?",
+        "answer": "Ginger",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-035",
+        "category": 2,
+        "question": "Who was the first person to orbit Earth in space?",
+        "answer": "Yuri Gagarin",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-035",
+        "category": 3,
+        "question": "Who wrote the novel The Railway Children?",
+        "answer": "E. Nesbit",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-035",
+        "category": 4,
+        "question": "What is the name of a program used to open websites?",
+        "answer": "Web browser",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-035",
+        "category": 5,
+        "question": "What narrow piece of equipment do gymnasts walk, leap and turn on high above the floor?",
+        "answer": "Balance beam",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-036",
+    "entries": [
+      {
+        "id": "GEO-036",
+        "category": 0,
+        "question": "Which country is home to the island of Bali?",
+        "answer": "Indonesia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-036",
+        "category": 1,
+        "question": "What's the sheepdog called in Shaun the Sheep?",
+        "answer": "Bitzer",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-036",
+        "category": 2,
+        "question": "Which world war began in 1914 after the killing of Archduke Franz Ferdinand?",
+        "answer": "The First World War",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-036",
+        "category": 3,
+        "question": "Which hobbit inherits the One Ring from his cousin Bilbo?",
+        "answer": "Frodo Baggins (Frodo)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-036",
+        "category": 4,
+        "question": "Which scientist formulated the laws of motion and the law of gravity?",
+        "answer": "Isaac Newton",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-036",
+        "category": 5,
+        "question": "In which sport can a player score a hole in one?",
+        "answer": "Golf",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-037",
+    "entries": [
+      {
+        "id": "GEO-037",
+        "category": 0,
+        "question": "What is the largest island in the Mediterranean Sea?",
+        "answer": "Sicily",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-037",
+        "category": 1,
+        "question": "Who sang the hit “Man I Need”?",
+        "answer": "Olivia Dean",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-037",
+        "category": 2,
+        "question": "Which huge line of defences did Chinese rulers build to help keep out invading armies?",
+        "answer": "The Great Wall of China",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-037",
+        "category": 3,
+        "question": "What is the name of the short Japanese poem often written in English in three lines of five, seven and five syllables?",
+        "answer": "Haiku",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-037",
+        "category": 4,
+        "question": "What is the name for a rock from space that reaches the ground?",
+        "answer": "Meteorite",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-037",
+        "category": 5,
+        "question": "What do cricketers call a score of 100 runs by one batter in an innings?",
+        "answer": "A century",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-038",
+    "entries": [
+      {
+        "id": "GEO-038",
+        "category": 0,
+        "question": "Which river passes through Paris?",
+        "answer": "Seine",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-038",
+        "category": 1,
+        "question": "Which animal finishes the film title The Boy, the Mole, the Fox and the ...?",
+        "answer": "Horse",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-038",
+        "category": 2,
+        "question": "Which disease caused the global pandemic declared in 2020?",
+        "answer": "COVID-19",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-038",
+        "category": 3,
+        "question": "Who wrote the book The Tale of Peter Rabbit?",
+        "answer": "Beatrix Potter",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-038",
+        "category": 4,
+        "question": "Which two organs in your chest take oxygen from the air when you breathe in?",
+        "answer": "Lungs",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-038",
+        "category": 5,
+        "question": "Which martial art from Korea is famous for its high kicks?",
+        "answer": "Taekwondo",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-039",
+    "entries": [
+      {
+        "id": "GEO-039",
+        "category": 0,
+        "question": "What is the capital of Iceland?",
+        "answer": "Reykjavík",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-039",
+        "category": 1,
+        "question": "What's the name of Danger Mouse's sidekick?",
+        "answer": "Penfold",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-039",
+        "category": 2,
+        "question": "Which French general became emperor in 1804?",
+        "answer": "Napoleon Bonaparte",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-039",
+        "category": 3,
+        "question": "Which street artist created *Girl with Balloon*, showing a girl reaching towards a red heart-shaped balloon?",
+        "answer": "Banksy",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-039",
+        "category": 4,
+        "question": "What is the centre of an atom called?",
+        "answer": "Nucleus",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-039",
+        "category": 5,
+        "question": "In which athletics event do you run up and leap as far as you can in one jump into sand?",
+        "answer": "Long jump",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-040",
+    "entries": [
+      {
+        "id": "GEO-040",
+        "category": 0,
+        "question": "Which Scottish lake is said to have a monster called Nessie?",
+        "answer": "Loch Ness",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-040",
+        "category": 1,
+        "question": "Which girl band sang “Wannabe”?",
+        "answer": "Spice Girls",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-040",
+        "category": 2,
+        "question": "Which English king had six wives?",
+        "answer": "Henry VIII",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-040",
+        "category": 3,
+        "question": "Who wrote the *Malory Towers* books about Darrell Rivers and her boarding school friends?",
+        "answer": "Enid Blyton",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-040",
+        "category": 4,
+        "question": "What turns the blades of the tall turbines you see out at sea?",
+        "answer": "The wind",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-040",
+        "category": 5,
+        "question": "What do you call a picture made from lots of little pieces of tile or coloured glass?",
+        "answer": "A mosaic",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-041",
+    "entries": [
+      {
+        "id": "GEO-041",
+        "category": 0,
+        "question": "Which sea lies between Saudi Arabia and Africa?",
+        "answer": "Red Sea",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-041",
+        "category": 1,
+        "question": "What is Tintin's dog called in the English version of the film?",
+        "answer": "Snowy",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-041",
+        "category": 2,
+        "question": "Which young pharaoh’s tomb did Howard Carter find in Egypt in 1922?",
+        "answer": "Tutankhamun (King Tut)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-041",
+        "category": 3,
+        "question": "Which character in the *Mr Men* books has arms so long he can reach the fridge from his bedroom?",
+        "answer": "Mr Tickle",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-041",
+        "category": 4,
+        "question": "Which planet rotates almost on its side?",
+        "answer": "Uranus",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-041",
+        "category": 5,
+        "question": "Which sport uses a foil, épée or sabre?",
+        "answer": "Fencing",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-042",
+    "entries": [
+      {
+        "id": "GEO-042",
+        "category": 0,
+        "question": "What is the highest mountain in Japan?",
+        "answer": "Mount Fuji",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-042",
+        "category": 1,
+        "question": "What kind of animal is police officer Judy Hopps in Zootropolis?",
+        "answer": "A rabbit",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-042",
+        "category": 2,
+        "question": "Which Scottish-born inventor took out a patent for the telephone in 1876?",
+        "answer": "Alexander Graham Bell",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-042",
+        "category": 3,
+        "question": "What is the name of the Japanese art of folding paper into shapes?",
+        "answer": "Origami",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-042",
+        "category": 4,
+        "question": "What is the name for a scientist who studies weather?",
+        "answer": "Meteorologist",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-042",
+        "category": 5,
+        "question": "Which board game has properties such as Mayfair and Park Lane in its UK version?",
+        "answer": "Monopoly",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-043",
+    "entries": [
+      {
+        "id": "GEO-043",
+        "category": 0,
+        "question": "What is the capital of Peru?",
+        "answer": "Lima",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-043",
+        "category": 1,
+        "question": "Which musical set on a Greek island uses ABBA songs?",
+        "answer": "Mamma Mia!",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-043",
+        "category": 2,
+        "question": "Which French king was nicknamed the Sun King and held court at Versailles?",
+        "answer": "Louis XIV",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-043",
+        "category": 3,
+        "question": "Which poet wrote The Tyger?",
+        "answer": "William Blake",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-043",
+        "category": 4,
+        "question": "Which part of the eye controls how much light enters?",
+        "answer": "Iris",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-043",
+        "category": 5,
+        "question": "What are the barriers called that sprinters jump over as they race along a track?",
+        "answer": "Hurdles",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-044",
+    "entries": [
+      {
+        "id": "GEO-044",
+        "category": 0,
+        "question": "Which East African country has Nairobi as its capital?",
+        "answer": "Kenya",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-044",
+        "category": 1,
+        "question": "Which girl group had a hit with “Wings” in 2012?",
+        "answer": "Little Mix",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-044",
+        "category": 2,
+        "question": "Which queen of the Mbundu people resisted Portuguese rule in what is now Angola in the 1600s?",
+        "answer": "Queen Nzinga (Njinga)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-044",
+        "category": 3,
+        "question": "Who wrote the novel Black Beauty?",
+        "answer": "Anna Sewell",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-044",
+        "category": 4,
+        "question": "What do you call an animal that eats both plants and animals?",
+        "answer": "Omnivore",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-044",
+        "category": 5,
+        "question": "Which country plays its home rugby union matches at Murrayfield in Edinburgh?",
+        "answer": "Scotland",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-045",
+    "entries": [
+      {
+        "id": "GEO-045",
+        "category": 0,
+        "question": "Which strait separates Spain and Morocco?",
+        "answer": "Strait of Gibraltar",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-045",
+        "category": 1,
+        "question": "Which film features a family who are superheroes called the Parrs?",
+        "answer": "The Incredibles",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-045",
+        "category": 2,
+        "question": "Which English king agreed to Magna Carta in 1215?",
+        "answer": "King John",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-045",
+        "category": 3,
+        "question": "Which Australian city has an opera house with a roof that looks like white sails?",
+        "answer": "Sydney",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-045",
+        "category": 4,
+        "question": "What is the name of the path a planet follows around a star?",
+        "answer": "Orbit",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-045",
+        "category": 5,
+        "question": "Which country won the women's FIFA World Cup in 2023?",
+        "answer": "Spain",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-046",
+    "entries": [
+      {
+        "id": "GEO-046",
+        "category": 0,
+        "question": "What do we call a huge mass of ice that moves slowly down a mountain?",
+        "answer": "A glacier",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-046",
+        "category": 1,
+        "question": "What type of animal is Gumball Watterson in The Amazing World of Gumball?",
+        "answer": "A cat",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-046",
+        "category": 2,
+        "question": "Which ancient Greek thinker taught Alexander the Great?",
+        "answer": "Aristotle",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-046",
+        "category": 3,
+        "question": "Which animal knocks on Sophie’s door and eats all the food in Judith Kerr’s story?",
+        "answer": "A tiger",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-046",
+        "category": 4,
+        "question": "In coding, what do you call a set of instructions that runs over and over again?",
+        "answer": "A loop",
+        "difficulty": "medium",
+        "fact": "You can use a loop to make a BBC micro:bit keep checking whether it's dark enough to switch on a nightlight.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-046",
+        "category": 5,
+        "question": "Which word game has you race against a timer to find words on a grid of letter dice?",
+        "answer": "Boggle",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-047",
+    "entries": [
+      {
+        "id": "GEO-047",
+        "category": 0,
+        "question": "Which country is home to the Galápagos Islands?",
+        "answer": "Ecuador",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-047",
+        "category": 1,
+        "question": "In Billy Elliot the Musical, what kind of dancing does Billy learn?",
+        "answer": "Ballet",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-047",
+        "category": 2,
+        "question": "Which Jewish girl wrote a diary while hiding with her family in Amsterdam during the Second World War?",
+        "answer": "Anne Frank",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-047",
+        "category": 3,
+        "question": "What is the name of the painting technique that builds a picture with tiny dots of colour?",
+        "answer": "Pointillism",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-047",
+        "category": 4,
+        "question": "What is the name of the smallest unit of an element that keeps its properties?",
+        "answer": "Atom",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-047",
+        "category": 5,
+        "question": "What is the name of the race that combines swimming, cycling and running?",
+        "answer": "Triathlon",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-048",
+    "entries": [
+      {
+        "id": "GEO-048",
+        "category": 0,
+        "question": "What is the capital of Norway?",
+        "answer": "Oslo",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-048",
+        "category": 1,
+        "question": "What is Hiccup's dragon called in How to Train Your Dragon?",
+        "answer": "Toothless",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-048",
+        "category": 2,
+        "question": "Which rover landed on Mars in February 2021?",
+        "answer": "Perseverance",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-048",
+        "category": 3,
+        "question": "Who created the comic-book character Tintin?",
+        "answer": "Hergé",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-048",
+        "category": 4,
+        "question": "Which direction does the star called Polaris help you find on a clear night in Britain?",
+        "answer": "North",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-048",
+        "category": 5,
+        "question": "In which sport do you use small bats to hit a light ball over a net on a table?",
+        "answer": "Table tennis (ping-pong)",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-049",
+    "entries": [
+      {
+        "id": "GEO-049",
+        "category": 0,
+        "question": "Which mountain in Scotland is the highest in the UK?",
+        "answer": "Ben Nevis",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-049",
+        "category": 1,
+        "question": "Which Scottish singer had a hit with “Someone You Loved”?",
+        "answer": "Lewis Capaldi",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-049",
+        "category": 2,
+        "question": "Which explorer led the Antarctic expedition whose ship, Endurance, became trapped in ice?",
+        "answer": "Ernest Shackleton",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-049",
+        "category": 3,
+        "question": "What is the name of the famous domed building in India built by Shah Jahan?",
+        "answer": "Taj Mahal",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-049",
+        "category": 4,
+        "question": "What is the change from a gas into a liquid called?",
+        "answer": "Condensation",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-049",
+        "category": 5,
+        "question": "Which country hosted the first modern Olympic Games in 1896?",
+        "answer": "Greece",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-050",
+    "entries": [
+      {
+        "id": "GEO-050",
+        "category": 0,
+        "question": "What is the world's largest coral reef system?",
+        "answer": "Great Barrier Reef",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-050",
+        "category": 1,
+        "question": "Which famous sword does Alex find in The Kid Who Would Be King?",
+        "answer": "Excalibur",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-050",
+        "category": 2,
+        "question": "Which iron tower was built in Paris for the 1889 World’s Fair?",
+        "answer": "The Eiffel Tower",
+        "difficulty": "medium",
+        "fact": "Gustave Eiffel’s company built it.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-050",
+        "category": 3,
+        "question": "Which Greek god carried a trident and ruled the sea?",
+        "answer": "Poseidon",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-050",
+        "category": 4,
+        "question": "Which animal is the only mammal capable of true flight?",
+        "answer": "Bat",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-050",
+        "category": 5,
+        "question": "Which flower gives the England women's rugby union team its nickname?",
+        "answer": "Rose",
+        "difficulty": "medium",
+        "fact": "The team are known as the Red Roses.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-051",
+    "entries": [
+      {
+        "id": "GEO-051",
+        "category": 0,
+        "question": "What is the capital of Northern Ireland?",
+        "answer": "Belfast",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-051",
+        "category": 1,
+        "question": "What is the surname of the headmistress in Matilda the Musical?",
+        "answer": "Trunchbull",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-051",
+        "category": 2,
+        "question": "Which leader united the Mongol tribes and built an empire across Asia?",
+        "answer": "Genghis Khan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-051",
+        "category": 3,
+        "question": "Who wrote the book The Borrowers?",
+        "answer": "Mary Norton",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-051",
+        "category": 4,
+        "question": "What proteins in your blood recognise specific germs and help fight them off?",
+        "answer": "Antibodies",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-051",
+        "category": 5,
+        "question": "Which sport uses a bow to shoot arrows at a target?",
+        "answer": "Archery",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-052",
+    "entries": [
+      {
+        "id": "GEO-052",
+        "category": 0,
+        "question": "What is the capital of Nepal?",
+        "answer": "Kathmandu",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-052",
+        "category": 1,
+        "question": "What kind of animals are the Jellicles in Andrew Lloyd Webber's musical?",
+        "answer": "Cats",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-052",
+        "category": 2,
+        "question": "Which crop failed in Ireland in the 1840s, leaving many families without enough food?",
+        "answer": "Potatoes",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-052",
+        "category": 3,
+        "question": "What big yellow flowers did Vincent van Gogh paint in a vase in Arles?",
+        "answer": "Sunflowers",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-052",
+        "category": 4,
+        "question": "Which British mammal has a black-and-white striped face and lives in an underground home called a sett?",
+        "answer": "Badger",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-052",
+        "category": 5,
+        "question": "Which cricket player stands just behind the stumps to catch balls the batter misses?",
+        "answer": "Wicketkeeper",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-053",
+    "entries": [
+      {
+        "id": "GEO-053",
+        "category": 0,
+        "question": "Which mountain is highest in Africa?",
+        "answer": "Mount Kilimanjaro",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-053",
+        "category": 1,
+        "question": "Which band recorded “A Sky Full of Stars”?",
+        "answer": "Coldplay",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-053",
+        "category": 2,
+        "question": "Which leader became the first president of the Republic of Turkey?",
+        "answer": "Mustafa Kemal Atatürk",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-053",
+        "category": 3,
+        "question": "What is the name of the boy who lives in Neverland in J. M. Barrie's play?",
+        "answer": "Peter Pan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-053",
+        "category": 4,
+        "question": "What is the name of the instrument used to measure temperature?",
+        "answer": "Thermometer",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-053",
+        "category": 5,
+        "question": "Which athlete is known as the fastest man after winning Olympic 100-metre titles for Jamaica?",
+        "answer": "Usain Bolt",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-054",
+    "entries": [
+      {
+        "id": "GEO-054",
+        "category": 0,
+        "question": "What do we call land with water on three sides that still joins the mainland?",
+        "answer": "A peninsula",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-054",
+        "category": 1,
+        "question": "Which film tells the story of a rat who dreams of becoming a chef in Paris?",
+        "answer": "Ratatouille",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-054",
+        "category": 2,
+        "question": "Who became the first Black president of the United States in 2009?",
+        "answer": "Barack Obama",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-054",
+        "category": 3,
+        "question": "In Michael Rosen’s *We’re Going on a Bear Hunt*, where does the family find the bear?",
+        "answer": "A cave",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-054",
+        "category": 4,
+        "question": "Which planet is farthest from the Sun among the eight planets?",
+        "answer": "Neptune",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-054",
+        "category": 5,
+        "question": "Which Japanese martial art has a name that means “empty hand”?",
+        "answer": "Karate",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-055",
+    "entries": [
+      {
+        "id": "GEO-055",
+        "category": 0,
+        "question": "Which country is home to Dubrovnik?",
+        "answer": "Croatia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-055",
+        "category": 1,
+        "question": "Which animated film features a panda named Po?",
+        "answer": "Kung Fu Panda",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-055",
+        "category": 2,
+        "question": "Who was the first woman to fly in space?",
+        "answer": "Valentina Tereshkova",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-055",
+        "category": 3,
+        "question": "Which art style did Picasso and Braque develop by showing different sides of an object in the same picture?",
+        "answer": "Cubism",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-055",
+        "category": 4,
+        "question": "What do you call a material that lets electricity flow through it easily?",
+        "answer": "Conductor",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-055",
+        "category": 5,
+        "question": "Which sport is played on ice with stones that players slide towards a target?",
+        "answer": "Curling",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-056",
+    "entries": [
+      {
+        "id": "GEO-056",
+        "category": 0,
+        "question": "What is the capital of Portugal?",
+        "answer": "Lisbon",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-056",
+        "category": 1,
+        "question": "Which sport do Dug and his tribe play in Early Man?",
+        "answer": "Football",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-056",
+        "category": 2,
+        "question": "In which country did Allied troops land on the beaches of Normandy on D-Day?",
+        "answer": "France",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-056",
+        "category": 3,
+        "question": "Who wrote the book Heidi?",
+        "answer": "Johanna Spyri",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-056",
+        "category": 4,
+        "question": "Who invented the World Wide Web?",
+        "answer": "Tim Berners-Lee",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-056",
+        "category": 5,
+        "question": "What is the name of the annual rugby union tournament between England, France, Ireland, Italy, Scotland and Wales?",
+        "answer": "Six Nations Championship",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-057",
+    "entries": [
+      {
+        "id": "GEO-057",
+        "category": 0,
+        "question": "Which river flows through Budapest?",
+        "answer": "Danube",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-057",
+        "category": 1,
+        "question": "Which singer released the album 25 in 2015?",
+        "answer": "Adele",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-057",
+        "category": 2,
+        "question": "What short name was given to the bombing of London and other British cities in 1940 and 1941?",
+        "answer": "The Blitz",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-057",
+        "category": 3,
+        "question": "Which Italian city has a famous bell tower that leans to one side?",
+        "answer": "Pisa",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-057",
+        "category": 4,
+        "question": "What is the name of the process by which a caterpillar becomes a butterfly?",
+        "answer": "Metamorphosis",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-057",
+        "category": 5,
+        "question": "In which Olympic team sport do players swim and throw a ball into a goal?",
+        "answer": "Water polo",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-058",
+    "entries": [
+      {
+        "id": "GEO-058",
+        "category": 0,
+        "question": "Which desert covers parts of Mongolia and China?",
+        "answer": "Gobi Desert",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-058",
+        "category": 1,
+        "question": "What is the Doctor's time machine called in Doctor Who?",
+        "answer": "The TARDIS",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-058",
+        "category": 2,
+        "question": "What name do we give the sailors from Scandinavia who raided and settled in Britain from the late 700s?",
+        "answer": "Vikings",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-058",
+        "category": 3,
+        "question": "What is the name of the Greek goddess of wisdom?",
+        "answer": "Athena",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-058",
+        "category": 4,
+        "question": "What do we call the bundles of DNA found in 23 pairs in most human cells?",
+        "answer": "Chromosomes",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-058",
+        "category": 5,
+        "question": "Which board game has letter tiles and squares marked ‘triple word score’?",
+        "answer": "Scrabble",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-059",
+    "entries": [
+      {
+        "id": "GEO-059",
+        "category": 0,
+        "question": "Which mountain range separates France and Spain?",
+        "answer": "The Pyrenees",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-059",
+        "category": 1,
+        "question": "Where in the house does the tiny family in The Borrowers live?",
+        "answer": "Under the floorboards",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-059",
+        "category": 2,
+        "question": "Who was the first woman to become prime minister of India?",
+        "answer": "Indira Gandhi",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-059",
+        "category": 3,
+        "question": "Who wrote the book Coraline?",
+        "answer": "Neil Gaiman",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-059",
+        "category": 4,
+        "question": "What do we call it when a plant loses water vapour through its leaves?",
+        "answer": "Transpiration",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-059",
+        "category": 5,
+        "question": "How many hours does the famous day-and-night motor race at Le Mans last?",
+        "answer": "24 hours",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-060",
+    "entries": [
+      {
+        "id": "GEO-060",
+        "category": 0,
+        "question": "What is a green patch in a desert where water helps plants grow?",
+        "answer": "An oasis",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-060",
+        "category": 1,
+        "question": "Who sang the original version of “I'm Still Standing”?",
+        "answer": "Elton John",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-060",
+        "category": 2,
+        "question": "Which British admiral died at the Battle of Trafalgar in 1805?",
+        "answer": "Horatio Nelson (Lord Nelson)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-060",
+        "category": 3,
+        "question": "Which Mexican artist painted the self-portrait with a thorn necklace?",
+        "answer": "Frida Kahlo",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-060",
+        "category": 4,
+        "question": "Which scientist is credited with discovering penicillin in 1928?",
+        "answer": "Alexander Fleming",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-060",
+        "category": 5,
+        "question": "In tennis, what is the score called when a player wins the point just after deuce?",
+        "answer": "Advantage",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-061",
+    "entries": [
+      {
+        "id": "GEO-061",
+        "category": 0,
+        "question": "Which lake is shared by Tanzania, Uganda and Kenya?",
+        "answer": "Lake Victoria",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-061",
+        "category": 1,
+        "question": "Who wants to turn the puppies into a fur coat in 101 Dalmatians?",
+        "answer": "Cruella de Vil",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-061",
+        "category": 2,
+        "question": "What two-word name was given to the plague that spread across Europe in the 1300s?",
+        "answer": "The Black Death",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-061",
+        "category": 3,
+        "question": "What is the name of the famous stone circle in Wiltshire, England?",
+        "answer": "Stonehenge",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-061",
+        "category": 4,
+        "question": "What is the name of the scale used to measure how acidic a liquid is?",
+        "answer": "pH scale",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-061",
+        "category": 5,
+        "question": "Which sport is played on horseback using a long-handled mallet?",
+        "answer": "Polo",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-062",
+    "entries": [
+      {
+        "id": "GEO-062",
+        "category": 0,
+        "question": "Which country is home to Amsterdam and Rotterdam?",
+        "answer": "The Netherlands",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-062",
+        "category": 1,
+        "question": "What kind of place do the Furchester family of monsters run?",
+        "answer": "A hotel",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-062",
+        "category": 2,
+        "question": "Which empire built a network of roads through the Andes around Cusco in Peru?",
+        "answer": "The Inca Empire",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-062",
+        "category": 3,
+        "question": "What do you call a poem whose first letters spell out a word when read down the page?",
+        "answer": "An acrostic",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-062",
+        "category": 4,
+        "question": "Which small British bird has a bright blue back and dives into rivers to catch fish?",
+        "answer": "Kingfisher",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-062",
+        "category": 5,
+        "question": "Which city hosted the 2024 Summer Olympic Games?",
+        "answer": "Paris",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-063",
+    "entries": [
+      {
+        "id": "GEO-063",
+        "category": 0,
+        "question": "Which sea lies off the east coast of England?",
+        "answer": "The North Sea",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-063",
+        "category": 1,
+        "question": "Which singer was the lead singer of Queen?",
+        "answer": "Freddie Mercury",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-063",
+        "category": 2,
+        "question": "Which Portuguese explorer began the first expedition to sail around the world, but died before it was completed?",
+        "answer": "Ferdinand Magellan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-063",
+        "category": 3,
+        "question": "In the Chinese story *Journey to the West*, what kind of animal is the hero Sun Wukong?",
+        "answer": "A monkey",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-063",
+        "category": 4,
+        "question": "What do scientists call the variety of living things in an area?",
+        "answer": "Biodiversity",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-063",
+        "category": 5,
+        "question": "In which word puzzle do you solve clues labelled ‘across’ and ‘down’?",
+        "answer": "Crossword",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-064",
+    "entries": [
+      {
+        "id": "GEO-064",
+        "category": 0,
+        "question": "Which long, thin country lies between the Andes and the Pacific Ocean?",
+        "answer": "Chile",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-064",
+        "category": 1,
+        "question": "What is the name of the ordinary builder who becomes a hero in The Lego Movie?",
+        "answer": "Emmet",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-064",
+        "category": 2,
+        "question": "Which organisation was set up in 1945 to help countries work together for peace?",
+        "answer": "The United Nations",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-064",
+        "category": 3,
+        "question": "What is the name of the art movement that includes Salvador Dalí's melting clocks?",
+        "answer": "Surrealism",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-064",
+        "category": 4,
+        "question": "Which organs filter waste from the blood and make urine?",
+        "answer": "Kidneys",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-064",
+        "category": 5,
+        "question": "Which country won the men's Rugby World Cup in 2019?",
+        "answer": "South Africa",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-065",
+    "entries": [
+      {
+        "id": "GEO-065",
+        "category": 0,
+        "question": "What is the highest mountain in Wales?",
+        "answer": "Yr Wyddfa (Snowdon)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-065",
+        "category": 1,
+        "question": "In Arthur Christmas, whose son is Arthur?",
+        "answer": "Father Christmas (Santa Claus)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-065",
+        "category": 2,
+        "question": "Which Moroccan traveller’s journeys through Africa and Asia in the 1300s are told in a book called the Rihla?",
+        "answer": "Ibn Battuta",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-065",
+        "category": 3,
+        "question": "Which London bridge lifts its road to let tall ships sail along the Thames?",
+        "answer": "Tower Bridge",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-065",
+        "category": 4,
+        "question": "Which ancient Greek thinker is linked to a principle about objects floating in water?",
+        "answer": "Archimedes",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-065",
+        "category": 5,
+        "question": "What do you call a bike with two seats and two sets of pedals, one behind the other?",
+        "answer": "A tandem",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-066",
+    "entries": [
+      {
+        "id": "GEO-066",
+        "category": 0,
+        "question": "Which huge canyon in the USA did the Colorado River carve?",
+        "answer": "The Grand Canyon",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-066",
+        "category": 1,
+        "question": "Which musical includes the songs Do-Re-Mi and My Favorite Things?",
+        "answer": "The Sound of Music",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-066",
+        "category": 2,
+        "question": "Which civil rights leader gave the ‘I Have a Dream’ speech in 1963?",
+        "answer": "Martin Luther King Jr",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-066",
+        "category": 3,
+        "question": "Who wrote *The Story of Tracy Beaker*?",
+        "answer": "Jacqueline Wilson",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-066",
+        "category": 4,
+        "question": "What do we call the part of a computer that carries out instructions and acts like its brain?",
+        "answer": "Processor (accept CPU)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-066",
+        "category": 5,
+        "question": "Which football player captained Argentina to the 2022 World Cup title?",
+        "answer": "Lionel Messi",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-067",
+    "entries": [
+      {
+        "id": "GEO-067",
+        "category": 0,
+        "question": "Which mountain range runs along western South America?",
+        "answer": "Andes",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-067",
+        "category": 1,
+        "question": "Which singer took “Space Man” to Eurovision for the UK in 2022?",
+        "answer": "Sam Ryder",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-067",
+        "category": 2,
+        "question": "Which West African empire did the famously wealthy Mansa Musa rule in the 1300s?",
+        "answer": "The Mali Empire",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-067",
+        "category": 3,
+        "question": "What is the name of the ancient Greek hero who defeated the Minotaur?",
+        "answer": "Theseus",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-067",
+        "category": 4,
+        "question": "Which element has the chemical symbol Fe?",
+        "answer": "Iron",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-067",
+        "category": 5,
+        "question": "Which Tunisian tennis player reached the Wimbledon women's singles final in both 2022 and 2023?",
+        "answer": "Ons Jabeur",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-068",
+    "entries": [
+      {
+        "id": "GEO-068",
+        "category": 0,
+        "question": "What do we call the land that builds up when a river drops sand and mud at its mouth?",
+        "answer": "A delta",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-068",
+        "category": 1,
+        "question": "What is the name of the boy swept overboard in Kensuke's Kingdom?",
+        "answer": "Michael",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-068",
+        "category": 2,
+        "question": "Which Scottish king won the Battle of Bannockburn in 1314?",
+        "answer": "Robert the Bruce (Robert I)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-068",
+        "category": 3,
+        "question": "Which artist painted the work called The Son of Man, showing a face hidden by an apple?",
+        "answer": "René Magritte",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-068",
+        "category": 4,
+        "question": "What computer provides files or services to other computers on a network?",
+        "answer": "Server",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-068",
+        "category": 5,
+        "question": "What is the special chess move in which the king and a rook both move on the same turn?",
+        "answer": "Castling",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-069",
+    "entries": [
+      {
+        "id": "GEO-069",
+        "category": 0,
+        "question": "Which river flows through Wales and England and is the longest in the UK?",
+        "answer": "The Severn",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-069",
+        "category": 1,
+        "question": "What is the surname of the family of underwater explorers in the cartoon The Deep?",
+        "answer": "Nekton",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-069",
+        "category": 2,
+        "question": "Which British suffragette founded the Women’s Social and Political Union with her daughters to win votes for women?",
+        "answer": "Emmeline Pankhurst",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-069",
+        "category": 3,
+        "question": "Which Finnish writer and artist created the Moomins?",
+        "answer": "Tove Jansson",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-069",
+        "category": 4,
+        "question": "During a total lunar eclipse, the Moon moves into the darkest part of Earth's shadow. What is this part called?",
+        "answer": "Umbra",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-069",
+        "category": 5,
+        "question": "Which Kenyan runner won the men's marathon at the 2020 Tokyo Olympics?",
+        "answer": "Eliud Kipchoge",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-070",
+    "entries": [
+      {
+        "id": "GEO-070",
+        "category": 0,
+        "question": "Which large island country lies just off Mozambique in the Indian Ocean?",
+        "answer": "Madagascar",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-070",
+        "category": 1,
+        "question": "Who sang the original hit “Never Gonna Give You Up”?",
+        "answer": "Rick Astley",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-070",
+        "category": 2,
+        "question": "What do we call the time when machines in factories began to replace work done by hand in Britain?",
+        "answer": "The Industrial Revolution",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-070",
+        "category": 3,
+        "question": "Which architect took over the design of Barcelona’s Sagrada Família in 1883?",
+        "answer": "Antoni Gaudí (Gaudí)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-070",
+        "category": 4,
+        "question": "What tubes carry water from a plant’s roots towards its leaves?",
+        "answer": "Xylem",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-070",
+        "category": 5,
+        "question": "Which sport includes the events slalom and downhill on snow?",
+        "answer": "Alpine skiing",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-071",
+    "entries": [
+      {
+        "id": "GEO-071",
+        "category": 0,
+        "question": "Which sea lies north of Turkey?",
+        "answer": "Black Sea",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-071",
+        "category": 1,
+        "question": "Whose six wives take to the stage as pop stars in the musical Six?",
+        "answer": "Henry VIII",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-071",
+        "category": 2,
+        "question": "Which German inventor used movable metal letters to print a famous Bible in the 1400s?",
+        "answer": "Johannes Gutenberg",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-071",
+        "category": 3,
+        "question": "What is the name of the ancient Greek muse of epic poetry?",
+        "answer": "Calliope",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-071",
+        "category": 4,
+        "question": "What is the name for a substance that speeds up a chemical reaction without being used up?",
+        "answer": "Catalyst",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-071",
+        "category": 5,
+        "question": "Who was the first woman to win an Olympic boxing gold medal for Great Britain?",
+        "answer": "Nicola Adams",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-072",
+    "entries": [
+      {
+        "id": "GEO-072",
+        "category": 0,
+        "question": "Which country is home to Lahore?",
+        "answer": "Pakistan",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-072",
+        "category": 1,
+        "question": "In Wolfwalkers, what is the name of the young hunter who meets Mebh in Ireland?",
+        "answer": "Robyn",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-072",
+        "category": 2,
+        "question": "Which European country did Brazil win independence from in 1822?",
+        "answer": "Portugal",
+        "difficulty": "hard",
+        "fact": "The Portuguese king’s son declared independence and became Brazil’s emperor.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-072",
+        "category": 3,
+        "question": "What is the name of the new boy from Syria in Onjali Q. Raúf’s *The Boy at the Back of the Class*?",
+        "answer": "Ahmet",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-072",
+        "category": 4,
+        "question": "What is the name of the larger of Mars’s two moons?",
+        "answer": "Phobos",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-072",
+        "category": 5,
+        "question": "What is the name of the Irish team game like hurling that is played by women and girls?",
+        "answer": "Camogie",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-073",
+    "entries": [
+      {
+        "id": "GEO-073",
+        "category": 0,
+        "question": "Which place on the coast of Northern Ireland has about 40,000 stone columns?",
+        "answer": "The Giant's Causeway",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-073",
+        "category": 1,
+        "question": "Which British singer had a hit with “Murder on the Dancefloor”?",
+        "answer": "Sophie Ellis-Bextor",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-073",
+        "category": 2,
+        "question": "Which German machine made secret messages that Alan Turing’s team helped to read during the Second World War?",
+        "answer": "Enigma",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-073",
+        "category": 3,
+        "question": "Which French artist made *Little Dancer Aged Fourteen*, a sculpture of a young ballet dancer?",
+        "answer": "Edgar Degas",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-073",
+        "category": 4,
+        "question": "What is the name of the machine that changes electrical energy into movement?",
+        "answer": "Electric motor",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-073",
+        "category": 5,
+        "question": "In a cycle race like the Tour de France, what is the main group of riders called?",
+        "answer": "The peloton",
+        "difficulty": "hard",
+        "fact": "Riding close behind another cyclist saves energy.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-074",
+    "entries": [
+      {
+        "id": "GEO-074",
+        "category": 0,
+        "question": "What long word starting with A means a group of islands?",
+        "answer": "An archipelago",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-074",
+        "category": 1,
+        "question": "In Aardman's film The Pirates!, what prize does the Pirate Captain dream of winning?",
+        "answer": "Pirate of the Year",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-074",
+        "category": 2,
+        "question": "Which Jamaican-born nurse set up the British Hotel to help soldiers in the Crimean War?",
+        "answer": "Mary Seacole",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-074",
+        "category": 3,
+        "question": "What is the name of the art technique of painting on wet plaster?",
+        "answer": "Fresco",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-074",
+        "category": 4,
+        "question": "What do we call the long-term average pattern of weather in a place?",
+        "answer": "Climate",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-074",
+        "category": 5,
+        "question": "What is the name of the puzzle in which you arrange seven flat shapes to make a picture?",
+        "answer": "Tangram",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-075",
+    "entries": [
+      {
+        "id": "GEO-075",
+        "category": 0,
+        "question": "In Norway, what do we call a long, narrow arm of the sea with steep rocky sides?",
+        "answer": "A fjord (fiord)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-075",
+        "category": 1,
+        "question": "Under which London common do the Wombles live?",
+        "answer": "Wimbledon Common",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-075",
+        "category": 2,
+        "question": "What name was given to the warriors of medieval Japan who followed a code called bushido?",
+        "answer": "Samurai",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-075",
+        "category": 3,
+        "question": "Which Nigerian author wrote the children's book Chike and the River?",
+        "answer": "Chinua Achebe",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-075",
+        "category": 4,
+        "question": "What name is given to the body’s defence against germs?",
+        "answer": "Immune system",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-075",
+        "category": 5,
+        "question": "In which country did England play Spain in the Women's Euro 2025 final in Basel?",
+        "answer": "Switzerland",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-076",
+    "entries": [
+      {
+        "id": "GEO-076",
+        "category": 0,
+        "question": "Which island just south of mainland Australia is one of its states?",
+        "answer": "Tasmania",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-076",
+        "category": 1,
+        "question": "What is the name of the boy in the Irish animated film The Secret of Kells?",
+        "answer": "Brendan",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-076",
+        "category": 2,
+        "question": "Which family used a white rose as its badge in the Wars of the Roses?",
+        "answer": "The House of York",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-076",
+        "category": 3,
+        "question": "Which mythological creature is part lion, part goat and part serpent?",
+        "answer": "Chimera",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-076",
+        "category": 4,
+        "question": "What is the name of the protective layer of gas that absorbs much of the Sun's ultraviolet light?",
+        "answer": "Ozone layer",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-076",
+        "category": 5,
+        "question": "What do sprinters push their feet against at the start of a 100-metre race?",
+        "answer": "Starting blocks",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-077",
+    "entries": [
+      {
+        "id": "GEO-077",
+        "category": 0,
+        "question": "Which large island is an autonomous territory in the Kingdom of Denmark and is mostly ice-covered?",
+        "answer": "Greenland",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-077",
+        "category": 1,
+        "question": "The musical Oliver! is based on which Charles Dickens book?",
+        "answer": "Oliver Twist",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-077",
+        "category": 2,
+        "question": "What do we call the picture signs used in ancient Egyptian writing on tombs and temples?",
+        "answer": "Hieroglyphs (hieroglyphics)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-077",
+        "category": 3,
+        "question": "Who wrote the poem The Owl and the Pussy-cat?",
+        "answer": "Edward Lear",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-077",
+        "category": 4,
+        "question": "Dry ice turns straight from a solid into a gas. What is this change called?",
+        "answer": "Sublimation",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-077",
+        "category": 5,
+        "question": "Which country won the men's cricket World Cup in 2023?",
+        "answer": "Australia",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-078",
+    "entries": [
+      {
+        "id": "GEO-078",
+        "category": 0,
+        "question": "Which country has Copenhagen as its capital and more than 400 named islands?",
+        "answer": "Denmark",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-078",
+        "category": 1,
+        "question": "Which Australian singer had a hit with “Unstoppable”?",
+        "answer": "Sia",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-078",
+        "category": 2,
+        "question": "Which queen of the Iceni led a revolt against the Romans in Britain?",
+        "answer": "Boudica (Boudicca or Boadicea)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-078",
+        "category": 3,
+        "question": "Which Paris museum is known for brightly coloured pipes on its outside?",
+        "answer": "Centre Pompidou",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-078",
+        "category": 4,
+        "question": "Which scientist used a telescope to observe four large moons of Jupiter?",
+        "answer": "Galileo Galilei",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-078",
+        "category": 5,
+        "question": "Which Japanese sport involves wrestlers pushing each other out of a ring?",
+        "answer": "Sumo",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-079",
+    "entries": [
+      {
+        "id": "GEO-079",
+        "category": 0,
+        "question": "Which lake in Northern Ireland is the largest in the UK by area?",
+        "answer": "Lough Neagh",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-079",
+        "category": 1,
+        "question": "What's Sarah Jane's surname in The Sarah Jane Adventures?",
+        "answer": "Smith",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-079",
+        "category": 2,
+        "question": "Who was the first woman to lead the government of the United Kingdom?",
+        "answer": "Margaret Thatcher",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-079",
+        "category": 3,
+        "question": "What is the name of the long embroidered cloth that tells the story of the Battle of Hastings in 1066?",
+        "answer": "The Bayeux Tapestry",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-079",
+        "category": 4,
+        "question": "What is the name of the molecule that carries genetic instructions in living things?",
+        "answer": "DNA",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-079",
+        "category": 5,
+        "question": "Which England player scored three goals in the 1966 men's World Cup final?",
+        "answer": "Geoff Hurst",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-080",
+    "entries": [
+      {
+        "id": "GEO-080",
+        "category": 0,
+        "question": "What is the capital of Egypt, on the banks of the Nile?",
+        "answer": "Cairo",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-080",
+        "category": 1,
+        "question": "Which composer wrote the West End musical The Phantom of the Opera?",
+        "answer": "Andrew Lloyd Webber",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-080",
+        "category": 2,
+        "question": "Which young French woman helped lift the siege of Orléans in 1429?",
+        "answer": "Joan of Arc",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-080",
+        "category": 3,
+        "question": "What is the robot called in Peter Brown’s book *The Wild Robot*?",
+        "answer": "Roz",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-080",
+        "category": 4,
+        "question": "What type of simple machine is a seesaw?",
+        "answer": "Lever",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-080",
+        "category": 5,
+        "question": "In which game do you press down with a larger disc to flip little discs into a pot?",
+        "answer": "Tiddlywinks",
+        "difficulty": "hard",
+        "fact": "The larger disc is called a squidger.",
+        "tricksy": false
+      }
+    ]
+  }
+]

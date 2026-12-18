@@ -1,0 +1,4302 @@
+[
+  {
+    "id": "card-001",
+    "entries": [
+      {
+        "id": "GEO-001",
+        "category": 0,
+        "question": "Which North American capital hosted the opening match of the 2026 men's World Cup? A) Ottawa, B) Mexico City, C) Washington, DC, D) San José",
+        "answer": "Mexico City",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-001",
+        "category": 1,
+        "question": "Which former One Direction singer released Kiss All the Time. Disco, Occasionally. in 2026?",
+        "answer": "Harry Styles",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-001",
+        "category": 2,
+        "question": "Which document announcing the American colonies’ break with Britain turns 250 on 4 July 2026?",
+        "answer": "The Declaration of Independence",
+        "difficulty": "easy",
+        "fact": "Congress adopted it on 4 July 1776.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-001",
+        "category": 3,
+        "question": "Which novel won the Booker Prize 2026?",
+        "answer": "*The End of Everything*",
+        "difficulty": "easy",
+        "fact": "M. John Harrison’s 13th novel won the prize.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-001",
+        "category": 4,
+        "question": "In November 2026, engineers at Culham upgraded a machine that aims to harness the process that powers the Sun. What is that process called?",
+        "answer": "Nuclear fusion",
+        "difficulty": "easy",
+        "fact": "The new part weighed 12 tonnes and was designed to double the machine's heating power.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-001",
+        "category": 5,
+        "question": "How many teams played at the expanded 2026 men's football World Cup? A) 24, B) 32, C) 48, D) 64",
+        "answer": "48",
+        "difficulty": "easy",
+        "fact": "The previous tournament in Qatar had 32 teams.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-002",
+    "entries": [
+      {
+        "id": "GEO-002",
+        "category": 0,
+        "question": "Which country hosted the final of the 2026 men's World Cup? A) United States, B) Canada, C) Mexico, D) Brazil",
+        "answer": "United States",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-002",
+        "category": 1,
+        "question": "Who sang with Sam Fender on the 2026 BRIT Song of the Year, “Rein Me In”?",
+        "answer": "Olivia Dean",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-002",
+        "category": 2,
+        "question": "Which battle, 960 years ago in 2026, brought William of Normandy victory over Harold II? A) Battle of Bosworth, B) Battle of Agincourt, C) Battle of Hastings, D) Battle of Bannockburn",
+        "answer": "Battle of Hastings",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-002",
+        "category": 3,
+        "question": "Which honey-loving bear gave his name to A. A. Milne’s story collection that turned 100 in 2026?",
+        "answer": "Winnie-the-Pooh",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-002",
+        "category": 4,
+        "question": "In December 2026, UK researchers highlighted a disease-resistant version of the Maris Piper. Which vegetable is it?",
+        "answer": "Potato",
+        "difficulty": "easy",
+        "fact": "Scientists in Norwich developed the new variety, called Piperplus.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-002",
+        "category": 5,
+        "question": "Which home nation returned to the men's World Cup in 2026 for the first time since 1998? A) Wales, B) Scotland, C) England, D) Northern Ireland",
+        "answer": "Scotland",
+        "difficulty": "easy",
+        "fact": "Brazil and Morocco were in their group both times.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-003",
+    "entries": [
+      {
+        "id": "GEO-003",
+        "category": 0,
+        "question": "Which Austrian city hosted the Eurovision Song Contest for a third time in 2026? A) Innsbruck, B) Salzburg, C) Vienna, D) Graz",
+        "answer": "Vienna",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-003",
+        "category": 1,
+        "question": "Which former Take That singer released the album Britpop in 2026?",
+        "answer": "Robbie Williams",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-003",
+        "category": 2,
+        "question": "In 2026, whose patent for the telephone turns 150?",
+        "answer": "Alexander Graham Bell",
+        "difficulty": "easy",
+        "fact": "Bell received the patent on 7 March 1876.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-003",
+        "category": 3,
+        "question": "The 160th anniversary of Beatrix Potter’s birth fell in 2026. Which rabbit did she create? A) Bugs Bunny, B) Peter Rabbit, C) The White Rabbit, D) March Hare",
+        "answer": "Peter Rabbit",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-003",
+        "category": 4,
+        "question": "In January 2026, physicists reported using the hardest natural mineral to produce microwaves. Which gemstone did they use?",
+        "answer": "Diamond",
+        "difficulty": "easy",
+        "fact": "The researchers used tiny flaws in the crystal to generate the signal.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-003",
+        "category": 5,
+        "question": "Which London club took Paris Saint-Germain to penalties in the 2026 men's Champions League final? A) Chelsea, B) Tottenham Hotspur, C) West Ham United, D) Arsenal",
+        "answer": "Arsenal",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-004",
+    "entries": [
+      {
+        "id": "GEO-004",
+        "category": 0,
+        "question": "Which city on Lake Ontario hosted Canada's first home match of the 2026 men's World Cup? A) Ottawa, B) Vancouver, C) Toronto, D) Montreal",
+        "answer": "Toronto",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-004",
+        "category": 1,
+        "question": "Which former Beatle released The Boys of Dungeon Lane in 2026?",
+        "answer": "Paul McCartney",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-004",
+        "category": 2,
+        "question": "Which disaster that began in Pudding Lane reaches its 360th anniversary in 2026?",
+        "answer": "The Great Fire of London",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-004",
+        "category": 3,
+        "question": "Who wrote the 2026 Booker-shortlisted novel *The Disappearers*?",
+        "answer": "Marlon James",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-004",
+        "category": 4,
+        "question": "In January 2026, astronomers reported a rapidly spinning space rock between Mars and Jupiter. What do we call the rocks that form a belt there?",
+        "answer": "Asteroids",
+        "difficulty": "easy",
+        "fact": "The rock is about 710 metres across and spins once in less than two minutes.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-004",
+        "category": 5,
+        "question": "Which team completed a league and cup double by beating Brighton 4-0 in the 2026 Women's FA Cup final? A) Manchester City, B) Manchester United, C) Arsenal, D) Chelsea",
+        "answer": "Manchester City",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-005",
+    "entries": [
+      {
+        "id": "GEO-005",
+        "category": 0,
+        "question": "Which Canadian city on the Pacific coast welcomed Australian fans for the 2026 men's World Cup? A) Calgary, B) Halifax, C) Winnipeg, D) Vancouver",
+        "answer": "Vancouver",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-005",
+        "category": 1,
+        "question": "Whose children's book inspired the 2026 film The Magic Faraway Tree? A) Beatrix Potter, B) Roald Dahl, C) Enid Blyton, D) Jacqueline Wilson",
+        "answer": "Enid Blyton",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-005",
+        "category": 2,
+        "question": "In 2026, which city marks 130 years since it hosted the first modern Olympic Games?",
+        "answer": "Athens",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-005",
+        "category": 3,
+        "question": "Which Jonathan Swift book about a voyage to Lilliput turned 300 in 2026?",
+        "answer": "*Gulliver’s Travels*",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-005",
+        "category": 4,
+        "question": "True or false: A project announced in November 2026 aims to protect rainforest on Scotland's west coast.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "fact": "Scotland has temperate rainforest. Its damp woodlands are home to mosses, lichens and liverworts.",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-005",
+        "category": 5,
+        "question": "True or false: boxing featured at every Commonwealth Games from the first in 1930 through to 2026.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "fact": "There were 14 boxing titles up for grabs in 2026.",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-006",
+    "entries": [
+      {
+        "id": "GEO-006",
+        "category": 0,
+        "question": "In which country did Nagoya and Aichi Prefecture host the 2026 Asian Games? A) China, B) Japan, C) South Korea, D) Thailand",
+        "answer": "Japan",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-006",
+        "category": 1,
+        "question": "Who returned as Tommy Shelby in the 2026 Peaky Blinders film The Immortal Man?",
+        "answer": "Cillian Murphy",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-006",
+        "category": 2,
+        "question": "Which Scottish inventor demonstrated television to scientists in a London attic 100 years before 2026?",
+        "answer": "John Logie Baird",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-006",
+        "category": 3,
+        "question": "Which author of *Matilda* and *The BFG* would have turned 110 in 2026? A) Enid Blyton, B) Michael Morpurgo, C) Dick King-Smith, D) Roald Dahl",
+        "answer": "Roald Dahl",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-006",
+        "category": 4,
+        "question": "In 2026 the RSPB celebrated protection for seabirds on Rathlin Island. Which black-and-white seabird there has a large, colourful beak in summer?",
+        "answer": "Puffin",
+        "difficulty": "easy",
+        "fact": "Introduced ferrets used to raid seabird nests on the island, off the coast of County Antrim.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-006",
+        "category": 5,
+        "question": "Which Spaniard completed his career Grand Slam at the 2026 Australian Open? A) Rafael Nadal, B) Carlos Alcaraz, C) Alejandro Davidovich Fokina, D) Pablo Carreño Busta",
+        "answer": "Carlos Alcaraz",
+        "difficulty": "easy",
+        "fact": "He was just 22 when he beat Novak Djokovic in the final.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-007",
+    "entries": [
+      {
+        "id": "GEO-007",
+        "category": 0,
+        "question": "The path of the total solar eclipse on 12 August 2026 crossed Bilbao and Santander. In which country are both cities? A) Spain, B) France, C) Italy, D) Portugal",
+        "answer": "Spain",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-007",
+        "category": 1,
+        "question": "Who returned as Jonathan Pine in the second series of The Night Manager in 2026?",
+        "answer": "Tom Hiddleston",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-007",
+        "category": 2,
+        "question": "True or false: in February 2026, it’s 55 years since Britain switched to decimal currency.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "fact": "Decimal Day was 15 February 1971.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-007",
+        "category": 3,
+        "question": "Which poet won the 2026 Nobel Prize in Literature?",
+        "answer": "Anne Carson",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-007",
+        "category": 4,
+        "question": "A January 2026 study suggested that some tiny red dots seen by the Webb telescope hide objects whose gravity traps even light. What are these objects? A) Comets, B) Black holes, C) Red dwarf stars, D) Gas giant planets",
+        "answer": "Black holes",
+        "difficulty": "easy",
+        "fact": "The researchers think the black holes are surrounded by thick clouds of gas.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-007",
+        "category": 5,
+        "question": "Which Italian retained the Wimbledon men's singles title in 2026? A) Matteo Berrettini, B) Lorenzo Musetti, C) Jannik Sinner, D) Flavio Cobolli",
+        "answer": "Jannik Sinner",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-008",
+    "entries": [
+      {
+        "id": "GEO-008",
+        "category": 0,
+        "question": "Which Scottish island group held its 2026 folk festival in the town of Stromness? A) Inner Hebrides, B) Shetland, C) Orkney, D) Outer Hebrides",
+        "answer": "Orkney",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-008",
+        "category": 1,
+        "question": "The 2026 series A Knight of the Seven Kingdoms takes place a century before which fantasy drama?",
+        "answer": "Game of Thrones",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-008",
+        "category": 2,
+        "question": "Which British queen’s birth centenary falls on 21 April 2026?",
+        "answer": "Elizabeth II",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-008",
+        "category": 3,
+        "question": "July 2026 marked 230 years since the death of which Scottish poet associated with “Auld Lang Syne”?",
+        "answer": "Robert Burns",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-008",
+        "category": 4,
+        "question": "In December 2026, the Met Office predicted the UK's warmest year on record. Which temperature scale did it use, shown by the symbol °C?",
+        "answer": "Celsius",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-008",
+        "category": 5,
+        "question": "Which country retained the men's T20 World Cup on home soil in Ahmedabad in 2026?",
+        "answer": "India",
+        "difficulty": "easy",
+        "fact": "They beat New Zealand by 96 runs.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-009",
+    "entries": [
+      {
+        "id": "GEO-009",
+        "category": 0,
+        "question": "Which UK nation had an extra bank holiday for the World Cup on 15 June 2026? A) England, B) Scotland, C) Northern Ireland, D) Wales",
+        "answer": "Scotland",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-009",
+        "category": 1,
+        "question": "Which bear gave his name to the winner of Best New Musical at the 2026 Olivier Awards?",
+        "answer": "Paddington",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-009",
+        "category": 2,
+        "question": "Which stadium hosted England’s men’s World Cup final victory, 60 years ago in 2026?",
+        "answer": "Wembley Stadium",
+        "difficulty": "easy",
+        "fact": "England beat West Germany in the final.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-009",
+        "category": 3,
+        "question": "Which playwright, born in Stratford-upon-Avon, died 410 years before April 2026? A) Christopher Marlowe, B) Ben Jonson, C) William Shakespeare, D) John Webster",
+        "answer": "William Shakespeare",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-009",
+        "category": 4,
+        "question": "In January 2026, scientists reported that Veronika, a member of a Swiss dairy breed, used a broom to scratch herself. What kind of farm animal is she?",
+        "answer": "A cow",
+        "difficulty": "easy",
+        "fact": "She used the bristles on her back and the smoother handle on her sensitive belly.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-009",
+        "category": 5,
+        "question": "Which London cricket ground hosted the 2026 Women's T20 World Cup final between England and Australia?",
+        "answer": "Lord's",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-010",
+    "entries": [
+      {
+        "id": "GEO-010",
+        "category": 0,
+        "question": "On which continent could researchers at Concordia Station see a ring of sunlight during the eclipse of 17 February 2026? A) South America, B) Asia, C) Africa, D) Antarctica",
+        "answer": "Antarctica",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-010",
+        "category": 1,
+        "question": "True or false: In Shaun the Sheep's 2026 film The Beast of Mossy Bottom, the flock is getting ready for Christmas.",
+        "answer": "False. They're preparing for Halloween.",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-010",
+        "category": 2,
+        "question": "Which barrier between the eastern and western parts of a German city went up 65 years before 2026?",
+        "answer": "The Berlin Wall",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-010",
+        "category": 3,
+        "question": "True or false: Michael Bond, born 100 years before 2026, named Paddington Bear after a London railway station.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-010",
+        "category": 4,
+        "question": "In December 2026, Cambridge scientists reported using AI to help solve a puzzle about the universe. What does AI stand for?",
+        "answer": "Artificial intelligence",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-010",
+        "category": 5,
+        "question": "Which team won the Grand Slam in the 2026 Women's Six Nations? A) France, B) England, C) Ireland, D) Wales",
+        "answer": "England",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-011",
+    "entries": [
+      {
+        "id": "GEO-011",
+        "category": 0,
+        "question": "Which South American country hosted the São Paulo Grand Prix in November 2026? A) Argentina, B) Colombia, C) Brazil, D) Chile",
+        "answer": "Brazil",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-011",
+        "category": 1,
+        "question": "What is the subtitle of Tom Holland's 2026 Spider-Man film? A) Far From Home, B) No Way Home, C) Brand New Day, D) Homecoming",
+        "answer": "Brand New Day",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-011",
+        "category": 2,
+        "question": "In 2026, it’s 80 years since the verdicts in the main trial of Nazi leaders. Which German city hosted it?",
+        "answer": "Nuremberg",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-011",
+        "category": 3,
+        "question": "Which detective investigates in Agatha Christie’s *The Murder of Roger Ackroyd*, 100 years old in 2026?",
+        "answer": "Hercule Poirot",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-011",
+        "category": 4,
+        "question": "In January 2026, astronomers reported finding a ring-shaped sulphur compound near the centre of our galaxy. What is our galaxy called?",
+        "answer": "The Milky Way",
+        "difficulty": "easy",
+        "fact": "The cloud containing the molecule is about 27,000 light-years from Earth.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-011",
+        "category": 5,
+        "question": "Which Scottish city hosted the Commonwealth Games in both 2014 and 2026?",
+        "answer": "Glasgow",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-012",
+    "entries": [
+      {
+        "id": "GEO-012",
+        "category": 0,
+        "question": "Which city, the capital of Northern Ireland, ran a European City of Sport programme in 2026? A) Dublin, B) Derry, C) Belfast, D) Armagh",
+        "answer": "Belfast",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-012",
+        "category": 1,
+        "question": "What sort of gadget is Lilypad, the toys' rival in Toy Story 5 (2026)? A) A smartwatch, B) A tablet, C) A games console, D) A mobile phone",
+        "answer": "A tablet",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-012",
+        "category": 2,
+        "question": "Which British king gave up his throne to marry Wallis Simpson, an abdication that marks 90 years in 2026?",
+        "answer": "Edward VIII",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-012",
+        "category": 3,
+        "question": "Which writer of *The War of the Worlds* was born 160 years before September 2026? A) H. G. Wells, B) Jules Verne, C) Aldous Huxley, D) Arthur Conan Doyle",
+        "answer": "H. G. Wells",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-012",
+        "category": 4,
+        "question": "In December 2026, astronomers reported possible new moons in the sword of which constellation, famous for its belt of three stars?",
+        "answer": "Orion",
+        "difficulty": "easy",
+        "fact": "The possible moons orbit a planet in the Orion Nebula, a cloud where stars form.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-012",
+        "category": 5,
+        "question": "On which river did Oxford and Cambridge contest the 80th Women's Boat Race in 2026?",
+        "answer": "The Thames",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-013",
+    "entries": [
+      {
+        "id": "GEO-013",
+        "category": 0,
+        "question": "Which Australian city hosted the March 2026 Grand Prix around Albert Park? A) Sydney, B) Melbourne, C) Adelaide, D) Perth",
+        "answer": "Melbourne",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-013",
+        "category": 1,
+        "question": "Who directed the 2026 film The Odyssey, about a king trying to get home to Ithaca?",
+        "answer": "Christopher Nolan",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-013",
+        "category": 2,
+        "question": "In 2026, which Egyptian canal marks 70 years since its nationalisation triggered an international crisis?",
+        "answer": "The Suez Canal",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-013",
+        "category": 3,
+        "question": "January 2026 marked 90 years since the death of which author of *The Jungle Book*?",
+        "answer": "Rudyard Kipling",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-013",
+        "category": 4,
+        "question": "DeepMind's AlphaGenome made headlines in January 2026. Which molecule carrying our genes can it read a million letters at a time?",
+        "answer": "DNA",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-013",
+        "category": 5,
+        "question": "Which player retained the PDC world darts title and won £1 million in January 2026? A) Luke Humphries, B) Gian van Veen, C) Josh Rock, D) Luke Littler",
+        "answer": "Luke Littler",
+        "difficulty": "easy",
+        "fact": "He dropped just four sets across seven matches.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-014",
+    "entries": [
+      {
+        "id": "GEO-014",
+        "category": 0,
+        "question": "In which national park did Keswick hold its Mountain Festival in May 2026? A) Yorkshire Dales, B) Lake District, C) Peak District, D) Northumberland",
+        "answer": "Lake District",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-014",
+        "category": 1,
+        "question": "Which word follows “Super Mario” in the title of the 2026 film about a space adventure with Luigi and Princess Peach?",
+        "answer": "Galaxy",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-014",
+        "category": 2,
+        "question": "Which wartime leader returned as British prime minister 75 years before 2026?",
+        "answer": "Winston Churchill",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-014",
+        "category": 3,
+        "question": "Which Mark Twain book about a boy who gets his friends to whitewash a fence turned 150 in 2026?",
+        "answer": "*The Adventures of Tom Sawyer*",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-014",
+        "category": 4,
+        "question": "In February 2026, European astronomers reported a possible rocky planet far from its star. Which of these planets in our Solar System is rocky? A) Jupiter, B) Saturn, C) Earth, D) Neptune",
+        "answer": "Earth",
+        "difficulty": "easy",
+        "fact": "In our Solar System, the four rocky planets are the four closest to the Sun.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-014",
+        "category": 5,
+        "question": "Which country hosted the Milano Cortina 2026 Winter Olympics?",
+        "answer": "Italy",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-015",
+    "entries": [
+      {
+        "id": "GEO-015",
+        "category": 0,
+        "question": "Which coastal landforms did drivers wind through at the 2026 Dutch Grand Prix in Zandvoort? A) Chalk cliffs, B) Salt marshes, C) Tidal mudflats, D) Sand dunes",
+        "answer": "Sand dunes",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-015",
+        "category": 1,
+        "question": "Whose novel about the Dashwood sisters returned to cinemas in 2026 as Sense and Sensibility?",
+        "answer": "Jane Austen",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-015",
+        "category": 2,
+        "question": "Which nuclear power station in Ukraine suffered a reactor explosion 40 years before April 2026?",
+        "answer": "Chernobyl (Chornobyl)",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-015",
+        "category": 3,
+        "question": "Which poet wrote *A Shropshire Lad*, a collection that turned 130 in 2026? A) Thomas Hardy, B) A. E. Housman, C) Wilfred Owen, D) Rupert Brooke",
+        "answer": "A. E. Housman",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-015",
+        "category": 4,
+        "question": "True or false: Turtle doves, featured in the RSPB's December 2026 migration update, usually spend Christmas in Britain.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "fact": "Despite their place in the Christmas carol, these summer visitors fly to West Africa for winter.",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-015",
+        "category": 5,
+        "question": "True or false: even the runner-up in the 2026 London Marathon men's race finished in under two hours.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "fact": "Yomif Kejelcha ran 1:59:41 on his marathon debut.",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-016",
+    "entries": [
+      {
+        "id": "GEO-016",
+        "category": 0,
+        "question": "Which city had its summer solstice in December 2026? A) Dublin, B) Oslo, C) Auckland, D) Tokyo",
+        "answer": "Auckland",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-016",
+        "category": 1,
+        "question": "Who returned as Miranda Priestly in The Devil Wears Prada 2 in 2026?",
+        "answer": "Meryl Streep",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-016",
+        "category": 2,
+        "question": "Mikhail Gorbachev resigned on Christmas Day, 35 years before 2026. Which state was breaking up as he left office?",
+        "answer": "The Soviet Union (USSR)",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-016",
+        "category": 3,
+        "question": "Which author of the Alice books wrote *The Hunting of the Snark*, a nonsense poem that turned 150 in 2026?",
+        "answer": "Lewis Carroll",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-016",
+        "category": 4,
+        "question": "In March 2026, two scientists won the prize known as the Nobel Prize of computing. Which British wartime codebreaker is it named after?",
+        "answer": "Alan Turing",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-016",
+        "category": 5,
+        "question": "Which British city staged the 2026 European Athletics Championships at its Alexander Stadium? A) Birmingham, B) London, C) Manchester, D) Cardiff",
+        "answer": "Birmingham",
+        "difficulty": "easy",
+        "fact": "It was the first time Britain had hosted the outdoor championships.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-017",
+    "entries": [
+      {
+        "id": "GEO-017",
+        "category": 0,
+        "question": "Which UK capital hosted Pride Cymru on 13 and 14 June 2026?",
+        "answer": "Cardiff (Caerdydd)",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-017",
+        "category": 1,
+        "question": "Which country took its first Eurovision win in 2026 with DARA's “Bangaranga”? A) Bulgaria, B) Romania, C) Moldova, D) Croatia",
+        "answer": "Bulgaria",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-017",
+        "category": 2,
+        "question": "In 2026, NASA marks 50 years since Viking 1 landed on which planet?",
+        "answer": "Mars",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-017",
+        "category": 3,
+        "question": "Carlo Collodi was born 200 years before 2026. Which wooden puppet did he create?",
+        "answer": "Pinocchio",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-017",
+        "category": 4,
+        "question": "In December 2026, Cambridge researchers reported a trial using scans to spot cancer in which pair of organs that filter blood and make urine?",
+        "answer": "The kidneys",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-017",
+        "category": 5,
+        "question": "Which Northamptonshire circuit hosted a sprint as well as the 2026 British Grand Prix?",
+        "answer": "Silverstone",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-018",
+    "entries": [
+      {
+        "id": "GEO-018",
+        "category": 0,
+        "question": "Which UK capital filled with comedians and theatre companies for the Festival Fringe in August 2026?",
+        "answer": "Edinburgh",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-018",
+        "category": 1,
+        "question": "Which seven-member K-pop group released the album Arirang in 2026?",
+        "answer": "BTS",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-018",
+        "category": 2,
+        "question": "In 2026, which country marks 50 years since school pupils marched in the Soweto uprising?",
+        "answer": "South Africa",
+        "difficulty": "easy",
+        "fact": "They protested against compulsory teaching in Afrikaans.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-018",
+        "category": 3,
+        "question": "April 2026 marked 410 years since the death of Miguel de Cervantes. Which knight did he create? A) Sir Lancelot, B) Ivanhoe, C) Sir Gawain, D) Don Quixote",
+        "answer": "Don Quixote",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-018",
+        "category": 4,
+        "question": "In December 2026, a European team won a prize for studying ancient ice from which continent, home to the South Pole?",
+        "answer": "Antarctica",
+        "difficulty": "easy",
+        "fact": "Bubbles of gas trapped in the ice help scientists study the climate of the distant past.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-018",
+        "category": 5,
+        "question": "At which racecourse did I Am Maximus win the Grand National for a second time in 2026?",
+        "answer": "Aintree",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-019",
+    "entries": [
+      {
+        "id": "GEO-019",
+        "category": 0,
+        "question": "Which country hosted the Milano Cortina 2026 Winter Paralympics?",
+        "answer": "Italy",
+        "difficulty": "easy",
+        "fact": "Torchbearers carried the flame 2,000 km across the host country.",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-019",
+        "category": 1,
+        "question": "Which band fronted by Mick Jagger released Foreign Tongues in 2026?",
+        "answer": "The Rolling Stones",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-019",
+        "category": 2,
+        "question": "Which Canadian city hosted the Summer Olympics 50 years before 2026?",
+        "answer": "Montréal (Montreal)",
+        "difficulty": "easy",
+        "fact": "Many African teams boycotted the Games over New Zealand’s sporting links with apartheid South Africa.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-019",
+        "category": 3,
+        "question": "Which Italian city hosted the 2026 Art Biennale titled *In Minor Keys*?",
+        "answer": "Venice",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-019",
+        "category": 4,
+        "question": "In December 2026, UK researchers highlighted how the glow of street lamps can disturb wildlife. What kind of pollution is this?",
+        "answer": "Light pollution",
+        "difficulty": "easy",
+        "fact": "Artificial light at night can disrupt our own body clocks too.",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-019",
+        "category": 5,
+        "question": "Which sport brought players to Royal Birkdale for the 154th Open in July 2026? A) Tennis, B) Bowls, C) Golf, D) Squash",
+        "answer": "Golf",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-020",
+    "entries": [
+      {
+        "id": "GEO-020",
+        "category": 0,
+        "question": "Which Lancashire seaside resort switched on its famous Illuminations in September 2026?",
+        "answer": "Blackpool",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-020",
+        "category": 1,
+        "question": "Whose 2026 album This Music May Contain Hope includes “Where Is My Husband!”? A) Lily Allen, B) Jessie Ware, C) RAYE, D) Dua Lipa",
+        "answer": "RAYE",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-020",
+        "category": 2,
+        "question": "In 2026, which city marks 25 years since the Twin Towers of the World Trade Center were destroyed?",
+        "answer": "New York City",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-020",
+        "category": 3,
+        "question": "Which Mexican painter of self-portraits was the subject of Tate Modern’s 2026 exhibition subtitled *The Making of an Icon*?",
+        "answer": "Frida Kahlo",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-020",
+        "category": 4,
+        "question": "In March 2026, a London surgeon reported operating by robot on a patient 1,500 miles away. Which British territory beside Spain was the patient in? A) Gibraltar, B) Iceland, C) Malta, D) Jersey",
+        "answer": "Gibraltar",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-020",
+        "category": 5,
+        "question": "Which Sheffield theatre hosted the World Snooker Championship for the 50th successive year in 2026?",
+        "answer": "The Crucible",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-021",
+    "entries": [
+      {
+        "id": "GEO-021",
+        "category": 0,
+        "question": "True or false: London was in the path of totality for the solar eclipse on 12 August 2026.",
+        "answer": "False. The eclipse was partial in London.",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-021",
+        "category": 1,
+        "question": "Which 2026 film paired Margot Robbie and Jacob Elordi as Catherine and Heathcliff? A) Jane Eyre, B) Persuasion, C) Far from the Madding Crowd, D) Wuthering Heights",
+        "answer": "Wuthering Heights",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-021",
+        "category": 2,
+        "question": "Which disease struck British farms in a major outbreak 25 years before 2026?",
+        "answer": "Foot-and-mouth disease",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-021",
+        "category": 3,
+        "question": "What kind of animal was Scrub, painted by George Stubbs and shown at London’s National Gallery in spring 2026? A) A dog, B) A lion, C) A horse, D) A stag",
+        "answer": "A horse",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-021",
+        "category": 4,
+        "question": "Which UK charity organised the 2026 Big Garden Birdwatch, in which volunteers counted 9.4 million birds? A) Woodland Trust, B) RSPCA, C) RSPB, D) National Trust",
+        "answer": "RSPB",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-021",
+        "category": 5,
+        "question": "Which English and Welsh cricket competition named after its innings length held its sixth edition in 2026?",
+        "answer": "The Hundred",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-022",
+    "entries": [
+      {
+        "id": "GEO-022",
+        "category": 0,
+        "question": "The 2026 Canadian Grand Prix took place on an artificial island in Montreal. Which river flows around it? A) Ottawa, B) Fraser, C) St Lawrence, D) Mackenzie",
+        "answer": "St Lawrence",
+        "difficulty": "medium",
+        "fact": "The island was built for the 1967 World Expo.",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-022",
+        "category": 1,
+        "question": "Whose name comes before Seven Dials in the title of the 2026 mystery starring Helena Bonham Carter? A) Dorothy L. Sayers, B) Agatha Christie, C) Enid Blyton, D) Ruth Rendell",
+        "answer": "Agatha Christie",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-022",
+        "category": 2,
+        "question": "Which international body that sets rules for trade between nations admitted China 25 years before 2026?",
+        "answer": "The World Trade Organization (WTO)",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-022",
+        "category": 3,
+        "question": "December 2026 marked the centenary of the death of which French Impressionist famous for painting water lilies?",
+        "answer": "Claude Monet",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-022",
+        "category": 4,
+        "question": "True or false: A study published in March 2026 found that global warming had slowed down over the previous decade.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "fact": "The researchers allowed for the effects of volcanic eruptions and changes in the Sun's activity.",
+        "tricksy": true
+      },
+      {
+        "id": "SPO-022",
+        "category": 5,
+        "question": "Which continent hosted its first Youth Olympic Games when Dakar staged the event in 2026? A) Asia, B) Africa, C) South America, D) Europe",
+        "answer": "Africa",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-023",
+    "entries": [
+      {
+        "id": "GEO-023",
+        "category": 0,
+        "question": "Which country on the Caspian Sea welcomed the World Urban Forum to its capital, Baku, in May 2026?",
+        "answer": "Azerbaijan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-023",
+        "category": 1,
+        "question": "Which detective does Hero Fiennes Tiffin play as a young man sent to Oxford in Guy Ritchie's 2026 series?",
+        "answer": "Sherlock Holmes",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-023",
+        "category": 2,
+        "question": "In 2026, Cairo marks 15 years since protests in Tahrir Square helped topple the president of which country?",
+        "answer": "Egypt",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-023",
+        "category": 3,
+        "question": "Whose painting *A Regatta on the Grand Canal* inspired the National Gallery’s *Take One Picture* exhibition in 2026?",
+        "answer": "Canaletto",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-023",
+        "category": 4,
+        "question": "Which habit did an April 2026 review link to a lower risk of dementia? A) Sitting for most of the day, B) Regular physical activity, C) Sleeping very little, D) Sleeping much longer than average",
+        "answer": "Regular physical activity",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-023",
+        "category": 5,
+        "question": "At which Glasgow stadium did Celtic beat Dunfermline in the 2026 Scottish Cup final?",
+        "answer": "Hampden Park",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-024",
+    "entries": [
+      {
+        "id": "GEO-024",
+        "category": 0,
+        "question": "Which Balkan country replaced the lev with the euro on 1 January 2026?",
+        "answer": "Bulgaria",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-024",
+        "category": 1,
+        "question": "Which novel about Ralph, Piggy and other boys stranded on an island became a TV series in 2026?",
+        "answer": "Lord of the Flies",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-024",
+        "category": 2,
+        "question": "In 2026, South Sudan marks 15 years since becoming independent from which country?",
+        "answer": "Sudan",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-024",
+        "category": 3,
+        "question": "In which city is the Sagrada Família, designed by Antoni Gaudí, who died 100 years before 2026? A) Madrid, B) Barcelona, C) Seville, D) Bilbao",
+        "answer": "Barcelona",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-024",
+        "category": 4,
+        "question": "In April 2026, a fossil embryo suggested that Lystrosaurus, an ancient relative of mammals, laid what instead of giving birth to live young?",
+        "answer": "Eggs",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-024",
+        "category": 5,
+        "question": "Which Birmingham club beat Freiburg 3-0 in the 2026 Europa League final?",
+        "answer": "Aston Villa",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-025",
+    "entries": [
+      {
+        "id": "GEO-025",
+        "category": 0,
+        "question": "Which country hosted the June 2026 G7 summit in the spa town of Évian-les-Bains?",
+        "answer": "France",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-025",
+        "category": 1,
+        "question": "Which reality show won a 2026 TV BAFTA for its celebrity version featuring Claudia Winkleman? A) Race Across the World, B) The Traitors, C) Big Brother, D) The Great British Bake Off",
+        "answer": "The Traitors",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-025",
+        "category": 2,
+        "question": "Who became the first person in space, 65 years before 2026?",
+        "answer": "Yuri Gagarin",
+        "difficulty": "easy",
+        "fact": "His flight lasted 108 minutes.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-025",
+        "category": 3,
+        "question": "Which Vatican basilica marked 400 years since its consecration in November 2026?",
+        "answer": "St Peter’s Basilica",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-025",
+        "category": 4,
+        "question": "In April 2026, scientists reported finding organic molecules in rock analysed by the Curiosity rover. Which planet, nicknamed the Red Planet, was it exploring?",
+        "answer": "Mars",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-025",
+        "category": 5,
+        "question": "What type of tennis court replaced the football pitch inside Real Madrid's Bernabéu stadium during the 2026 Madrid Open? A) Clay, B) Grass, C) Carpet, D) Hard court",
+        "answer": "Clay",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-026",
+    "entries": [
+      {
+        "id": "GEO-026",
+        "category": 0,
+        "question": "The UN conference on combating desertification met in Mongolia's capital in August 2026. Which city hosted it?",
+        "answer": "Ulaanbaatar (Ulan Bator)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-026",
+        "category": 1,
+        "question": "Which fictional broadcaster did Steve Coogan play to win a TV BAFTA for comedy acting in 2026?",
+        "answer": "Alan Partridge",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-026",
+        "category": 2,
+        "question": "Which prime minister announced his resignation after the UK’s EU referendum, ten years before 2026?",
+        "answer": "David Cameron",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ART-026",
+        "category": 3,
+        "question": "Which English painter of *The Hay Wain* was born 250 years before June 2026?",
+        "answer": "John Constable",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-026",
+        "category": 4,
+        "question": "Which celestial body did the four astronauts on Artemis II fly around in April 2026?",
+        "answer": "The Moon",
+        "difficulty": "easy",
+        "fact": "The crew spent just over nine days in space.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-026",
+        "category": 5,
+        "question": "True or false: the 2026 men's Tour de France began in France.",
+        "answer": "False.",
+        "difficulty": "easy",
+        "fact": "The opening stage was in Barcelona, Spain.",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-027",
+    "entries": [
+      {
+        "id": "GEO-027",
+        "category": 0,
+        "question": "Turkey hosted the July 2026 NATO summit in its capital. Which city was that?",
+        "answer": "Ankara",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-027",
+        "category": 1,
+        "question": "True or false: In the 2026 sitcom Can You Keep a Secret?, Debbie hides her supposedly dead husband in the loft.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-027",
+        "category": 2,
+        "question": "Which Brazilian city hosted the Summer Olympics ten years before 2026?",
+        "answer": "Rio de Janeiro",
+        "difficulty": "easy",
+        "fact": "Team GB finished second in the medal table.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-027",
+        "category": 3,
+        "question": "Oulu was a European Capital of Culture in 2026. Which country is it in? A) Finland, B) Denmark, C) Sweden, D) Norway",
+        "answer": "Finland",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-027",
+        "category": 4,
+        "question": "In May 2026, astronomers found signs of a thin layer of gas around a small world beyond Pluto. What do we call the layer of gases around a planet?",
+        "answer": "An atmosphere",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-027",
+        "category": 5,
+        "question": "At which British dog show did a Clumber spaniel called Vanitonia Soloist take Best in Show in 2026?",
+        "answer": "Crufts",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-028",
+    "entries": [
+      {
+        "id": "GEO-028",
+        "category": 0,
+        "question": "Which Alpine country, whose federal government sits in Bern, chaired the Organisation for Security and Co-operation in Europe in 2026?",
+        "answer": "Switzerland",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-028",
+        "category": 1,
+        "question": "Which period drama opened its fourth series in 2026 with Benedict meeting a masked woman at a ball?",
+        "answer": "Bridgerton",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-028",
+        "category": 2,
+        "question": "True or false: in 2026, Spain and Portugal mark 40 years since joining the European Communities together.",
+        "answer": "True.",
+        "difficulty": "easy",
+        "fact": "Both joined on 1 January 1986.",
+        "tricksy": false
+      },
+      {
+        "id": "ART-028",
+        "category": 3,
+        "question": "Which classicist chaired the 2026 Booker Prize judging panel? A) Mary Beard, B) Raymond Antrobus, C) Rebecca Liu, D) Patricia Lockwood",
+        "answer": "Mary Beard",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-028",
+        "category": 4,
+        "question": "A May 2026 study compared carbon capture with two renewable energy sources. One was solar power. Which other source uses turbines on tall towers?",
+        "answer": "Wind power",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-028",
+        "category": 5,
+        "question": "Which console did Nintendo release Mario Tennis Fever for in 2026? A) Wii U, B) Nintendo 3DS, C) Nintendo Switch, D) Nintendo Switch 2",
+        "answer": "Nintendo Switch 2",
+        "difficulty": "easy",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-029",
+    "entries": [
+      {
+        "id": "GEO-029",
+        "category": 0,
+        "question": "Which coastal county in south-west Wales hosted the National Eisteddfod in August 2026?",
+        "answer": "Pembrokeshire (Sir Benfro)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-029",
+        "category": 1,
+        "question": "Which Joachim Trier film won the 2026 BAFTA for Film Not in the English Language? A) The Secret Agent, B) It Was Just an Accident, C) Sirât, D) Sentimental Value",
+        "answer": "Sentimental Value",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-029",
+        "category": 2,
+        "question": "Which book by Scottish economist Adam Smith marks 250 years since publication in 2026?",
+        "answer": "The Wealth of Nations",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-029",
+        "category": 3,
+        "question": "To which Hebridean island does Cal return in Douglas Stuart’s 2026 Booker-shortlisted *John of John*?",
+        "answer": "Harris",
+        "difficulty": "medium",
+        "fact": "Cal takes the ferry home after art school. His father is a sheep farmer and weaver.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-029",
+        "category": 4,
+        "question": "In May 2026, radar data from Chandrayaan-2 provided evidence for water ice in how many doubly shadowed lunar craters?",
+        "answer": "Four",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-029",
+        "category": 5,
+        "question": "Which African team lost to Mexico in the opening match of the 2026 men's World Cup?",
+        "answer": "South Africa",
+        "difficulty": "medium",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-030",
+    "entries": [
+      {
+        "id": "GEO-030",
+        "category": 0,
+        "question": "Which capital on the Danube did the FIA list for the 2026 Hungarian Grand Prix?",
+        "answer": "Budapest",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-030",
+        "category": 1,
+        "question": "Who won the 2026 Leading Actor BAFTA for playing John Davidson in I Swear? A) Robert Aramayo, B) Jack Lowden, C) Paul Mescal, D) Joe Alwyn",
+        "answer": "Robert Aramayo",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-030",
+        "category": 2,
+        "question": "Which of Henry VIII’s wives married him in 1536, 490 years before 2026? A) Anne of Cleves, B) Jane Seymour, C) Catherine Howard, D) Catherine Parr",
+        "answer": "Jane Seymour",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-030",
+        "category": 3,
+        "question": "True or false: in Malorie Blackman’s *Noughts & Crosses*, 25 years old in 2026, Sephy is a Nought.",
+        "answer": "False.",
+        "difficulty": "medium",
+        "fact": "Sephy is a Cross and Callum is a Nought.",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-030",
+        "category": 4,
+        "question": "In May 2026, which APOE allele was linked to enhanced DNA-damage response and repair pathways in neurons?",
+        "answer": "APOE ε2",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-030",
+        "category": 5,
+        "question": "Which south London club beat Rayo Vallecano to win the 2026 Conference League?",
+        "answer": "Crystal Palace",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-031",
+    "entries": [
+      {
+        "id": "GEO-031",
+        "category": 0,
+        "question": "Thailand hosted the 2026 annual meetings of the World Bank and IMF. In which capital city did they meet? A) Bangkok, B) Hanoi, C) Jakarta, D) Kuala Lumpur",
+        "answer": "Bangkok",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-031",
+        "category": 1,
+        "question": "Who won the 2026 Leading Actress BAFTA for playing Agnes Shakespeare in Hamnet?",
+        "answer": "Jessie Buckley",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-031",
+        "category": 2,
+        "question": "In 2026, it’s 410 years since Shakespeare died. In which Warwickshire town was he buried?",
+        "answer": "Stratford-upon-Avon",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-031",
+        "category": 3,
+        "question": "Which Ian McEwan novel about Briony Tallis and the consequences of her accusation turned 25 in 2026?",
+        "answer": "*Atonement*",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-031",
+        "category": 4,
+        "question": "Which proposed African feature was supported by 2026 helium and carbon evidence from Zambia's Kafue Rift? A) Southwestern Rift, B) Great Rift Valley, C) East African Plume, D) Congo Craton",
+        "answer": "Southwestern Rift",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-031",
+        "category": 5,
+        "question": "In which Nordic capital did Barcelona lift the 2026 Women's Champions League trophy? A) Stockholm, B) Copenhagen, C) Oslo, D) Helsinki",
+        "answer": "Oslo",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-032",
+    "entries": [
+      {
+        "id": "GEO-032",
+        "category": 0,
+        "question": "Which Mediterranean principality hosted the opening time trial of Spain's 2026 Vuelta cycle race?",
+        "answer": "Monaco",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-032",
+        "category": 1,
+        "question": "Who played Dr Kelson in the 2026 horror sequel 28 Years Later: The Bone Temple?",
+        "answer": "Ralph Fiennes",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-032",
+        "category": 2,
+        "question": "Which printer set up England’s first printing press at Westminster, 550 years before 2026? A) Johannes Gutenberg, B) Aldus Manutius, C) Wynkyn de Worde, D) William Caxton",
+        "answer": "William Caxton",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "ART-032",
+        "category": 3,
+        "question": "Which novel about a culinary tour in the 1930s won the 2026 International Booker Prize?",
+        "answer": "*Taiwan Travelogue*",
+        "difficulty": "medium",
+        "fact": "Yáng Shuāng-zǐ’s novel was the first winner translated from Taiwanese Mandarin.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-032",
+        "category": 4,
+        "question": "In May 2026, which solar-powered method produced fresh water without brine discharge or additives?",
+        "answer": "Solar-thermal desalination",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-032",
+        "category": 5,
+        "question": "Which Brazilian club finished runners-up to Arsenal in the first FIFA Women's Champions Cup in 2026?",
+        "answer": "Corinthians",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-033",
+    "entries": [
+      {
+        "id": "GEO-033",
+        "category": 0,
+        "question": "Which Pacific country marked Waitangi Day on 6 February and Matariki, the Māori New Year, on 10 July in 2026?",
+        "answer": "New Zealand (Aotearoa)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-033",
+        "category": 1,
+        "question": "Which virtual band released the album The Mountain in 2026?",
+        "answer": "Gorillaz",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-033",
+        "category": 2,
+        "question": "Which English sailor who circled the globe died off Panama 430 years before 2026?",
+        "answer": "Francis Drake",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-033",
+        "category": 3,
+        "question": "What is the modern-day woman’s job in Rebecca Perry’s 2026 Booker-shortlisted *May We Feed the King*? A) Archaeologist, B) Archivist, C) Architect, D) Curator",
+        "answer": "Curator",
+        "difficulty": "medium",
+        "fact": "She dresses rooms in historic buildings to give visitors a sense of the past.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-033",
+        "category": 4,
+        "question": "In May 2026, what did daraxonrasib nearly double in previously treated metastatic pancreatic cancer? A) Median overall survival, B) Tumour doubling time, C) Platelet count, D) Kidney filtration",
+        "answer": "Median overall survival",
+        "difficulty": "medium",
+        "fact": "The reported median rose from 6.6 to 13.2 months.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-033",
+        "category": 5,
+        "question": "Which Moroccan city hosted the Africa Cup of Nations final in January 2026?",
+        "answer": "Rabat",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-034",
+    "entries": [
+      {
+        "id": "GEO-034",
+        "category": 0,
+        "question": "In which country was Holi, the festival of colours, a government holiday on 4 March 2026? A) Thailand, B) Japan, C) India, D) Malaysia",
+        "answer": "India",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-034",
+        "category": 1,
+        "question": "Which 2026 album did Niall Horan release after The Show? A) Heartbreak Weather, B) Flicker, C) Dinner Party, D) How Did I Get Here?",
+        "answer": "Dinner Party",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-034",
+        "category": 2,
+        "question": "Edward Jenner’s vaccination experiment turns 230 in 2026. Which disease supplied the material he used to protect against smallpox? A) Cowpox, B) Chickenpox, C) Measles, D) Rubella",
+        "answer": "Cowpox",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-034",
+        "category": 3,
+        "question": "Which John Wyndham novel about dangerous walking plants turned 75 in 2026?",
+        "answer": "*The Day of the Triffids*",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-034",
+        "category": 4,
+        "question": "In June 2026, which precise genome-editing method was used to alter early human embryos?",
+        "answer": "Base editing",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-034",
+        "category": 5,
+        "question": "Who reversed the result of the 2023 Australian Open final by beating Aryna Sabalenka there in 2026? A) Elena Rybakina, B) Iga Świątek, C) Jessica Pegula, D) Jasmine Paolini",
+        "answer": "Elena Rybakina",
+        "difficulty": "medium",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-035",
+    "entries": [
+      {
+        "id": "GEO-035",
+        "category": 0,
+        "question": "Which Slovak city on the River Váh held the title of European Capital of Culture in 2026?",
+        "answer": "Trenčín",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-035",
+        "category": 1,
+        "question": "Which act took “Eins, Zwei, Drei” to Eurovision for the UK in 2026?",
+        "answer": "Look Mum No Computer",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-035",
+        "category": 2,
+        "question": "In 2026, it’s 460 years since the end of which Ottoman sultan’s reign, begun in 1520?",
+        "answer": "Suleiman the Magnificent (Süleyman I)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-035",
+        "category": 3,
+        "question": "Which author’s unfinished novel *The Castle*, about a land surveyor called K., marked its publication centenary in 2026?",
+        "answer": "Franz Kafka",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-035",
+        "category": 4,
+        "question": "A June 2026 United Nations University report projected 945 TWh of data-centre electricity use by which year?",
+        "answer": "2030",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-035",
+        "category": 5,
+        "question": "Which country did both finalists in the 2026 Wimbledon women's singles represent?",
+        "answer": "Czechia (Czech Republic)",
+        "difficulty": "medium",
+        "fact": "Linda Nosková beat Karolína Muchová in three sets.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-036",
+    "entries": [
+      {
+        "id": "GEO-036",
+        "category": 0,
+        "question": "Which mountain in Provence did riders climb to finish stage seven of the 2026 Tour de France Femmes?",
+        "answer": "Mont Ventoux",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-036",
+        "category": 1,
+        "question": "Which Gallagher brother won Songwriter of the Year at the 2026 BRITs?",
+        "answer": "Noel Gallagher",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-036",
+        "category": 2,
+        "question": "True or false: Charles Dickens was already writing under the name ‘Boz’ when The Pickwick Papers began appearing, 190 years before 2026.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-036",
+        "category": 3,
+        "question": "From which language did Ruth Martin translate the 2026 International Booker finalist *The Nights Are Quiet in Tehran*? A) Persian, B) Turkish, C) German, D) Arabic",
+        "answer": "German",
+        "difficulty": "medium",
+        "fact": "Shida Bazyar’s novel follows a family’s flight from Iran and eventual return.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-036",
+        "category": 4,
+        "question": "In June 2026, which substance was described as having two distinct interconvertible local structures in a simulated two-state model?",
+        "answer": "Liquid water",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-036",
+        "category": 5,
+        "question": "Which island nation co-hosted the 2026 men's T20 World Cup with India?",
+        "answer": "Sri Lanka",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-037",
+    "entries": [
+      {
+        "id": "GEO-037",
+        "category": 0,
+        "question": "Which Italian city, the setting of Romeo and Juliet, held the 2026 Winter Paralympics opening ceremony in its Roman amphitheatre?",
+        "answer": "Verona",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-037",
+        "category": 1,
+        "question": "Which band beat Pulp, Wet Leg and The Last Dinner Party to Group of the Year at the 2026 BRITs?",
+        "answer": "Wolf Alice",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-037",
+        "category": 2,
+        "question": "Which British medal for bravery, introduced during the Crimean War, turns 170 in 2026?",
+        "answer": "The Victoria Cross",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-037",
+        "category": 3,
+        "question": "Which British biologist introduced the word “meme” in *The Selfish Gene*, 50 years old in 2026?",
+        "answer": "Richard Dawkins",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-037",
+        "category": 4,
+        "question": "Which vaccine candidate was tested in humans in June 2026 after its active component was designed entirely by computer simulation? A) pEVAC-PS, B) mRNA-1273, C) CERVARIX, D) Shingrix",
+        "answer": "pEVAC-PS",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-037",
+        "category": 5,
+        "question": "Which team made its Women's T20 World Cup debut when the field expanded to 12 teams in 2026? A) Bangladesh, B) Ireland, C) Pakistan, D) Netherlands",
+        "answer": "Netherlands",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-038",
+    "entries": [
+      {
+        "id": "GEO-038",
+        "category": 0,
+        "question": "In which Buckinghamshire village, the birthplace of the Paralympic movement, was the flame lit for the 2026 Winter Paralympics?",
+        "answer": "Stoke Mandeville",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-038",
+        "category": 1,
+        "question": "Which band led by Matt Bellamy released The Wow! Signal in 2026?",
+        "answer": "Muse",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-038",
+        "category": 2,
+        "question": "In 2026, it’s 140 years since the first Irish Home Rule Bill. Which prime minister introduced it? A) Benjamin Disraeli, B) Lord Salisbury, C) William Gladstone, D) Robert Peel",
+        "answer": "William Gladstone",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-038",
+        "category": 3,
+        "question": "Which George Eliot novel featuring Gwendolen Harleth turned 150 in 2026?",
+        "answer": "*Daniel Deronda*",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-038",
+        "category": 4,
+        "question": "Which climate pattern began in June 2026 as surface waters warmed across the central and eastern tropical Pacific? A) La Niña, B) El Niño, C) North Atlantic Oscillation, D) Arctic Oscillation",
+        "answer": "El Niño",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-038",
+        "category": 5,
+        "question": "Who kicked the last-gasp penalty that gave France the 2026 men's Six Nations title?",
+        "answer": "Thomas Ramos",
+        "difficulty": "medium",
+        "fact": "France beat England 48-46.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-039",
+    "entries": [
+      {
+        "id": "GEO-039",
+        "category": 0,
+        "question": "In which forested upland region of Belgium did the 2026 Grand Prix take place near Spa?",
+        "answer": "The Ardennes",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-039",
+        "category": 1,
+        "question": "True or false: Charli xcx directed the 2026 film The Moment as well as starring in it.",
+        "answer": "False. Aidan Zamiri directed it.",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-039",
+        "category": 2,
+        "question": "Which scientist took over her late husband Pierre’s teaching post at the Sorbonne 120 years before 2026?",
+        "answer": "Marie Curie",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-039",
+        "category": 3,
+        "question": "Which Narnia book, 75 years old in 2026, sees the four Pevensies return to help a young prince? A) *The Silver Chair*, B) *Prince Caspian*, C) *The Voyage of the Dawn Treader*, D) *The Last Battle*",
+        "answer": "*Prince Caspian*",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-039",
+        "category": 4,
+        "question": "In June 2026, an English cervical-cancer study estimated that the HPV vaccine had prevented approximately how many deaths? A) 200, B) 20, C) 2,000, D) 20,000",
+        "answer": "200",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-039",
+        "category": 5,
+        "question": "True or false: wheelchair curling had a mixed doubles medal event at the Winter Paralympics before 2026.",
+        "answer": "False.",
+        "difficulty": "medium",
+        "fact": "The event made its Paralympic debut at Milano Cortina.",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-040",
+    "entries": [
+      {
+        "id": "GEO-040",
+        "category": 0,
+        "question": "From Punta Arenas, on the Strait of Magellan, the February 2026 solar eclipse was partial. In which country is the city?",
+        "answer": "Chile",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-040",
+        "category": 1,
+        "question": "Which album earned Dave a 2026 BRIT nomination for Album of the Year? A) Psychodrama, B) The Boy Who Played the Harp, C) We're All Alone in This Together, D) Heavy Is the Head",
+        "answer": "The Boy Who Played the Harp",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-040",
+        "category": 2,
+        "question": "The treaty that ended the Crimean War turns 170 in 2026. Which European capital gave it its name? A) Vienna, B) Paris, C) London, D) Berlin",
+        "answer": "Paris",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-040",
+        "category": 3,
+        "question": "Which Prague-born poet of the *Duino Elegies* died in December 1926, a century before 2026?",
+        "answer": "Rainer Maria Rilke",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-040",
+        "category": 4,
+        "question": "A December 2026 study found that Britain and Ireland could cool if a major Atlantic current system weakened. What four-letter abbreviation names that system?",
+        "answer": "AMOC",
+        "difficulty": "medium",
+        "fact": "It stands for Atlantic meridional overturning circulation.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-040",
+        "category": 5,
+        "question": "Which Dutch rider won the 2026 Tour de France Femmes after taking both of the last two stages? A) Marianne Vos, B) Demi Vollering, C) Lorena Wiebes, D) Anna van der Breggen",
+        "answer": "Demi Vollering",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-041",
+    "entries": [
+      {
+        "id": "GEO-041",
+        "category": 0,
+        "question": "Palma lay in the path of the total solar eclipse on 12 August 2026. On which Balearic island is it?",
+        "answer": "Majorca (Mallorca)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-041",
+        "category": 1,
+        "question": "Who played James Stagg opposite Brendan Fraser's Eisenhower in the 2026 D-Day drama Pressure? A) David Tennant, B) James McAvoy, C) Andrew Scott, D) Martin Freeman",
+        "answer": "Andrew Scott",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-041",
+        "category": 2,
+        "question": "Who was Britain’s prime minister during the General Strike, which marks its centenary in May 2026?",
+        "answer": "Stanley Baldwin",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-041",
+        "category": 3,
+        "question": "August 2026 marked 90 years since the death of which Spanish poet and playwright who wrote *Blood Wedding*?",
+        "answer": "Federico García Lorca",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-041",
+        "category": 4,
+        "question": "Which of these European capitals lay in the path of the total solar eclipse on 12 August 2026? A) Dublin, B) Lisbon, C) Oslo, D) Reykjavík",
+        "answer": "Reykjavík",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-041",
+        "category": 5,
+        "question": "Which Danish rider completed his set of all three men's Grand Tours by winning the 2026 Giro d'Italia?",
+        "answer": "Jonas Vingegaard",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-042",
+    "entries": [
+      {
+        "id": "GEO-042",
+        "category": 0,
+        "question": "Which city in northern Portugal, often called the birthplace of the nation, was European Green Capital in 2026?",
+        "answer": "Guimarães",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-042",
+        "category": 1,
+        "question": "Who played George, the shepherd who reads mystery novels to his flock in The Sheep Detectives (2026)?",
+        "answer": "Hugh Jackman",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-042",
+        "category": 2,
+        "question": "Which British war minister drowned when HMS Hampshire struck a mine off Orkney, 110 years before 2026?",
+        "answer": "Lord Kitchener (Herbert Kitchener)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-042",
+        "category": 3,
+        "question": "Who wrote *The End of the Affair*, a novel about Maurice Bendrix and Sarah Miles which turned 75 in 2026? A) Graham Greene, B) Evelyn Waugh, C) Anthony Powell, D) Kingsley Amis",
+        "answer": "Graham Greene",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-042",
+        "category": 4,
+        "question": "In June 2026, researchers identified the first dinosaur bone collected in Antarctica as a tail bone from which group of giant long-necked dinosaurs?",
+        "answer": "Titanosaurs",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-042",
+        "category": 5,
+        "question": "Which seaside town hosted the 2026 Women's World Matchplay darts at the Winter Gardens?",
+        "answer": "Blackpool",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-043",
+    "entries": [
+      {
+        "id": "GEO-043",
+        "category": 0,
+        "question": "True or false: the sun stayed above the horizon in Tromsø, Norway, throughout June 2026.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-043",
+        "category": 1,
+        "question": "Which sitcom reached cinemas in 2026 with the subtitle The Possession of Button House?",
+        "answer": "Ghosts",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-043",
+        "category": 2,
+        "question": "Which Welsh village marks 60 years in 2026 since a coal waste tip collapsed onto its school?",
+        "answer": "Aberfan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-043",
+        "category": 3,
+        "question": "April 2026 marked the birth centenary of which novelist who created Scout and Atticus Finch?",
+        "answer": "Harper Lee",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-043",
+        "category": 4,
+        "question": "In June 2026, GJ 3378 b's revised orbital period was reported as approximately how many Earth days?",
+        "answer": "21.45",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-043",
+        "category": 5,
+        "question": "Which nation led the 2026 Winter Olympics medal table with 18 golds? A) Sweden, B) Norway, C) Germany, D) Canada",
+        "answer": "Norway",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-044",
+    "entries": [
+      {
+        "id": "GEO-044",
+        "category": 0,
+        "question": "Which Yorkshire city held an international film festival at the Hyde Park Picture House in November 2026? A) Hull, B) Sheffield, C) Leeds, D) York",
+        "answer": "Leeds",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-044",
+        "category": 1,
+        "question": "Which Killing Eve star played Sister Brigid in The Death of Robin Hood in 2026?",
+        "answer": "Jodie Comer",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-044",
+        "category": 2,
+        "question": "In 2026, it’s a century since Gustav Stresemann and Aristide Briand shared the Nobel Peace Prize. Which country did Briand represent? A) France, B) Germany, C) Belgium, D) Austria",
+        "answer": "France",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-044",
+        "category": 3,
+        "question": "Which Hemingway novel about Jake Barnes and a trip to Pamplona reached its centenary in 2026?",
+        "answer": "*The Sun Also Rises*",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-044",
+        "category": 4,
+        "question": "What name was given in July 2026 to artificial cell-like systems assembled from nonliving biochemical components? A) SpudCells, B) NanoCells, C) ChemLife, D) ProtoBios",
+        "answer": "SpudCells",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-044",
+        "category": 5,
+        "question": "In which sport did Matt Weston win both individual and mixed team gold at the 2026 Winter Olympics?",
+        "answer": "Skeleton",
+        "difficulty": "medium",
+        "fact": "Tabitha Stoecker joined him for the mixed team event.",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-045",
+    "entries": [
+      {
+        "id": "GEO-045",
+        "category": 0,
+        "question": "Which Spanish island group off the coast of Africa celebrated its regional day on 30 May 2026?",
+        "answer": "The Canary Islands",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-045",
+        "category": 1,
+        "question": "Who directed the 2026 film The Bride!, starring Christian Bale and Jessie Buckley?",
+        "answer": "Maggie Gyllenhaal",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-045",
+        "category": 2,
+        "question": "Which Dublin building did rebels use as their headquarters in the Easter Rising, 110 years ago in 2026?",
+        "answer": "The General Post Office (GPO)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-045",
+        "category": 3,
+        "question": "In Marie NDiaye’s *The Witch*, shortlisted for the 2026 International Booker, who turns out to have more magical talent than Lucie? A) Her neighbours, B) Her sisters, C) Her twin daughters, D) Her cousins",
+        "answer": "Her twin daughters",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-045",
+        "category": 4,
+        "question": "In July 2026, researchers at King's College London described a treatment targeting brain tumour cells and which immune cells that help the tumour grow?",
+        "answer": "Macrophages",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-045",
+        "category": 5,
+        "question": "Which country staged Africa's first World Athletics Relays in its capital, Gaborone, in 2026?",
+        "answer": "Botswana",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-046",
+    "entries": [
+      {
+        "id": "GEO-046",
+        "category": 0,
+        "question": "In which German city-state was International Women's Day a public holiday on 8 March 2026?",
+        "answer": "Berlin",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-046",
+        "category": 1,
+        "question": "Which film by Cristian Mungiu won the Palme d'Or at Cannes in 2026?",
+        "answer": "Fjord",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-046",
+        "category": 2,
+        "question": "Which North Sea battle between the British and German fleets marks its 110th anniversary in May 2026? A) Heligoland Bight, B) Dogger Bank, C) Coronel, D) Jutland",
+        "answer": "Jutland",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-046",
+        "category": 3,
+        "question": "Which writer made her novel debut with *Lolly Willowes*, a story of witchcraft in England that turned 100 in 2026?",
+        "answer": "Sylvia Townsend Warner",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-046",
+        "category": 4,
+        "question": "In July 2026, Gaia23bra b became the first gravitationally bound exoplanet detected by TESS using which technique?",
+        "answer": "Gravitational microlensing",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-046",
+        "category": 5,
+        "question": "Which country hosted the 2026 World Athletics Indoor Championships in Toruń? A) Hungary, B) Slovakia, C) Romania, D) Poland",
+        "answer": "Poland",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-047",
+    "entries": [
+      {
+        "id": "GEO-047",
+        "category": 0,
+        "question": "In which city did the 2026 men's Tour de France finish on the Champs-Élysées?",
+        "answer": "Paris",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-047",
+        "category": 1,
+        "question": "Which Stephen Sondheim show won Best Musical Revival at the 2026 Olivier Awards? A) Into the Woods, B) Company, C) Follies, D) Sweeney Todd",
+        "answer": "Into the Woods",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-047",
+        "category": 2,
+        "question": "In 2026, it’s 70 years since Soviet tanks entered which capital to crush the Hungarian uprising?",
+        "answer": "Budapest",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-047",
+        "category": 3,
+        "question": "The Lloyd’s Building in London turned 40 in 2026. Which architect’s partnership designed it?",
+        "answer": "Richard Rogers",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-047",
+        "category": 4,
+        "question": "Which four-carbon sugar was detected in the interstellar medium in July 2026? A) Erythrulose, B) Ribose, C) Glucose, D) Lactose",
+        "answer": "Erythrulose",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-047",
+        "category": 5,
+        "question": "Which Japanese manufacturer ended Ferrari's three-year winning run at Le Mans in 2026?",
+        "answer": "Toyota",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-048",
+    "entries": [
+      {
+        "id": "GEO-048",
+        "category": 0,
+        "question": "Where in the UK was St Patrick's Day a bank holiday on 17 March 2026? A) Northern Ireland, B) Scotland, C) Wales, D) England",
+        "answer": "Northern Ireland",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-048",
+        "category": 1,
+        "question": "Which musical earned Rachel Zegler the 2026 Olivier for Best Actress in a Musical?",
+        "answer": "Evita",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-048",
+        "category": 2,
+        "question": "Which country marks 45 years in 2026 since it became the tenth member of the European Communities? A) Denmark, B) Ireland, C) Greece, D) Austria",
+        "answer": "Greece",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-048",
+        "category": 3,
+        "question": "Which group linked Vanessa Bell and Duncan Grant, the artists paired in a 2026 Tate Britain exhibition? A) The Camden Town Group, B) The Bloomsbury Group, C) The Glasgow Boys, D) The Pre-Raphaelite Brotherhood",
+        "answer": "The Bloomsbury Group",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-048",
+        "category": 4,
+        "question": "In July 2026, which habitable-zone super-Earth showed observational evidence of atmospheric helium escape?",
+        "answer": "LHS 1140 b",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-048",
+        "category": 5,
+        "question": "Which British driver won the opening race of the 2026 Formula 1 season in Melbourne?",
+        "answer": "George Russell",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-049",
+    "entries": [
+      {
+        "id": "GEO-049",
+        "category": 0,
+        "question": "Which stretch of sea was the Bayeux Tapestry due to cross for its 2026 exhibition in London?",
+        "answer": "The English Channel",
+        "difficulty": "easy",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-049",
+        "category": 1,
+        "question": "Which ITV series beat Blue Lights to the 2026 BAFTA for Drama Series? A) This City Is Ours, B) A Thousand Blows, C) Code of Silence, D) Trespasses",
+        "answer": "Code of Silence",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-049",
+        "category": 2,
+        "question": "Which concert hall on London’s South Bank opened for the Festival of Britain, 75 years before 2026?",
+        "answer": "Royal Festival Hall",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-049",
+        "category": 3,
+        "question": "Which Paris neighbourhood is the setting for Renoir’s *Bal au moulin de la Galette*, painted 150 years before 2026?",
+        "answer": "Montmartre",
+        "difficulty": "medium",
+        "fact": "The National Gallery’s *Renoir and Love* brought the painting to the UK for the first time.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-049",
+        "category": 4,
+        "question": "In July 2026, what name was given to accumulations of damaged mitochondria identified in Alzheimer's disease?",
+        "answer": "Mitochondrial plaques",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-049",
+        "category": 5,
+        "question": "In which country did Europe's golfers win the 2026 Solheim Cup at Bernardus Golf? A) Belgium, B) Germany, C) Netherlands, D) Denmark",
+        "answer": "Netherlands",
+        "difficulty": "medium",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-050",
+    "entries": [
+      {
+        "id": "GEO-050",
+        "category": 0,
+        "question": "Which French Riviera city hosted the final stage of the 2026 Tour de France Femmes?",
+        "answer": "Nice",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-050",
+        "category": 1,
+        "question": "Which comedy featuring Lucy Punch and Jennifer Saunders won the 2026 BAFTA for Scripted Comedy?",
+        "answer": "Amandaland",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-050",
+        "category": 2,
+        "question": "The 1951 treaty behind a pioneering European community turns 75 in 2026. Which two products did it cover? A) Iron and timber, B) Coal and steel, C) Oil and gas, D) Wheat and dairy products",
+        "answer": "Coal and steel",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-050",
+        "category": 3,
+        "question": "True or false: the National Gallery’s *Wright of Derby: From the Shadows*, which closed in May 2026, focused on moonlit landscapes.",
+        "answer": "False.",
+        "difficulty": "medium",
+        "fact": "It focused on his candlelight paintings.",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-050",
+        "category": 4,
+        "question": "In August 2026, which type of quantum error-correcting code could theoretically use quantum lattice gates in a single cycle?",
+        "answer": "Bosonic codes",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-050",
+        "category": 5,
+        "question": "Which Lancashire links hosted the 50th Women's Open golf championship in 2026?",
+        "answer": "Royal Lytham & St Annes",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-051",
+    "entries": [
+      {
+        "id": "GEO-051",
+        "category": 0,
+        "question": "Lerwick celebrated Up Helly Aa in January 2026. Which Scottish island group is home to this fire festival?",
+        "answer": "Shetland (the Shetland Islands)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-051",
+        "category": 1,
+        "question": "Which drama earned Stephen Graham and Owen Cooper acting BAFTAs in 2026?",
+        "answer": "Adolescence",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-051",
+        "category": 2,
+        "question": "Which Labour politician became prime minister 50 years before 2026, having already held the other three great offices of state?",
+        "answer": "James Callaghan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-051",
+        "category": 3,
+        "question": "Which Spanish city was home to the Baroque art scene of Francisco de Zurbarán, celebrated by the National Gallery in 2026? A) Granada, B) Toledo, C) Valencia, D) Seville",
+        "answer": "Seville",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-051",
+        "category": 4,
+        "question": "In August 2026, colorectal-cancer deaths among adults 50–69 fell by about 50% in which Spanish region after biennial FIT screening? A) Basque Country, B) Catalonia, C) Andalusia, D) Galicia",
+        "answer": "Basque Country",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-051",
+        "category": 5,
+        "question": "Which martial art held its 2026 world championships in Baku, ending with a mixed team event on 11 October?",
+        "answer": "Judo",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-052",
+    "entries": [
+      {
+        "id": "GEO-052",
+        "category": 0,
+        "question": "Which mainly French-speaking Canadian province celebrated St Jean Baptiste Day as a public holiday on 24 June 2026?",
+        "answer": "Quebec",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-052",
+        "category": 1,
+        "question": "Who won the 2026 Olivier for Best Actress for Inter Alia at the National Theatre? A) Cate Blanchett, B) Marianne Jean-Baptiste, C) Rosie Sheehy, D) Rosamund Pike",
+        "answer": "Rosamund Pike",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-052",
+        "category": 2,
+        "question": "British Rail’s Inter-City 125 marks 50 years of passenger service in 2026. What powered the original trains? A) Overhead electric wires, B) Steam turbines, C) A third rail, D) Diesel engines",
+        "answer": "Diesel engines",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-052",
+        "category": 3,
+        "question": "Who curated Tate Britain’s 2026 exhibition *The 90s: Art and Fashion*?",
+        "answer": "Edward Enninful",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-052",
+        "category": 4,
+        "question": "In March 2026, a London team reported growing tissue to replace part of a pig's food pipe. What is the medical name for this organ?",
+        "answer": "The oesophagus",
+        "difficulty": "medium",
+        "fact": "The new tissue grew with the animals and developed working swallowing muscles.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-052",
+        "category": 5,
+        "question": "Which city hosted the 2026 World Fencing Championships, with 12 titles across foil, épée and sabre? A) Hong Kong, B) Tokyo, C) Seoul, D) Shanghai",
+        "answer": "Hong Kong",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-053",
+    "entries": [
+      {
+        "id": "GEO-053",
+        "category": 0,
+        "question": "Parts of which Australian island state had a public holiday for the Royal Hobart Regatta on 9 February 2026?",
+        "answer": "Tasmania",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-053",
+        "category": 1,
+        "question": "Which James Graham play won Best New Play at the 2026 Olivier Awards? A) Dear England, B) Punch, C) This House, D) Ink",
+        "answer": "Punch",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-053",
+        "category": 2,
+        "question": "Which supersonic airliner began scheduled passenger flights 50 years before January 2026?",
+        "answer": "Concorde",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-053",
+        "category": 3,
+        "question": "February 2026 marked 50 years since the death of which artist known for paintings of industrial Salford?",
+        "answer": "L. S. Lowry",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-053",
+        "category": 4,
+        "question": "In August 2026, a meta-analysis of more than 480,000 participants associated stair climbing with a 39% lower risk of which mortality?",
+        "answer": "Cardiovascular mortality",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-053",
+        "category": 5,
+        "question": "Which country supplied both finalists in the inaugural UEFA Women's Europa Cup in 2026?",
+        "answer": "Sweden",
+        "difficulty": "medium",
+        "fact": "Häcken beat Hammarby 4-2 on aggregate.",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-054",
+    "entries": [
+      {
+        "id": "GEO-054",
+        "category": 0,
+        "question": "Which city on Spain's Mediterranean coast celebrated the 2026 Fallas festival with a parade of figures called ninots?",
+        "answer": "Valencia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-054",
+        "category": 1,
+        "question": "Which Arthur Miller play at Wyndham's Theatre won Best Revival at the 2026 Olivier Awards?",
+        "answer": "All My Sons",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-054",
+        "category": 2,
+        "question": "Which city in China was devastated by an earthquake 50 years before July 2026? A) Chengdu, B) Tangshan, C) Wuhan, D) Shanghai",
+        "answer": "Tangshan",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-054",
+        "category": 3,
+        "question": "The National Gallery’s 2026 Waldmüller exhibition paired scenes of Austria with landscapes of which Italian island? A) Sicily, B) Sardinia, C) Capri, D) Elba",
+        "answer": "Sicily",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-054",
+        "category": 4,
+        "question": "True or false: In December 2026, the European Space Agency reported that its Hera spacecraft had changed course without instructions from Earth for each step.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "fact": "Hera used its own cameras to work out how to fire its thrusters.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-054",
+        "category": 5,
+        "question": "Which country hosted the 2026 Women's Africa Cup of Nations for a third successive edition?",
+        "answer": "Morocco",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-055",
+    "entries": [
+      {
+        "id": "GEO-055",
+        "category": 0,
+        "question": "Which South East Asian city-state held a Formula One race around Marina Bay in 2026?",
+        "answer": "Singapore",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-055",
+        "category": 1,
+        "question": "Which city completes the title of Lisa McGee's 2026 series How to Get to Heaven from ...?",
+        "answer": "Belfast",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-055",
+        "category": 2,
+        "question": "In 2026, it’s 60 years since Mao Zedong launched which campaign to purge China of supposedly impure ideas?",
+        "answer": "The Cultural Revolution",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-055",
+        "category": 3,
+        "question": "The Gateshead Millennium Bridge marked 25 years since opening to the public in 2026. Which river does it cross?",
+        "answer": "The Tyne",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-055",
+        "category": 4,
+        "question": "In August 2026, researchers found animals could break down which microbe-derived bioplastic? A) PHAs, B) PVC, C) Nylon, D) PET",
+        "answer": "PHAs",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-055",
+        "category": 5,
+        "question": "Which country hosted the 2026 World Wrestling Championships at the Barys Arena in Astana? A) Uzbekistan, B) Kazakhstan, C) Azerbaijan, D) Georgia",
+        "answer": "Kazakhstan",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-056",
+    "entries": [
+      {
+        "id": "GEO-056",
+        "category": 0,
+        "question": "Which city, the capital of Bavaria, held its 62nd international security conference in February 2026?",
+        "answer": "Munich (München)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-056",
+        "category": 1,
+        "question": "Which sister is at the centre of the 2026 drama The Other Bennet Sister? A) Jane, B) Mary, C) Kitty, D) Lydia",
+        "answer": "Mary",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-056",
+        "category": 2,
+        "question": "In 2026, it’s 60 years since Indira Gandhi became prime minister. Which former Indian prime minister was her father? A) Lal Bahadur Shastri, B) Morarji Desai, C) Jawaharlal Nehru, D) Rajiv Gandhi",
+        "answer": "Jawaharlal Nehru",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-056",
+        "category": 3,
+        "question": "Which playwright and architect of Blenheim Palace died 300 years before March 2026?",
+        "answer": "Sir John Vanbrugh",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-056",
+        "category": 4,
+        "question": "In August 2026, Austrian researchers proposed combining an electron microscope with which type of quantum device?",
+        "answer": "A trapped-ion quantum computer",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-056",
+        "category": 5,
+        "question": "Which city hosted mass races alongside the 2026 World Athletics Road Running Championships in Denmark?",
+        "answer": "Copenhagen",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-057",
+    "entries": [
+      {
+        "id": "GEO-057",
+        "category": 0,
+        "question": "Which Indonesian island marked Nyepi, its Day of Silence, on 19 March 2026?",
+        "answer": "Bali",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-057",
+        "category": 1,
+        "question": "Who played Simon Greene, a father looking for his daughter, in the 2026 thriller Run Away?",
+        "answer": "James Nesbitt",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-057",
+        "category": 2,
+        "question": "The rescue of hostages at Entebbe Airport marks its 50th anniversary in 2026. In which country did it happen? A) Uganda, B) Kenya, C) Tanzania, D) Ethiopia",
+        "answer": "Uganda",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-057",
+        "category": 3,
+        "question": "Which architect designed the Bauhaus school building in Dessau that reached its centenary in 2026? A) Le Corbusier, B) Erich Mendelsohn, C) Walter Gropius, D) Alvar Aalto",
+        "answer": "Walter Gropius",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-057",
+        "category": 4,
+        "question": "In August 2026, what designation was given to the closest and fastest star found orbiting Sagittarius A*?",
+        "answer": "S301",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-057",
+        "category": 5,
+        "question": "Which Ethiopian set a women's course record of 2:11:04 at the 2026 Berlin Marathon?",
+        "answer": "Tigst Assefa",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-058",
+    "entries": [
+      {
+        "id": "GEO-058",
+        "category": 0,
+        "question": "Armenia hosted the 2026 UN Biodiversity Conference in October. Which capital city welcomed the delegates?",
+        "answer": "Yerevan",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-058",
+        "category": 1,
+        "question": "Who played Sarah Ferguson opposite Mia McKenna-Bruce in the 2026 drama The Lady?",
+        "answer": "Natalie Dormer",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-058",
+        "category": 2,
+        "question": "In 2026, it’s 25 years since King Birendra and Queen Aishwarya died in a palace shooting. Which country did they rule? A) Bhutan, B) Cambodia, C) Nepal, D) Thailand",
+        "answer": "Nepal",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-058",
+        "category": 3,
+        "question": "Which Cornish attraction, opened 25 years before March 2026, has a rainforest inside a cluster of domes?",
+        "answer": "The Eden Project",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-058",
+        "category": 4,
+        "question": "In August 2026, at which London institution did neurosurgeons perform the first AI-assisted brain surgery?",
+        "answer": "National Hospital for Neurology and Neurosurgery",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-058",
+        "category": 5,
+        "question": "Alongside the men's and women's tournaments, which version of rugby league had its own World Cup in 2026? A) Touch, B) Tag, C) Wheelchair, D) Beach",
+        "answer": "Wheelchair",
+        "difficulty": "medium",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-059",
+    "entries": [
+      {
+        "id": "GEO-059",
+        "category": 0,
+        "question": "The February 2026 solar eclipse was partial at Port-aux-Français. Which French archipelago in the southern Indian Ocean is home to this research station?",
+        "answer": "The Kerguelen Islands",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-059",
+        "category": 1,
+        "question": "Which character runs the school for girls in Gilead in the 2026 series The Testaments?",
+        "answer": "Aunt Lydia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-059",
+        "category": 2,
+        "question": "Which republican group announced it had begun putting its weapons beyond use in Northern Ireland, 25 years before 2026?",
+        "answer": "The IRA (Provisional IRA)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-059",
+        "category": 3,
+        "question": "July 2026 marked the birth centenary of which English poet associated with the Movement, author of *A Way of Looking*?",
+        "answer": "Elizabeth Jennings",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-059",
+        "category": 4,
+        "question": "In November 2026, Cambridge researchers reported using an experimental mRNA treatment to help repair which organ in mice? A) Liver, B) Kidney, C) Heart, D) Lung",
+        "answer": "Heart",
+        "difficulty": "medium",
+        "fact": "The treatment temporarily activated two proteins in damaged heart muscle.",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-059",
+        "category": 5,
+        "question": "Which Central Asian country hosted the 2026 Chess Olympiad in Samarkand?",
+        "answer": "Uzbekistan",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-060",
+    "entries": [
+      {
+        "id": "GEO-060",
+        "category": 0,
+        "question": "Which capital on Vietnam's Red River was in the viewing area for the total lunar eclipse of March 2026?",
+        "answer": "Hanoi",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-060",
+        "category": 1,
+        "question": "Which comedian won the 2026 BAFTA for Entertainment Performance for Last One Laughing UK?",
+        "answer": "Bob Mortimer",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-060",
+        "category": 2,
+        "question": "True or false: the first paying space tourist, who flew 25 years before 2026, travelled around the Moon.",
+        "answer": "False.",
+        "difficulty": "medium",
+        "fact": "Dennis Tito travelled to the International Space Station.",
+        "tricksy": true
+      },
+      {
+        "id": "ART-060",
+        "category": 3,
+        "question": "Which poet published “Elegy Written in a Country Churchyard” 275 years before 2026? A) Alexander Pope, B) Thomas Gray, C) William Cowper, D) Oliver Goldsmith",
+        "answer": "Thomas Gray",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-060",
+        "category": 4,
+        "question": "Which space telescope launched in August 2026 to study dark energy and distant planets with a field of view at least 100 times larger than Hubble's?",
+        "answer": "The Nancy Grace Roman Space Telescope (accept Roman)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-060",
+        "category": 5,
+        "question": "What does Nintendo call the avatars living on your island in 2026's Tomodachi Life: Living the Dream?",
+        "answer": "Miis",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-061",
+    "entries": [
+      {
+        "id": "GEO-061",
+        "category": 0,
+        "question": "In which North African country did Casablanca turn its clocks back on 15 February 2026 and forward again on 22 March?",
+        "answer": "Morocco",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-061",
+        "category": 1,
+        "question": "Who played science teacher Ryland Grace in the 2026 film Project Hail Mary? A) Ryan Gosling, B) Chris Pratt, C) Matt Damon, D) Timothée Chalamet",
+        "answer": "Ryan Gosling",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-061",
+        "category": 2,
+        "question": "In 2026, it’s 15 years since the tsunami that hit Fukushima. Which main Japanese island was struck there?",
+        "answer": "Honshu",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-061",
+        "category": 3,
+        "question": "Which Welsh poet wrote “Do not go gentle into that good night”, first published 75 years before 2026?",
+        "answer": "Dylan Thomas",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-061",
+        "category": 4,
+        "question": "In December 2026, the European Space Agency joined a project to adapt which open-source operating system for spacecraft flight software?",
+        "answer": "Linux",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-061",
+        "category": 5,
+        "question": "Who beat John Higgins 10-6 to win snooker's 2026 Masters? A) Kyren Wilson, B) Shaun Murphy, C) Mark Selby, D) Judd Trump",
+        "answer": "Kyren Wilson",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-062",
+    "entries": [
+      {
+        "id": "GEO-062",
+        "category": 0,
+        "question": "Which Finnish archipelago lies near Vaasa, a winner of the 2026 European Green Leaf award? A) Åland, B) Turku, C) Kvarken, D) Helsinki",
+        "answer": "Kvarken",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-062",
+        "category": 1,
+        "question": "Which former One Direction member released How Did I Get Here? in 2026?",
+        "answer": "Louis Tomlinson",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-062",
+        "category": 2,
+        "question": "King Bhumibol Adulyadej’s death ended a 70-year reign ten years before 2026. Which country did he rule? A) Malaysia, B) Cambodia, C) Brunei, D) Thailand",
+        "answer": "Thailand",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-062",
+        "category": 3,
+        "question": "In Luke Kennard’s 2026 Booker-shortlisted *Black Bag*, what is the occupation of the man hired to sit inside a bag?",
+        "answer": "Actor",
+        "difficulty": "medium",
+        "fact": "A professor puts him at the back of a lecture hall to study how students react.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-062",
+        "category": 4,
+        "question": "In September 2026, a genetically modified pig kidney kept a living human recipient off dialysis for how many days before removal?",
+        "answer": "271",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-062",
+        "category": 5,
+        "question": "Which country beat hosts Switzerland in overtime to win the 2026 men's ice hockey world title?",
+        "answer": "Finland",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-063",
+    "entries": [
+      {
+        "id": "GEO-063",
+        "category": 0,
+        "question": "Which Andalusian city hosted the finish of the 2026 Vuelta on a route around the Alhambra?",
+        "answer": "Granada",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-063",
+        "category": 1,
+        "question": "Which singer of “Messy” won the Breakthrough Artist award at the 2026 BRITs?",
+        "answer": "Lola Young",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-063",
+        "category": 2,
+        "question": "Prince William and Catherine Middleton mark 15 years of marriage in 2026. Which dukedom did William receive on their wedding day?",
+        "answer": "Cambridge",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-063",
+        "category": 3,
+        "question": "Which country’s Accursed Mountains form the setting for Rene Karabash’s 2026 International Booker finalist *She Who Remains*? A) Bulgaria, B) Slovenia, C) Romania, D) Albania",
+        "answer": "Albania",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-063",
+        "category": 4,
+        "question": "In September 2026, scientists described a new tiger cat, Leopardus tilcayo, from the Yungas forests of which country? A) Ecuador, B) Venezuela, C) Brazil, D) Bolivia",
+        "answer": "Bolivia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-063",
+        "category": 5,
+        "question": "Which Japanese city followed Tokyo and Hiroshima by hosting the Asian Games in 2026?",
+        "answer": "Nagoya",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-064",
+    "entries": [
+      {
+        "id": "GEO-064",
+        "category": 0,
+        "question": "Stage 16 of the 2026 Giro d'Italia began in Bellinzona. Of which Swiss canton is it the capital? A) Valais, B) Ticino, C) Graubünden, D) Uri",
+        "answer": "Ticino",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-064",
+        "category": 1,
+        "question": "Which Irish singer released The Weight of the Woods in 2026?",
+        "answer": "Dermot Kennedy",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-064",
+        "category": 2,
+        "question": "Which UN agency for education and culture marks 15 years in 2026 since admitting Palestine as a member?",
+        "answer": "UNESCO",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-064",
+        "category": 3,
+        "question": "Which Moroccan city did UNESCO name World Book Capital for 2026?",
+        "answer": "Rabat",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-064",
+        "category": 4,
+        "question": "In September 2026, research proposed that forebrain and midbrain development arise from a lineage distinct from which brain region's lineage?",
+        "answer": "Hindbrain",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-064",
+        "category": 5,
+        "question": "Which Irish province lost to Bordeaux Bègles in the 2026 European Rugby Champions Cup final?",
+        "answer": "Leinster",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-065",
+    "entries": [
+      {
+        "id": "GEO-065",
+        "category": 0,
+        "question": "On which Welsh island did the 2026 Gottwood music festival take place at Llanfaethlu?",
+        "answer": "Anglesey (Ynys Môn)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-065",
+        "category": 1,
+        "question": "Who returned as Rachel Carey in the third series of The Capture in 2026?",
+        "answer": "Holliday Grainger",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-065",
+        "category": 2,
+        "question": "Which Brazilian president was removed from office by a Senate vote ten years before 2026?",
+        "answer": "Dilma Rousseff",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-065",
+        "category": 3,
+        "question": "Which English author set *The Plumed Serpent*, 100 years old in 2026, in Mexico?",
+        "answer": "D. H. Lawrence",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-065",
+        "category": 4,
+        "question": "In October 2026, blood cells converted into neural stem cells by Bonn researchers showed an epigenetic age below which number in a sample from an 80-year-old donor?",
+        "answer": "20",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-065",
+        "category": 5,
+        "question": "Which Yorkshire club won its first Super League Grand Final by beating Warrington in 2026?",
+        "answer": "Wakefield Trinity",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-066",
+    "entries": [
+      {
+        "id": "GEO-066",
+        "category": 0,
+        "question": "Which South American country had a public holiday on 16 November 2026 for the independence of its Caribbean port of Cartagena? A) Venezuela, B) Colombia, C) Ecuador, D) Guyana",
+        "answer": "Colombia",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-066",
+        "category": 1,
+        "question": "Who released the 2026 album Ambiguous Desire? A) Holly Humberstone, B) Maisie Peters, C) Arlo Parks, D) Self Esteem",
+        "answer": "Arlo Parks",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-066",
+        "category": 2,
+        "question": "Which leak of documents from the law firm Mossack Fonseca marks its tenth anniversary in 2026? A) The Panama Papers, B) The Paradise Papers, C) The Pandora Papers, D) The FinCEN Files",
+        "answer": "The Panama Papers",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ART-066",
+        "category": 3,
+        "question": "Which author’s *Bridget Jones’s Diary* marked 30 years as a novel in 2026? A) Helen Fielding, B) Marian Keyes, C) Sophie Kinsella, D) Joanna Trollope",
+        "answer": "Helen Fielding",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-066",
+        "category": 4,
+        "question": "In October 2026, Karl Deisseroth, Peter Hegemann and Georg Nagel received the Nobel Prize in Physiology or Medicine for discoveries concerning which technique?",
+        "answer": "Optogenetics",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-066",
+        "category": 5,
+        "question": "Which country beat China to win badminton's 2026 Uber Cup in Denmark?",
+        "answer": "South Korea",
+        "difficulty": "medium",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-067",
+    "entries": [
+      {
+        "id": "GEO-067",
+        "category": 0,
+        "question": "Which small country between France and Spain contained the whole of stage four of the 2026 Vuelta?",
+        "answer": "Andorra",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-067",
+        "category": 1,
+        "question": "True or false: At Eurovision 2026, Australia's Delta Goodrem performed a song called “Fire”.",
+        "answer": "False. She sang “Eclipse”.",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "HIS-067",
+        "category": 2,
+        "question": "Which measure by Henry II concerning criminal justice marks its 860th anniversary in 2026?",
+        "answer": "The Assize of Clarendon",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-067",
+        "category": 3,
+        "question": "Looking back a century from 2026, which Italian writer won the literature Nobel for 1926 but received it in 1927?",
+        "answer": "Grazia Deledda",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-067",
+        "category": 4,
+        "question": "Who received the 2026 Nobel Prize in Physics for work on the IceCube Neutrino Observatory? A) Francis Halzen, B) Kip Thorne, C) Reinhard Genzel, D) Michel Mayor",
+        "answer": "Francis Halzen",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-067",
+        "category": 5,
+        "question": "Who won the senior women's race at the 2026 World Athletics Cross Country Championships?",
+        "answer": "Agnes Ngetich",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-068",
+    "entries": [
+      {
+        "id": "GEO-068",
+        "category": 0,
+        "question": "Which African country celebrated Freedom Day on 27 April 2026, marking the anniversary of its 1994 democratic election?",
+        "answer": "South Africa",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-068",
+        "category": 1,
+        "question": "Which British musician released Trying Times in March 2026? A) Jamie xx, B) James Blake, C) Jon Hopkins, D) Sampha",
+        "answer": "James Blake",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-068",
+        "category": 2,
+        "question": "Which plot uncovered by Francis Walsingham implicated Mary, Queen of Scots, 440 years before 2026? A) The Ridolfi Plot, B) The Throckmorton Plot, C) The Babington Plot, D) The Main Plot",
+        "answer": "The Babington Plot",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "ART-068",
+        "category": 3,
+        "question": "Which Austrian film-maker is the central character in Daniel Kehlmann’s 2026 International Booker finalist *The Director*?",
+        "answer": "G. W. Pabst",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-068",
+        "category": 4,
+        "question": "Which two chemists shared the 2026 Nobel Prize in Chemistry for research on nonlinear effects and autocatalysis? A) Henri B. Kagan and Kensō Soai, B) Carolyn Bertozzi and Barry Sharpless, C) Emmanuelle Charpentier and Jennifer Doudna, D) Moungi Bawendi and Louis Brus",
+        "answer": "Henri B. Kagan and Kensō Soai",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-068",
+        "category": 5,
+        "question": "Which British skier took silver in the 2026 Winter Paralympic super combined with guide Rob Poth?",
+        "answer": "Neil Simpson",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-069",
+    "entries": [
+      {
+        "id": "GEO-069",
+        "category": 0,
+        "question": "Which city in north Wales hosted the FOCUS Wales international music showcase in May 2026?",
+        "answer": "Wrexham (Wrecsam)",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-069",
+        "category": 1,
+        "question": "Which Welsh band released You Got This in 2026?",
+        "answer": "Skindred",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-069",
+        "category": 2,
+        "question": "Which Russian emperor succeeded Catherine the Great on her death, 230 years before 2026?",
+        "answer": "Paul I",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-069",
+        "category": 3,
+        "question": "Who investigates the whereabouts of the title character in Samuel Beckett’s *Molloy*, 75 years old in 2026? A) Malone, B) Hamm, C) Jacques Moran, D) Vladimir",
+        "answer": "Jacques Moran",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-069",
+        "category": 4,
+        "question": "In October 2026, what percentage decline in occupied chinstrap-penguin nests was reported on Zavodovski Island between 2011 and 2025?",
+        "answer": "63%",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-069",
+        "category": 5,
+        "question": "Which Italian took Alexander Zverev to five sets in the 2026 French Open final?",
+        "answer": "Flavio Cobolli",
+        "difficulty": "hard",
+        "tricksy": true
+      }
+    ]
+  },
+  {
+    "id": "card-070",
+    "entries": [
+      {
+        "id": "GEO-070",
+        "category": 0,
+        "question": "Which Scottish county hosted the Braemar Gathering in the Highlands on 5 September 2026?",
+        "answer": "Aberdeenshire",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-070",
+        "category": 1,
+        "question": "Who won the 2026 BRIT for Producer of the Year? A) PinkPantheress, B) Fred again.., C) Mark Ronson, D) Calvin Harris",
+        "answer": "PinkPantheress",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-070",
+        "category": 2,
+        "question": "Who led the British South Africa Company raid into the Transvaal that ended in defeat 130 years before 2026? A) Cecil Rhodes, B) Leander Starr Jameson, C) Robert Baden-Powell, D) Alfred Milner",
+        "answer": "Leander Starr Jameson",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-070",
+        "category": 3,
+        "question": "March 2026 marked the birth centenary of which English novelist who set *The Magus* on a Greek island?",
+        "answer": "John Fowles",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-070",
+        "category": 4,
+        "question": "The 2026 Living Planet Report's relative-abundance index covered 5,790 species. What average population decline did it report since 1970?",
+        "answer": "73%",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-070",
+        "category": 5,
+        "question": "Which qualifier reached the 2026 French Open women's singles final against Mirra Andreeva?",
+        "answer": "Maja Chwalińska",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-071",
+    "entries": [
+      {
+        "id": "GEO-071",
+        "category": 0,
+        "question": "Which Caribbean island's capital, Havana, was in the viewing area for the partial lunar eclipse of 27–28 August 2026?",
+        "answer": "Cuba",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-071",
+        "category": 1,
+        "question": "Which 2026 album was released by Holly Humberstone? A) The Art of Loving, B) Florescence, C) West End Girl, D) Cruel World",
+        "answer": "Cruel World",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-071",
+        "category": 2,
+        "question": "Which battle on the Somme saw tanks used in combat for the first time, 110 years before 2026?",
+        "answer": "Flers-Courcelette",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-071",
+        "category": 3,
+        "question": "Which dwarf steals the Rhine gold in Wagner’s *Ring* cycle, first performed in full 150 years before 2026?",
+        "answer": "Alberich",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-071",
+        "category": 4,
+        "question": "By 2100, how much sea-level rise could Thwaites Glacier potentially contribute under the 2026 revised estimate? A) Up to 30 mm, B) Up to 30 cm, C) Up to 3 metres, D) Up to 30 metres",
+        "answer": "Up to 30 mm",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-071",
+        "category": 5,
+        "question": "Which county claimed its ninth County Championship title in 2026?",
+        "answer": "Warwickshire",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-072",
+    "entries": [
+      {
+        "id": "GEO-072",
+        "category": 0,
+        "question": "Visitors to the 2026 Commonwealth Games in Glasgow could find the Riverside Museum on the banks of which river?",
+        "answer": "The Clyde",
+        "difficulty": "medium",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-072",
+        "category": 1,
+        "question": "Which English singer-songwriter released the album Florescence in 2026?",
+        "answer": "Maisie Peters",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-072",
+        "category": 2,
+        "question": "Which British law passed in response to clashes over fascist marches turns 90 in 2026? A) The Incitement to Disaffection Act, B) The Emergency Powers Act, C) The Official Secrets Act, D) The Public Order Act",
+        "answer": "The Public Order Act",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "ART-072",
+        "category": 3,
+        "question": "Which riverside resort did Monet and Renoir paint side by side in the works reunited in London in 2026? A) La Grenouillère, B) Argenteuil, C) Bougival, D) Chatou",
+        "answer": "La Grenouillère",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-072",
+        "category": 4,
+        "question": "In December 2026, which Japanese orbiter separated from Europe's Mercury Planetary Orbiter on the BepiColombo mission?",
+        "answer": "Mio",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-072",
+        "category": 5,
+        "question": "Which bowler took 29 wickets to lead the 2026 Indian Premier League wicket tally?",
+        "answer": "Kagiso Rabada",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-073",
+    "entries": [
+      {
+        "id": "GEO-073",
+        "category": 0,
+        "question": "To the nearest hour, how much daylight did London have on the summer solstice, 21 June 2026?",
+        "answer": "17 hours",
+        "difficulty": "medium",
+        "fact": "The sun rose at 4.43 am and set at 9.21 pm.",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-073",
+        "category": 1,
+        "question": "Which collective won the 2026 BRIT for R&B Act ahead of Mabel and Sasha Keable?",
+        "answer": "SAULT",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-073",
+        "category": 2,
+        "question": "Which 1946 Act, 80 years old in 2026, made weekly contributions by working people central to Britain’s welfare system?",
+        "answer": "The National Insurance Act",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-073",
+        "category": 3,
+        "question": "Which international photographic movement was the focus of Tate Modern’s *Light and Magic*, opened in October 2026?",
+        "answer": "Pictorialism",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-073",
+        "category": 4,
+        "question": "In March 2026, which negatively charged antimatter particles did CERN scientists transport five kilometres near Geneva?",
+        "answer": "Antiprotons",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-073",
+        "category": 5,
+        "question": "Which Argentinian rider won the motorcycle category at the 2026 Dakar Rally?",
+        "answer": "Luciano Benavides",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-074",
+    "entries": [
+      {
+        "id": "GEO-074",
+        "category": 0,
+        "question": "True or false: in Santiago, Chile, the clocks went back in April 2026 and forward in September.",
+        "answer": "True.",
+        "difficulty": "medium",
+        "fact": "Chile's capital lies south of the Equator, so its spring starts in September.",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-074",
+        "category": 1,
+        "question": "Which singer represented France at Eurovision in 2026 with “Regarde !”?",
+        "answer": "Monroe",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-074",
+        "category": 2,
+        "question": "In 2026, the News International print dispute marks its 40th anniversary. In which London district was the new printing plant? A) Wapping, B) Limehouse, C) Bermondsey, D) Poplar",
+        "answer": "Wapping",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-074",
+        "category": 3,
+        "question": "Which artist created *When Words Fall Silent, Cinema Speaks* for the 2026 Tate Britain Commission?",
+        "answer": "Zineb Sedira",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-074",
+        "category": 4,
+        "question": "In October 2026, Chinese astronomers found exoplanets surviving the expansion of their host stars into which stellar phase?",
+        "answer": "Red giants",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-074",
+        "category": 5,
+        "question": "Who took his first Formula 1 podium by finishing third at Monaco in 2026?",
+        "answer": "Isack Hadjar",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-075",
+    "entries": [
+      {
+        "id": "GEO-075",
+        "category": 0,
+        "question": "Longyearbyen spent the December 2026 solstice in polar night. Which Norwegian Arctic archipelago is it in?",
+        "answer": "Svalbard",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-075",
+        "category": 1,
+        "question": "For which film did Paweł Pawlikowski share the Best Director prize at Cannes in 2026?",
+        "answer": "Fatherland",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-075",
+        "category": 2,
+        "question": "Which Archbishop of Canterbury was burnt at the stake in Oxford 470 years before 2026?",
+        "answer": "Thomas Cranmer",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-075",
+        "category": 3,
+        "question": "Which sound artist created *Hold* for Tate Modern’s Turbine Hall in 2026?",
+        "answer": "Tarek Atoui",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-075",
+        "category": 4,
+        "question": "At roughly 46 astronomical units from the Sun, 2026 ED138 was described in October 2026 as what type of candidate? A) Dwarf planet, B) Hot Jupiter, C) Pulsar, D) Red giant",
+        "answer": "Dwarf planet",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-075",
+        "category": 5,
+        "question": "Who scored Japan's winning goal against Australia in the 2026 Women's Asian Cup final?",
+        "answer": "Maika Hamano",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-076",
+    "entries": [
+      {
+        "id": "GEO-076",
+        "category": 0,
+        "question": "Which Buckinghamshire village, once home to Roald Dahl, marked the author's birthday with a celebration on 13 September 2026?",
+        "answer": "Great Missenden",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-076",
+        "category": 1,
+        "question": "Who won the 2026 Supporting Actress BAFTA for playing Annie in Sinners?",
+        "answer": "Wunmi Mosaku",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-076",
+        "category": 2,
+        "question": "In 2026, it’s 60 years since leading cars were disqualified from the Monte Carlo Rally. Which parts broke the rules? A) Their tyres, B) Their headlights, C) Their exhausts, D) Their fuel tanks",
+        "answer": "Their headlights",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "ART-076",
+        "category": 3,
+        "question": "Which artist, known for abstract paintings inspired by glaciers, was the subject of a 2026 retrospective at Tate St Ives?",
+        "answer": "Wilhelmina Barns-Graham",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-076",
+        "category": 4,
+        "question": "November 2026 research proposed fossilised red blood cells and heme in bones of which dinosaur? A) Aratasaurus, B) Tyrannosaurus, C) Triceratops, D) Stegosaurus",
+        "answer": "Aratasaurus",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-076",
+        "category": 5,
+        "question": "Which Spain forward scored the only goal in extra time in the 2026 men's World Cup final?",
+        "answer": "Ferran Torres",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-077",
+    "entries": [
+      {
+        "id": "GEO-077",
+        "category": 0,
+        "question": "Which French Alpine resort hosted consecutive stage finishes on 24 and 25 July in the 2026 men's Tour de France?",
+        "answer": "Alpe d'Huez",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-077",
+        "category": 1,
+        "question": "Which filmmaker won the 2026 Cannes Jury Prize for Das geträumte Abenteuer? A) Maren Ade, B) Alice Rohrwacher, C) Valeska Grisebach, D) Mia Hansen-Løve",
+        "answer": "Valeska Grisebach",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-077",
+        "category": 2,
+        "question": "Which EU treaty, signed 25 years before 2026 to prepare the institutions for enlargement, took its name from a French city?",
+        "answer": "The Treaty of Nice",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-077",
+        "category": 3,
+        "question": "Which Chilean architect received the 2026 Pritzker Architecture Prize?",
+        "answer": "Smiljan Radić Clarke (Smiljan Radić)",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-077",
+        "category": 4,
+        "question": "In November 2026, a Cambridge-led team at CERN reported evidence of a rare B-meson decay into a muon and which other particle?",
+        "answer": "An antimuon",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-077",
+        "category": 5,
+        "question": "Which English player won her seventh women's singles title at the 2026 World Indoor Bowls Championship?",
+        "answer": "Katherine Rednall",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-078",
+    "entries": [
+      {
+        "id": "GEO-078",
+        "category": 0,
+        "question": "Which New Zealand island group put its clocks forward from 2.45 am to 3.45 am on 27 September 2026?",
+        "answer": "The Chatham Islands",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-078",
+        "category": 1,
+        "question": "What subject does Dan teach in prison in the 2026 drama Waiting for the Out?",
+        "answer": "Philosophy",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-078",
+        "category": 2,
+        "question": "Which Norwegian island was the site of the attack on a Labour youth camp 15 years before July 2026? A) Hinnøya, B) Senja, C) Utøya, D) Smøla",
+        "answer": "Utøya",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-078",
+        "category": 3,
+        "question": "Which Sanskrit phrase is rendered in English as “You Are That” in the India Biennale 2026 theme?",
+        "answer": "Tat Tvam Asi",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-078",
+        "category": 4,
+        "question": "In November 2026, Voyager 1 reached which distance from Earth, a distance radio signals need 24 hours to cross?",
+        "answer": "One light-day",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-078",
+        "category": 5,
+        "question": "Which Japanese skater won the women's singles title at the 2026 World Figure Skating Championships in Prague?",
+        "answer": "Kaori Sakamoto",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-079",
+    "entries": [
+      {
+        "id": "GEO-079",
+        "category": 0,
+        "question": "True or false: Australia's Lord Howe Island put its clocks forward by a full hour on 4 October 2026.",
+        "answer": "False. The clocks moved forward just 30 minutes.",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "ENT-079",
+        "category": 1,
+        "question": "Who played teacher Jackie Ellis opposite Rafe Spall in the 2026 thriller Under Salt Marsh?",
+        "answer": "Kelly Reilly",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-079",
+        "category": 2,
+        "question": "In 2026, it’s 15 years since the UN Security Council authorised a no-fly zone over Libya. What was the resolution number?",
+        "answer": "1973",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ART-079",
+        "category": 3,
+        "question": "In 2026, which volume of Ford Madox Ford’s *Parade’s End* marked its centenary?",
+        "answer": "*A Man Could Stand Up*",
+        "difficulty": "hard",
+        "fact": "It is the third novel in the sequence.",
+        "tricksy": false
+      },
+      {
+        "id": "SCI-079",
+        "category": 4,
+        "question": "Gaia's fourth data release, published in December 2026, comprised approximately how many observations? A) 1.5 trillion, B) 15 billion, C) 1.5 billion, D) 150 million",
+        "answer": "1.5 trillion",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-079",
+        "category": 5,
+        "question": "Which board game by Reiner Knizia won the 2026 Kennerspiel des Jahres award?",
+        "answer": "Rebirth",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  },
+  {
+    "id": "card-080",
+    "entries": [
+      {
+        "id": "GEO-080",
+        "category": 0,
+        "question": "Which Scottish Borders town, famous for its ruined abbey, hosted the Borders Book Festival in June 2026?",
+        "answer": "Melrose",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "ENT-080",
+        "category": 1,
+        "question": "Which play won Jack Holden the 2026 Olivier for Best Actor at the Other Palace?",
+        "answer": "Kenrex",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "HIS-080",
+        "category": 2,
+        "question": "Colombia’s peace referendum marks its tenth anniversary in 2026. Which group had negotiated the deal voters rejected? A) FARC, B) ELN, C) AUC, D) EPL",
+        "answer": "FARC",
+        "difficulty": "hard",
+        "tricksy": true
+      },
+      {
+        "id": "ART-080",
+        "category": 3,
+        "question": "True or false: the Crystal Palace, destroyed by fire 90 years before 2026, was still on its original Hyde Park site when it burned down.",
+        "answer": "False.",
+        "difficulty": "hard",
+        "fact": "The building had been moved to Sydenham after the Great Exhibition.",
+        "tricksy": true
+      },
+      {
+        "id": "SCI-080",
+        "category": 4,
+        "question": "In December 2026, nitrosyl-cobinamide was tested in ageing mice as a potential treatment for which condition? A) Osteoporosis, B) Hypertension, C) Glaucoma, D) Asthma",
+        "answer": "Osteoporosis",
+        "difficulty": "hard",
+        "tricksy": false
+      },
+      {
+        "id": "SPO-080",
+        "category": 5,
+        "question": "Which grandmaster won the 2026 Candidates Tournament in Cyprus with a round to spare?",
+        "answer": "Javokhir Sindarov",
+        "difficulty": "hard",
+        "tricksy": false
+      }
+    ]
+  }
+]

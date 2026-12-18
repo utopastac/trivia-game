@@ -1,0 +1,6 @@
+.container {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  /* background: #707694; */
+}

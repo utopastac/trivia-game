@@ -1,0 +1,280 @@
+.deckWrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.deckWrapper:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: -3px;
+}
+
+.table {
+  --pile-gap: clamp(60px, 25vw - 88px, 240px);
+  --card-width: min(380px, calc(100vw - clamp(64px, 22vw, 230px) - var(--pile-gap) - 32px));
+  --card-height: min(540px, calc(100dvh - 220px));
+  display: flex;
+  align-items: center;
+  gap: var(--pile-gap);
+  padding: 24px 16px 128px;
+}
+
+.deckColumn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.deckColumn[data-lifted] {
+  z-index: 3;
+}
+
+.stack {
+  position: relative;
+  width: var(--card-width);
+  height: var(--card-height);
+  z-index: 1;
+}
+
+.stack::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: 12px;
+  box-shadow:
+    0 2px 3px rgb(var(--table-shadow) / 0.68),
+    3px 8px 12px rgb(var(--table-shadow) / 0.48),
+    8px 20px 26px rgb(var(--table-shadow) / 0.3);
+  pointer-events: none;
+}
+
+.stack[data-empty]::before {
+  display: none;
+}
+
+.packet {
+  position: absolute;
+  inset: 0;
+}
+
+.stack[data-cutting] .packet {
+  will-change: transform;
+  pointer-events: none;
+}
+
+.stack[data-cutting] .deckCard {
+  transition: none;
+}
+
+.upperPacket {
+  z-index: 2;
+}
+
+.lowerPacket {
+  z-index: 1;
+}
+
+.deckCard {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.activeCard {
+  z-index: 6;
+}
+
+.nextCard {
+  pointer-events: none;
+}
+
+.lowerPacket .deckCard:last-child {
+  border-radius: 12px;
+  box-shadow: 0 6px 10px -3px rgb(var(--table-shadow) / 0.35);
+}
+
+.emptyDeck,
+.hint {
+  color: var(--table-ink);
+  text-shadow: var(--table-text-shadow);
+}
+
+.emptyDeck {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+  border: 2px dashed color-mix(in srgb, currentColor 50%, transparent);
+  border-radius: var(--radius-sm);
+}
+
+.pile {
+  position: relative;
+  width: clamp(64px, 22vw, 230px);
+  aspect-ratio: 380 / 540;
+  border-radius: clamp(8px, 1.2vw, 14px);
+  border: 2px solid transparent;
+  background: linear-gradient(165deg, rgb(var(--table-shadow) / 0.33), rgb(var(--table-shadow) / 0.18));
+  box-shadow:
+    0 -1px 1px rgb(var(--table-shadow) / 0.45),
+    0 2px 1px rgb(var(--table-rim) / 0.38),
+    inset 0 0 0 1px rgb(var(--table-shadow) / 0.45),
+    inset 0 4px 5px rgb(var(--table-shadow) / 0.48),
+    inset 0 9px 17px rgb(var(--table-shadow) / 0.28);
+}
+
+:global(#root > [data-table='walnut']) .pile,
+:global(#root > [data-table='oak']) .pile {
+  border-color: var(--tray-wood-dark);
+  background: linear-gradient(135deg, var(--tray-wood-light), var(--table-base) 28%, var(--tray-wood-dark) 72%, var(--tray-wood-light));
+  box-shadow:
+    0 2px 2px rgb(var(--table-shadow) / 0.55),
+    0 5px 9px rgb(var(--table-shadow) / 0.42),
+    inset 0 1px 1px rgb(255 255 255 / 0.35),
+    inset 0 -2px 3px rgb(0 0 0 / 0.38);
+}
+
+:global(#root > [data-table='walnut']) .pile::before,
+:global(#root > [data-table='oak']) .pile::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  z-index: 0;
+  border: 1px solid color-mix(in srgb, var(--tray-wood-light) 42%, transparent);
+  border-radius: calc(clamp(8px, 1.2vw, 14px) - 5px);
+  background:
+    repeating-linear-gradient(0deg, transparent 0 2px, var(--tray-felt-thread) 2px 3px),
+    repeating-linear-gradient(90deg, transparent 0 2px, var(--tray-felt-thread) 2px 3px),
+    radial-gradient(ellipse 85% 72%, var(--tray-felt-centre), var(--tray-felt-base) 62%, var(--tray-felt-edge));
+  box-shadow:
+    inset 0 3px 7px rgb(0 0 0 / 0.42),
+    inset 0 0 0 1px rgb(0 0 0 / 0.16),
+    0 1px 1px rgb(255 255 255 / 0.14);
+  pointer-events: none;
+}
+
+.pileCards {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+  filter: drop-shadow(0 4px 4px rgb(var(--table-shadow) / 0.3));
+}
+
+.pile[data-lifted] {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.pileCard {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--card-width);
+  height: var(--card-height);
+}
+
+.pileCard:last-child {
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgb(var(--table-shadow) / 0.25);
+}
+
+.pileButton {
+  position: absolute;
+  inset: -10px;
+  z-index: 2;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+}
+
+.pileButton:enabled {
+  touch-action: none;
+  cursor: grab;
+}
+
+.pileButton:active {
+  cursor: grabbing;
+}
+
+.pileButton:disabled {
+  cursor: default;
+}
+
+.hint {
+  text-align: center;
+  font-size: 0.75rem;
+}
+
+.pileButton:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+@media (min-width: 601px) and (max-height: 520px) {
+  .table {
+    --card-height: calc(100dvh - 172px);
+    padding: 8px 16px 150px;
+  }
+
+  .hint {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .deckWrapper {
+    display: block;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .table {
+    --pile-offset: clamp(16px, 100dvh - 540px, 80px);
+    --button-space: max(124px, 106px + env(safe-area-inset-bottom, 0px));
+    --card-width: min(380px, calc(100vw - 32px));
+    /* Leave the exposed 22px of the tray and the 34px gap above the deck. */
+    --card-height: min(500px, 100dvh - 56px - var(--pile-offset) - var(--button-space));
+    min-height: calc(100dvh + 100px);
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 34px;
+    padding: 16px 16px 32px;
+  }
+
+  .deckColumn {
+    position: sticky;
+    z-index: 1;
+    bottom: var(--button-space);
+  }
+
+  .pileButton {
+    left: 0;
+    right: 0;
+    bottom: -24px;
+  }
+
+  .pile {
+    width: clamp(90px, 28vw, 120px);
+    transform: translateY(calc(-1 * var(--pile-offset)));
+  }
+
+  .hint {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .deckCard { transition: none; }
+}

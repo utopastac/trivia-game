@@ -1,0 +1,121 @@
+.track {
+  --grip: 32px;
+  display: grid;
+  align-items: center;
+  width: min(100%, 540px);
+  height: 44px;
+  margin-inline: auto;
+}
+
+.track > * {
+  grid-row: 1;
+}
+
+.channel {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: inherit;
+  height: 14px;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: #f4ad30;
+  background-image: linear-gradient(#371a0f80, #ffffff45 35%, transparent 60%, #421f1533);
+  box-shadow:
+    0 0 0 1px #67411f, 0 0 0 3px var(--pack-edge),
+    0 -1px 0 3px #986325, 0 2px 2px 3px #59350f42;
+}
+
+.channel::before,
+.channel::after {
+  content: '';
+  grid-row: 1;
+  background-image: inherit;
+}
+
+.channel::before {
+  grid-column: 1 / 3;
+  background-color: #23865a;
+}
+
+.channel::after {
+  grid-column: 4 / -1;
+  background-color: #c94436;
+}
+
+.lower { grid-column: 1 / 4; }
+.lower + .knob { grid-column: 2; }
+.upper { grid-column: 3 / -1; }
+.upper + .knob { grid-column: 4; }
+
+.track input[type='range'] {
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: none;
+  opacity: 0;
+  touch-action: pan-y;
+  cursor: ew-resize;
+}
+
+.track input::-webkit-slider-thumb {
+  appearance: none;
+  width: var(--grip);
+  height: 44px;
+}
+
+.track input::-moz-range-thumb {
+  width: var(--grip);
+  height: 44px;
+  border: none;
+}
+
+.knob {
+  display: grid;
+  place-items: center;
+  height: 32px;
+  margin-inline: 1px;
+  border: 1px solid #73461c;
+  border-radius: var(--dial-radius, 10px);
+  background: linear-gradient(155deg, #fff8cb, #ebbf62 42%, #bc7c28 75%, #f9d87b);
+  box-shadow:
+    inset 0 1px 1px #fffbe2, inset 0 0 0 2px var(--pack-foil),
+    inset 0 -4px 4px #865313aa, 0 2px 0 #80511d, 0 4px 5px #49270870;
+  pointer-events: none;
+}
+
+.knob::before {
+  content: '';
+  width: 15px;
+  height: 16px;
+  border-radius: 3px;
+  background: repeating-linear-gradient(90deg, #8b511b 0 1px, #fff0ac 1px 3px, transparent 3px 4px);
+}
+
+.track input:focus-visible + .knob {
+  z-index: 1;
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.track:has(input:disabled) {
+  opacity: 0.5;
+}
+
+.track input:disabled {
+  cursor: default;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .track input:enabled:active + .knob {
+    transform: translateY(2px);
+  }
+}
+
+@media (forced-colors: active) {
+  .channel {
+    border: 1px solid CanvasText;
+  }
+}
