@@ -1,9 +1,7 @@
 import { useLayoutEffect, useRef, useState } from 'react'
-import { Atom, BookOpen, Check, Clapperboard, Earth, Landmark, Play, RotateCcw, Trophy, X } from 'lucide-react'
-import { DEFAULT_SETTINGS, PACKS, getCardCount, type DeckSettings, type PackId } from '../../data/cards'
+import { Atom, BookOpen, Check, Clapperboard, Earth, Landmark, Play, RotateCcw, Trash2, Trophy, X } from 'lucide-react'
+import { DEFAULT_SETTINGS, PACKS, getCardCount, getQuestionCount, type DeckSettings, type PackId } from '../../data/cards'
 import { CATEGORIES } from '../../data/categories'
-import { TABLE_FINISHES } from '../../data/tables'
-import { TEXT_SIZES } from '../../data/textSize'
 import { useAppStore } from '../../store/useAppStore'
 import MixTrack from './MixTrack'
 import PackPicker from './PackPicker'
@@ -26,9 +24,8 @@ const levels = [
 
 export default function DeckSettingsDialog({ onClose }: { onClose: () => void }) {
   const {
-    settings, packId, startDeck, shufflePending, tableFinish, setTableFinish,
-    textSize, setTextSize,
-    played, clearPlayed, includePlayed, timerSeconds, setTimerSeconds,
+    settings, packId, startDeck, shufflePending,
+    played, clearPlayed, includePlayed,
   } = useAppStore()
   const [draft, setDraft] = useState<DeckSettings>(settings)
   const [draftPack, setDraftPack] = useState<PackId>(packId)
@@ -43,6 +40,8 @@ export default function DeckSettingsDialog({ onClose }: { onClose: () => void })
   const { category, mix } = draft
   const history = played.get(draftPack)
   const playedCount = history?.size ?? 0
+  const totalQuestions = getQuestionCount(draftPack)
+  const playedPercent = totalQuestions ? Math.min(100, Math.round((playedCount / totalQuestions) * 100)) : 0
   const count = getCardCount(draft, draftPack, include ? undefined : history)
   const canStart = count > 0 && !shufflePending
 
@@ -67,75 +66,10 @@ export default function DeckSettingsDialog({ onClose }: { onClose: () => void })
         </button>
       </header>
       <div className={styles.tray}>
-        <div className={styles.options}>
+        <div className={`${styles.options} ${styles.setupOptions}`}>
           <fieldset disabled={shufflePending}>
             <legend>Question pack</legend>
             <PackPicker value={draftPack} onChange={setDraftPack} />
-            <div className={styles.history}>
-              <label>
-                <input type="checkbox" checked={include} onChange={event => setInclude(event.currentTarget.checked)} />
-                Include played questions ({playedCount})
-              </label>
-              {playedCount > 0 && (
-                <button type="button" onClick={() => {
-                  const name = PACKS.find(pack => pack.id === draftPack)?.name
-                  if (window.confirm(`Clear played questions for ${name} on this device?`)) clearPlayed(draftPack)
-                }}>
-                  Clear history
-                </button>
-              )}
-            </div>
-          </fieldset>
-          <fieldset>
-            <legend>Sand timer</legend>
-            <label className={styles.duration}>
-              <input type="range" min={5} max={300} value={timerSeconds}
-                aria-label="Timer duration" aria-valuetext={`${timerSeconds} seconds`}
-                onChange={event => setTimerSeconds(event.currentTarget.valueAsNumber)} />
-              <strong>{Math.floor(timerSeconds / 60)}:{String(timerSeconds % 60).padStart(2, '0')}</strong>
-            </label>
-          </fieldset>
-          <fieldset>
-            <legend>Text size</legend>
-            <div className={styles.textSizes}>
-              {TEXT_SIZES.map(({ id, name, scale }) => (
-                <label key={id} className={styles.textSizeChoice}>
-                  <input
-                    type="radio"
-                    className={controls.radio}
-                    name="text-size"
-                    value={id}
-                    checked={textSize === id}
-                    onChange={() => setTextSize(id)}
-                  />
-                  <span className={styles.textSizeOption}>
-                    <span className={styles.textSizeSample} style={{ fontSize: `${scale * 0.95}rem` }} aria-hidden="true">Aa</span>
-                    <span>{name}</span>
-                  </span>
-                </label>
-              ))}
-            </div>
-          </fieldset>
-          <fieldset>
-            <legend>Table</legend>
-            <div className={styles.tables}>
-              {TABLE_FINISHES.map(({ id, name }) => (
-                <label key={id} className={styles.choice}>
-                  <input
-                    type="radio"
-                    className={controls.radio}
-                    name="table-finish"
-                    value={id}
-                    checked={tableFinish === id}
-                    onChange={() => setTableFinish(id)}
-                  />
-                  <span className={styles.token} data-table={id} aria-hidden="true">
-                    {tableFinish === id && <Check className={controls.tick} strokeWidth={4} />}
-                  </span>
-                  <span>{name}</span>
-                </label>
-              ))}
-            </div>
           </fieldset>
           <fieldset disabled={shufflePending}>
             <legend>Category</legend>
@@ -173,22 +107,61 @@ export default function DeckSettingsDialog({ onClose }: { onClose: () => void })
               onChange={(mix) => setDraft({ ...draft, mix })}
               disabled={shufflePending}
             />
-            <button
-              type="button"
-              className={`${controls.raised} ${styles.reset}`}
-              onClick={() => setDraft(DEFAULT_SETTINGS)}
-            >
-              <RotateCcw size={15} aria-hidden="true" />
-              Reset to defaults
-            </button>
+            {playedCount > 0 && (
+              <div className={styles.historyCard}>
+                <label className={styles.skipPill}>
+                  <input
+                    type="checkbox"
+                    className={controls.radio}
+                    checked={!include}
+                    onChange={(event) => setInclude(!event.currentTarget.checked)}
+                  />
+                  <span className={styles.skipFace}>
+                    <span className={styles.skipDot} aria-hidden="true">
+                      {!include && <Check size={12} strokeWidth={3.5} />}
+                    </span>
+                    <span className={styles.skipLabel}>Skip played</span>
+                  </span>
+                </label>
+                <div className={styles.historyMeter} aria-label={`${playedCount} of ${totalQuestions} questions seen`}>
+                  <div className={styles.historyFill} style={{ width: `${Math.max(playedPercent, 2)}%` }} aria-hidden="true" />
+                  <span className={styles.historyStats}>
+                    {playedCount}<span className={styles.historyTotal}>/{totalQuestions}</span>
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  className={styles.clearHistory}
+                  aria-label="Clear played history"
+                  title="Clear played history"
+                  onClick={() => {
+                    const name = PACKS.find(pack => pack.id === draftPack)?.name
+                    if (window.confirm(`Clear played questions for ${name} on this device?`)) clearPlayed(draftPack)
+                  }}
+                >
+                  <Trash2 size={15} aria-hidden="true" />
+                </button>
+              </div>
+            )}
           </fieldset>
         </div>
         <footer className={styles.actions} aria-live="polite" aria-atomic="true">
-          <button type="button" className={controls.raised} disabled={!canStart} onClick={start}>
+          <button
+            type="button"
+            className={`${controls.raised} ${styles.reset}`}
+            aria-label="Reset to defaults"
+            title="Reset to defaults"
+            disabled={shufflePending}
+            onClick={() => setDraft(DEFAULT_SETTINGS)}
+          >
+            <RotateCcw size={16} aria-hidden="true" />
+            Reset
+          </button>
+          <button type="button" className={`${controls.raised} ${styles.start}`} disabled={!canStart} onClick={start}>
             {count > 0 && <Play size={16} fill="currentColor" aria-hidden="true" />}
             <span id="deck-preview">
               {count ? `Start ${count}-card deck`
-                : !include && playedCount ? 'No complete cards. Include played questions or change the mix.'
+                : !include && playedCount ? 'No complete cards. Turn off skip played or change the mix.'
                 : 'No complete cards. Try another mix.'}
             </span>
           </button>

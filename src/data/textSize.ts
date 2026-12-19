@@ -2,7 +2,6 @@ const DEFAULT_TEXT_SIZE = 'medium'
 const STORAGE_KEY = 'trivia-game:text-size'
 
 export const TEXT_SIZES = [
-  { id: 'small', name: 'Small', scale: 0.88 },
   { id: DEFAULT_TEXT_SIZE, name: 'Default', scale: 1 },
   { id: 'large', name: 'Large', scale: 1.2 },
   { id: 'xlarge', name: 'Extra large', scale: 1.42 },

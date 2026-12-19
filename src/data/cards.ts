@@ -61,6 +61,10 @@ export function isPackAvailable(packId: PackId): boolean {
   return (collections.get(packId)?.cards.length ?? 0) > 0
 }
 
+export function getQuestionCount(packId: PackId): number {
+  return (collections.get(packId)?.cards.length ?? 0) * CATEGORIES.length
+}
+
 function quotas(total: number, mix: Counts): Counts {
   const counts = { easy: 0, medium: 0, hard: 0 }
   let extra = total

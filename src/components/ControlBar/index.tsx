@@ -1,13 +1,15 @@
 import { useRef, useState } from 'react'
-import { Shuffle, Eye, EyeOff, Settings } from 'lucide-react'
+import { Shuffle, Eye, EyeOff, Layers, Settings } from 'lucide-react'
 import { useAppStore } from '../../store/useAppStore'
 import SandTimer from '../SandTimer'
 import DeckSettingsDialog from './DeckSettingsDialog'
+import SettingsDialog from './SettingsDialog'
 import styles from './ControlBar.module.css'
 
 export default function ControlBar() {
   const { requestShuffle, shufflePending, cardOrder, current, showEasy, toggleShowEasy, flipped, timerSeconds } = useAppStore()
-  const [editing, setEditing] = useState(false)
+  const [modal, setModal] = useState<'setup' | 'settings' | null>(null)
+  const setupButton = useRef<HTMLButtonElement>(null)
   const settingsButton = useRef<HTMLButtonElement>(null)
 
   return (
@@ -23,7 +25,7 @@ export default function ControlBar() {
           Shuffle deck
         </button>
         <SandTimer key={current} seconds={timerSeconds}
-          disabled={editing || shufflePending || current >= cardOrder.length || !!flipped[current]} />
+          disabled={modal !== null || shufflePending || current >= cardOrder.length || !!flipped[current]} />
       </div>
       <button
         className={`${styles.raised} ${styles.btn}`}
@@ -35,19 +37,36 @@ export default function ControlBar() {
         {showEasy ? <EyeOff size={21} aria-hidden="true" /> : <Eye size={21} aria-hidden="true" />}
       </button>
       <button
+        ref={setupButton}
+        className={`${styles.raised} ${styles.btn}`}
+        aria-label="Game setup"
+        aria-haspopup="dialog"
+        title="Game setup"
+        disabled={shufflePending}
+        onClick={() => setModal('setup')}
+      >
+        <Layers size={21} aria-hidden="true" />
+      </button>
+      <button
         ref={settingsButton}
         className={`${styles.raised} ${styles.btn}`}
-        aria-label="Deck settings"
+        aria-label="Settings"
         aria-haspopup="dialog"
-        title="Deck settings"
+        title="Settings"
         disabled={shufflePending}
-        onClick={() => setEditing(true)}
+        onClick={() => setModal('settings')}
       >
         <Settings size={21} aria-hidden="true" />
       </button>
-      {editing && (
+      {modal === 'setup' && (
         <DeckSettingsDialog onClose={() => {
-          setEditing(false)
+          setModal(null)
+          setupButton.current?.focus({ preventScroll: true })
+        }} />
+      )}
+      {modal === 'settings' && (
+        <SettingsDialog onClose={() => {
+          setModal(null)
           settingsButton.current?.focus({ preventScroll: true })
         }} />
       )}

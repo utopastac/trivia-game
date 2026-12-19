@@ -142,14 +142,16 @@ export default function CardDeck() {
   const setCurrent = useAppStore((s) => s.setCurrent)
   const [orderVersion, setOrderVersion] = useState(0)
   const [nextOrder, setNextOrder] = useState<number[] | null>(null)
-  const [topLifted, setTopLifted] = useState(false)
   const [motion, setMotion] = useState<'discard' | 'pull' | 'restore' | null>(null)
   const animating = motion !== null
+  const motionRef = useRef(motion)
+  motionRef.current = motion
   const flipped = useAppStore((s) => s.flipped)
   const setFlipped = useAppStore((s) => s.setFlipped)
   const [pileScale, setPileScale] = useState(0.25)
   const sceneRef = useRef<HTMLDivElement | null>(null)
   const wrapperRef = useRef<HTMLDivElement>(null)
+  const deckColumnRef = useRef<HTMLDivElement>(null)
   const stackRef = useRef<HTMLDivElement>(null)
   const upperPacketRef = useRef<HTMLDivElement>(null)
   const lowerPacketRef = useRef<HTMLDivElement>(null)
@@ -234,6 +236,20 @@ export default function CardDeck() {
   }, [shufflePending, nextOrder, completeShuffle])
 
   useLayoutEffect(() => () => { flight.current?.kill() }, [cardOrder])
+
+  const handleLiftChange = useCallback((lifted: boolean) => {
+    const keepLifted = lifted || motionRef.current === 'discard'
+    const column = deckColumnRef.current
+    if (column) {
+      if (keepLifted) column.dataset.lifted = ''
+      else delete column.dataset.lifted
+    }
+    const nextScene = stackRef.current?.querySelector<HTMLElement>('[data-next] [data-card-scene]')
+    if (nextScene) {
+      if (keepLifted) delete nextScene.dataset.stacked
+      else nextScene.dataset.stacked = ''
+    }
+  }, [])
 
   const discard = useCallback((velocity: DragVelocity) => {
     const scene = sceneRef.current
@@ -349,13 +365,14 @@ export default function CardDeck() {
     const index = current + offset
     const active = offset === 0
     const incoming = nextOrder !== null && offset >= cutAt
-    const exposed = (incoming && offset === cutAt) || (offset === 1 && (topLifted || motion === 'discard'))
+    const exposed = (incoming && offset === cutAt) || (offset === 1 && motion === 'discard')
     const depth = cardDepth(motion === 'discard' && !active ? offset - 1 : offset)
     return (
       <div
         key={`${orderVersion}-${index}-${cardIndex}-${incoming}`}
         className={`${styles.deckCard} ${active ? styles.activeCard : styles.nextCard}`}
         data-deck-card
+        data-next={offset === 1 || undefined}
         style={active ? undefined : {
           transform: `translateY(${depth.y}px) scale(${depth.scale})`,
           zIndex: STACK_SIZE - offset,
@@ -367,7 +384,7 @@ export default function CardDeck() {
           packName={packName}
           interactive={active && !animating && !shufflePending}
           stacked={!active && !exposed}
-          onLiftChange={active ? setTopLifted : undefined}
+          onLiftChange={active ? handleLiftChange : undefined}
           onDiscard={active ? discard : undefined}
           initialFlipped={!incoming && (flipped[index] ?? false)}
           onFlipChange={(value) => setFlipped(index, value)}
@@ -379,7 +396,7 @@ export default function CardDeck() {
   return (
     <div className={styles.deckWrapper} ref={wrapperRef} tabIndex={0} role="region" aria-label="Trivia table">
       <div className={styles.table}>
-        <div className={styles.deckColumn} data-lifted={topLifted || motion === 'discard' || undefined}>
+        <div className={styles.deckColumn} ref={deckColumnRef} data-lifted={motion === 'discard' || undefined}>
           <div
             className={styles.stack}
             ref={stackRef}

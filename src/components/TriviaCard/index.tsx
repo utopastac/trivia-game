@@ -1,6 +1,5 @@
 import { memo, useRef, useState, useCallback, useEffect, useId, useLayoutEffect, type MouseEvent } from 'react'
 import { gsap } from 'gsap'
-import { Draggable } from 'gsap/dist/Draggable'
 import { Info, X } from 'lucide-react'
 import { CATEGORIES } from '../../data/categories'
 import type { CardEntry, TriviaCardData } from '../../data/cards'
@@ -8,18 +7,16 @@ import { useAppStore } from '../../store/useAppStore'
 import { parseInline } from '../../utils/parseInline'
 import styles from './TriviaCard.module.css'
 
-gsap.registerPlugin(Draggable)
-
 export interface DragVelocity {
   x: number
   y: number
 }
 
 export function shouldCommitSwipe(travel: number, cross: number, velocity: number, size: number) {
-  const threshold = gsap.utils.clamp(60, 96, size * 0.2)
-  // Project a short flick, but let a deliberate reversal cancel even a long pull.
-  return travel >= 18 && travel >= Math.abs(cross) * 0.65
-    && velocity > -0.35 && travel + velocity * 95 >= threshold
+  const threshold = gsap.utils.clamp(56, 92, size * 0.19)
+  // Project a short flick, allowing natural thumb arcs while letting a deliberate reversal cancel.
+  return travel >= 16 && travel >= Math.abs(cross) * 0.55
+    && velocity > -0.25 && travel + velocity * 100 >= threshold
 }
 
 interface Props {
@@ -190,103 +187,195 @@ export default function TriviaCard({
     const el = sceneEl.current
     if (!el || !interactive) return
 
-    let gripX = 0
-    let gripY = 0
-    let width = 0
-    let height = 0
-    let scrollRows: HTMLElement | null = null
-    let scrollStart = 0
-    let scrolling = false
-    let samples: { x: number; y: number; time: number }[] = []
+    interface DragState {
+      id: number
+      pointerType: string
+      startX: number
+      startY: number
+      lastX: number
+      lastY: number
+      gripX: number
+      gripY: number
+      width: number
+      height: number
+      scrollRows: HTMLElement | null
+      scrollStart: number
+      gesture: 'pending' | 'scroll' | 'swipe'
+      samples: { x: number; y: number; time: number }[]
+    }
+
+    let drag: DragState | null = null
+    let frame = 0
     let returning: gsap.core.Tween | undefined
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
     const mobile = window.matchMedia('(max-width: 600px)')
+    const setPose = gsap.quickSetter(el, 'css')
 
-    const record = (drag: Draggable) => {
-      const time = drag.pointerEvent.timeStamp
-      samples.push({ x: drag.x, y: drag.y, time })
-      while (samples.length > 1 && time - samples[0].time > 85) samples.shift()
+    const applyPose = (x: number, y: number) => {
+      if (!drag) return
+      if (reduced.matches) {
+        setPose({ x, y })
+        return
+      }
+      const lift = 1 - Math.exp(-Math.hypot(x, y) / 48)
+      const torque = drag.gripX * y - drag.gripY * x
+      const rotation = 13 * Math.tanh((torque + x * 0.16 - y * 0.06) / 95)
+      setPose({ x, y, rotation, scale: 1 + lift * 0.045 })
     }
 
-    const [d] = Draggable.create(el, {
-      type: 'x,y',
-      minimumMovement: 6,
-      zIndexBoost: false,
-      dragClickables: false,
-      allowEventDefault: true,
-      onPress(this: Draggable) {
-        // Releasing an info-button press outside the button can click its parent.
-        suppressFlip.current = !this.isPressed
-        if (!this.isPressed) return
-        gsap.killTweensOf(el)
-        const target = this.pointerEvent.target
-        scrollRows = target instanceof Element ? target.closest<HTMLElement>('[data-scrollable]') : null
-        scrollStart = scrollRows?.scrollTop ?? 0
-        scrolling = false
-        const rect = el.getBoundingClientRect()
-        width = el.clientWidth
-        height = el.clientHeight
-        gripX = (this.pointerX - rect.left) / rect.width - 0.5
-        gripY = (this.pointerY - rect.top) / rect.height - 0.5
-        samples = []
-        record(this)
-      },
-      onMove(this: Draggable) {
-        record(this)
-      },
-      onDragStart(this: Draggable) {
+    const record = (state: DragState, x: number, y: number, time: number) => {
+      const prev = state.samples[state.samples.length - 1]
+      if (!prev || time - prev.time >= 4) {
+        state.samples.push({ x, y, time })
+      } else {
+        prev.x = x
+        prev.y = y
+        prev.time = time
+      }
+      while (state.samples.length > 1 && time - state.samples[0].time > 100) {
+        state.samples.shift()
+      }
+    }
+
+    const onPointerDown = (event: globalThis.PointerEvent) => {
+      if (!event.isPrimary || event.button !== 0) return
+      const target = event.target
+      // Let interactive controls (like the fact info button) handle their own presses.
+      if (target instanceof Element && target.closest('button:not([data-clickable="false"])')) {
         suppressFlip.current = true
-        scrolling = !!scrollRows && Math.abs(this.y - this.startY) >= Math.abs(this.x - this.startX)
-        if (!scrolling) onLiftChange?.(true)
-      },
-      onDrag(this: Draggable) {
-        if (scrolling && scrollRows) {
-          // Touch pans natively. For a mouse drag, move the rows instead of the card.
-          if ('pointerType' in this.pointerEvent && this.pointerEvent.pointerType === 'mouse') {
-            scrollRows.scrollTop = scrollStart - (this.y - this.startY)
+        return
+      }
+      suppressFlip.current = false
+      const rect = el.getBoundingClientRect()
+      const scrollRows = target instanceof Element ? target.closest<HTMLElement>('[data-scrollable]') : null
+      drag = {
+        id: event.pointerId,
+        pointerType: event.pointerType,
+        startX: event.clientX,
+        startY: event.clientY,
+        lastX: 0,
+        lastY: 0,
+        gripX: rect.width ? (event.clientX - rect.left) / rect.width - 0.5 : 0,
+        gripY: rect.height ? (event.clientY - rect.top) / rect.height - 0.5 : 0,
+        width: el.clientWidth,
+        height: el.clientHeight,
+        scrollRows,
+        scrollStart: scrollRows?.scrollTop ?? 0,
+        gesture: 'pending',
+        samples: [{ x: 0, y: 0, time: event.timeStamp }],
+      }
+    }
+
+    const onPointerMove = (event: globalThis.PointerEvent) => {
+      if (!drag || event.pointerId !== drag.id) return
+      const dx = event.clientX - drag.startX
+      const dy = event.clientY - drag.startY
+
+      if (drag.gesture === 'pending') {
+        const distance = Math.hypot(dx, dy)
+        if (distance < 10) return
+        if (drag.scrollRows) {
+          if (Math.abs(dx) > Math.abs(dy) * 1.25) {
+            drag.gesture = 'swipe'
+          } else if (Math.abs(dy) >= Math.abs(dx) || distance >= 18) {
+            drag.gesture = 'scroll'
+          } else {
+            return
           }
-          gsap.set(el, { x: this.startX, y: this.startY })
-          return
+        } else {
+          drag.gesture = 'swipe'
         }
-        if (reduced.matches) return
-        const { x, y } = this
-        const lift = 1 - Math.exp(-Math.hypot(x, y) / 48)
-        const torque = gripX * y - gripY * x
-        const rotation = 13 * Math.tanh((torque + x * 0.16 - y * 0.06) / 95)
-        gsap.set(el, { rotation, scale: 1 + lift * 0.045 })
-      },
-      onRelease(this: Draggable) {
-        if ((!suppressFlip.current || scrolling) && !this.x && !this.y) return
-        record(this)
-        const first = samples[0]
-        const elapsed = Math.max(16, this.pointerEvent.timeStamp - first.time)
-        const vx = (this.x - first.x) / elapsed
-        const vy = (this.y - first.y) / elapsed
-        const dx = this.x - this.startX
-        const dy = this.y - this.startY
-        // A quick pull-back can still have a positive average velocity over the whole sample.
-        const right = shouldCommitSwipe(dx, dy, vx, width)
-          && !samples.some((point) => point.x - this.x > 14)
-        const up = !scrollRows && mobile.matches && shouldCommitSwipe(-dy, dx, -vy, height)
-          && !samples.some((point) => this.y - point.y > 14)
-        const released = /^(pointerup|mouseup|touchend)$/.test(this.pointerEvent.type)
-        if (released && suppressFlip.current && !scrolling && (right || up) && onDiscardRef.current) {
-          onLiftChange?.(false)
-          onDiscardRef.current({ x: vx, y: vy })
-          return
+        suppressFlip.current = true
+        if (drag.gesture === 'scroll') return
+        gsap.killTweensOf(el)
+        returning = undefined
+        onLiftChange?.(true)
+        try { el.setPointerCapture(drag.id) } catch { /* pointer may already be gone */ }
+      }
+
+      if (drag.gesture === 'scroll') {
+        // Touch scrolls natively via touch-action: pan-y; for mouse drags, scroll the rows.
+        if (drag.pointerType === 'mouse' && drag.scrollRows) {
+          drag.scrollRows.scrollTop = drag.scrollStart - dy
         }
-        returning = gsap.to(el, {
-          x: 0, y: 0, rotation: 0, scale: 1,
-          duration: reduced.matches ? 0 : gsap.utils.clamp(0.22, 0.38, 0.2 + Math.hypot(dx, dy) / 1000),
-          ease: 'back.out(1.25)',
-          onComplete: () => onLiftChange?.(false),
+        return
+      }
+
+      drag.lastX = dx
+      drag.lastY = dy
+      record(drag, dx, dy, event.timeStamp)
+      if (!frame) {
+        frame = requestAnimationFrame(() => {
+          frame = 0
+          if (drag && drag.gesture === 'swipe') applyPose(drag.lastX, drag.lastY)
         })
-      },
-    })
+      }
+    }
+
+    const onPointerEnd = (event: globalThis.PointerEvent) => {
+      if (!drag || event.pointerId !== drag.id) return
+      const state = drag
+      drag = null
+      if (frame) {
+        cancelAnimationFrame(frame)
+        frame = 0
+      }
+
+      // Leave pending taps for handleClick and leave scrolled cards completely untouched.
+      if (state.gesture !== 'swipe') return
+
+      const dx = event.type === 'pointerup' ? event.clientX - state.startX : state.lastX
+      const dy = event.type === 'pointerup' ? event.clientY - state.startY : state.lastY
+      // Flush the exact release pose so flyCard starts seamlessly from where the finger lifted.
+      setPose({ x: dx, y: dy })
+      if (!reduced.matches) {
+        const lift = 1 - Math.exp(-Math.hypot(dx, dy) / 48)
+        const torque = state.gripX * dy - state.gripY * dx
+        const rotation = 13 * Math.tanh((torque + dx * 0.16 - dy * 0.06) / 95)
+        setPose({ rotation, scale: 1 + lift * 0.045 })
+      }
+
+      record(state, dx, dy, event.timeStamp)
+      const first = state.samples[0]
+      const last = state.samples[state.samples.length - 1]
+      const elapsed = Math.max(16, last.time - first.time)
+      const vx = (last.x - first.x) / elapsed
+      const vy = (last.y - first.y) / elapsed
+      const recent = state.samples.filter((point) => last.time - point.time <= 45)
+      const right = shouldCommitSwipe(dx, dy, vx, state.width)
+        && !recent.some((point) => point.x - dx > 20)
+      const up = !state.scrollRows && mobile.matches && shouldCommitSwipe(-dy, dx, -vy, state.height)
+        && !recent.some((point) => dy - point.y > 20)
+
+      if (event.type === 'pointerup' && (right || up) && onDiscardRef.current) {
+        onDiscardRef.current({ x: vx, y: vy })
+        return
+      }
+      returning = gsap.to(el, {
+        x: 0, y: 0, rotation: 0, scale: 1,
+        duration: reduced.matches ? 0 : gsap.utils.clamp(0.22, 0.36, 0.18 + Math.hypot(dx, dy) / 1000),
+        ease: 'back.out(1.25)',
+        onComplete: () => {
+          returning = undefined
+          onLiftChange?.(false)
+        },
+      })
+    }
+
+    el.addEventListener('pointerdown', onPointerDown)
+    window.addEventListener('pointermove', onPointerMove)
+    window.addEventListener('pointerup', onPointerEnd)
+    window.addEventListener('pointercancel', onPointerEnd)
+    el.addEventListener('lostpointercapture', onPointerEnd)
 
     return () => {
+      if (frame) cancelAnimationFrame(frame)
       returning?.kill()
-      d.kill()
+      el.removeEventListener('pointerdown', onPointerDown)
+      window.removeEventListener('pointermove', onPointerMove)
+      window.removeEventListener('pointerup', onPointerEnd)
+      window.removeEventListener('pointercancel', onPointerEnd)
+      el.removeEventListener('lostpointercapture', onPointerEnd)
       onLiftChange?.(false)
     }
   }, [interactive, onLiftChange])
@@ -302,6 +391,7 @@ export default function TriviaCard({
         ref={(el) => { sceneEl.current = el; sceneRef?.(el) }}
         className={styles.scene}
         aria-hidden={!interactive}
+        data-card-scene
         data-stacked={stacked || undefined}
       >
         <div ref={cardRef} className={styles.card} onClick={handleClick}>

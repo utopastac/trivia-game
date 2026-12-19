@@ -35,6 +35,15 @@
   box-shadow: 0 1px 1px rgb(5 17 37 / 0.18);
 }
 
+.scene:not([data-stacked]) {
+  will-change: transform;
+  touch-action: none;
+}
+
+.scene:not([data-stacked]):has([data-scrollable]) {
+  touch-action: pan-y;
+}
+
 .scene:not([data-stacked]) .face {
   box-shadow: 0 2px 4px rgb(5 17 37 / 0.22);
 }
@@ -182,10 +191,9 @@
   overscroll-behavior: contain;
 }
 
-/* Draggable applies touch-action: none inline to every descendant. */
 .rows[data-scrollable],
 .rows[data-scrollable] * {
-  touch-action: pan-y !important;
+  touch-action: pan-y;
 }
 
 .rows:focus-visible,
