@@ -184,9 +184,9 @@ export default function TriviaCard({
       },
     })
     timeline
-      .to(card, { z: 40, duration: 0.15, ease: 'power2.out' })
-      .to(card, { rotateY: isFlipped ? 0 : 180, duration: 0.3, ease: 'power2.inOut' }, 0)
-      .to(card, { z: 0, duration: 0.15, ease: 'power2.in' }, 0.15)
+      .to(card, { z: 52, duration: 0.16, ease: 'power2.out' })
+      .to(card, { rotateY: isFlipped ? 0 : 180, duration: 0.42, ease: 'back.out(1.75)' }, 0)
+      .to(card, { z: 0, duration: 0.22, ease: 'back.out(1.4)' }, 0.16)
   }, [isFlipped, onFlipChange])
 
   useEffect(() => {
@@ -213,7 +213,6 @@ export default function TriviaCard({
     let drag: DragState | null = null
     let returning: gsap.core.Tween | undefined
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const mobile = window.matchMedia('(max-width: 600px)')
     const setPose = gsap.quickSetter(el, 'css')
 
     const applyPose = (x: number, y: number) => {
@@ -353,12 +352,16 @@ export default function TriviaCard({
       const vx = (last.x - first.x) / elapsed
       const vy = (last.y - first.y) / elapsed
       const recent = state.samples.filter((point) => last.time - point.time <= 45)
-      const right = shouldCommitSwipe(dx, dy, vx, state.width)
-        && !recent.some((point) => point.x - dx > 20)
-      const up = !state.scrollRows && mobile.matches && shouldCommitSwipe(-dy, dx, -vy, state.height)
-        && !recent.some((point) => dy - point.y > 20)
+      const travel = Math.hypot(dx, dy)
+      const ux = travel ? dx / travel : 0
+      const uy = travel ? dy / travel : 0
+      const speed = vx * ux + vy * uy
+      const size = Math.min(state.width, state.height)
+      const fling = travel > 0
+        && shouldCommitSwipe(travel, 0, speed, size)
+        && !recent.some((point) => (point.x - dx) * ux + (point.y - dy) * uy > 20)
 
-      if (event.type === 'pointerup' && (right || up) && onDiscardRef.current) {
+      if (event.type === 'pointerup' && fling && onDiscardRef.current) {
         onDiscardRef.current({ x: vx, y: vy })
         return
       }
