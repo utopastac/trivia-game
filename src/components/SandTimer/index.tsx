@@ -2,7 +2,7 @@ import { useId, useLayoutEffect, useRef, useState } from 'react'
 import { startCountdown } from './countdown'
 import styles from './SandTimer.module.css'
 
-function Hourglass({ seconds, running }: { seconds: number; running: boolean }) {
+export function Hourglass({ seconds, running = false }: { seconds: number; running?: boolean }) {
   const id = useId()
   const brass = `url(#${id}-brass)`
   const glass = 'M6 5H22C22 14 15 14 15 18S22 22 22 31H6C6 22 13 22 13 18S6 14 6 5Z'

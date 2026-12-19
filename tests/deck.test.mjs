@@ -47,7 +47,7 @@ test('Describe It deals complete, distinct prompts in each pack without affectin
   setFlipped(0, true)
   const trivia = useAppStore.getState()
   const played = loadPlayed('christmas')
-  for (const [pack, count] of [[DESCRIBE_PACKS[0], 500], [DESCRIBE_PACKS[1], 100]]) {
+  for (const [pack, count] of [[DESCRIBE_PACKS[0], 700], [DESCRIBE_PACKS[1], 200]]) {
     setCurrent(3)
     startDescribe(pack)
     const state = useAppStore.getState()

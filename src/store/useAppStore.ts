@@ -2,6 +2,7 @@ import { create } from 'zustand'
 import { buildDeck, DEFAULT_PACK, DEFAULT_SETTINGS, PACKS, type DeckSettings, type PackId } from '../data/cards'
 import type { DescribePack, GameCard } from '../data/describe'
 import { loadPlayed, savePlayed } from '../data/history'
+import { readCurrentRoute } from '../data/route'
 import { loadTableFinish, saveTableFinish, type TableFinish } from '../data/tables'
 import { loadTextSize, saveTextSize, type TextSize } from '../data/textSize'
 import { shuffle } from '../utils/shuffle'
@@ -24,6 +25,27 @@ function newDeck(settings: DeckSettings, packId: PackId, excluded?: ReadonlySet<
   const pack = PACKS.find(({ id }) => id === packId)
   if (!pack) throw new RangeError(`Unknown trivia pack: ${packId}`)
   return { settings, packId, describePack: null, ...deal(cards, pack.name) }
+}
+
+function newDescribe(describePack: DescribePack) {
+  const cards = describePack.rows.map((prompts, i) => ({ id: `describe-${describePack.id}-${i}`, prompts }))
+  const name = describePack.id === 'children' ? 'Describe It: Children' : 'Describe It'
+  return { describePack, ...deal(cards, name) }
+}
+
+function initialGame(played: ReadonlyMap<PackId, ReadonlySet<string>>) {
+  const route = readCurrentRoute()
+  if (route?.mode === 'describe') {
+    return { settings: DEFAULT_SETTINGS, packId: DEFAULT_PACK as PackId, includePlayed: true, ...newDescribe(route.pack) }
+  }
+  if (route?.mode === 'trivia') {
+    const excluded = route.includePlayed ? undefined : played.get(route.packId)
+    const deck = newDeck(route.settings, route.packId, excluded)
+    if (deck.cards.length > 0) return { ...deck, includePlayed: route.includePlayed }
+    const fallback = newDeck(route.settings, route.packId)
+    if (fallback.cards.length > 0) return { ...fallback, includePlayed: true }
+  }
+  return { ...newDeck(DEFAULT_SETTINGS, DEFAULT_PACK), includePlayed: true }
 }
 
 interface AppState {
@@ -58,8 +80,10 @@ interface AppState {
   toggleShowEasy: () => void
 }
 
-export const useAppStore = create<AppState>((set) => ({
-  ...newDeck(DEFAULT_SETTINGS, DEFAULT_PACK),
+export const useAppStore = create<AppState>((set) => {
+  const played = new Map(PACKS.map(({ id }) => [id, loadPlayed(id)]))
+  return {
+  ...initialGame(played),
   tableFinish: loadTableFinish(),
   setTableFinish: (tableFinish) => {
     saveTableFinish(tableFinish)
@@ -70,8 +94,7 @@ export const useAppStore = create<AppState>((set) => ({
     saveTextSize(textSize)
     set({ textSize })
   },
-  includePlayed: true,
-  played: new Map(PACKS.map(({ id }) => [id, loadPlayed(id)])),
+  played,
   clearPlayed: (packId) => set(({ played }) => {
     const empty = new Set<string>()
     savePlayed(packId, empty)
@@ -85,9 +108,7 @@ export const useAppStore = create<AppState>((set) => ({
   }),
   startDescribe: (describePack) => set((state) => {
     if (state.shufflePending) return state
-    const cards = describePack.rows.map((prompts, i) => ({ id: `describe-${describePack.id}-${i}`, prompts }))
-    const name = describePack.id === 'children' ? 'Describe It: Children' : 'Describe It'
-    return { describePack, ...deal(cards, name) }
+    return newDescribe(describePack)
   }),
   setFlipped: (index, answers) => set((state) => {
     const card = state.cards[state.cardOrder[index]]
@@ -129,4 +150,5 @@ export const useAppStore = create<AppState>((set) => ({
     cardOrder: cards.map((_, i) => i), current: 0, ...faceDown(), shufflePending: false,
   })),
   toggleShowEasy: () => set((s) => ({ showEasy: !s.showEasy })),
-}))
+  }
+})

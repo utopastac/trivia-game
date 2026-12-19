@@ -3,8 +3,12 @@ import { Check, X } from 'lucide-react'
 import { TABLE_FINISHES } from '../../data/tables'
 import { TEXT_SIZES } from '../../data/textSize'
 import { useAppStore } from '../../store/useAppStore'
+import { Hourglass } from '../SandTimer'
 import controls from './ControlBar.module.css'
 import styles from './DeckSettingsDialog.module.css'
+
+const MIN_SECONDS = 5
+const MAX_SECONDS = 300
 
 export default function SettingsDialog({ onClose }: { onClose: () => void }) {
   const {
@@ -17,6 +21,7 @@ export default function SettingsDialog({ onClose }: { onClose: () => void }) {
     setTimerSeconds,
   } = useAppStore()
   const dialog = useRef<HTMLDialogElement>(null)
+  const progress = ((timerSeconds - MIN_SECONDS) / (MAX_SECONDS - MIN_SECONDS)) * 100
 
   useLayoutEffect(() => {
     const element = dialog.current
@@ -41,21 +46,32 @@ export default function SettingsDialog({ onClose }: { onClose: () => void }) {
         </button>
       </header>
       <div className={styles.tray}>
-        <div className={`${styles.options} ${styles.settingsOptions}`}>
+        <div className={`${styles.options} ${styles.setupOptions} ${styles.settingsOptions}`}>
           <fieldset>
             <legend>Sand timer</legend>
-            <label className={styles.duration}>
-              <input
-                type="range"
-                min={5}
-                max={300}
-                value={timerSeconds}
-                aria-label="Timer duration"
-                aria-valuetext={`${timerSeconds} seconds`}
-                onChange={(event) => setTimerSeconds(event.currentTarget.valueAsNumber)}
-              />
-              <strong>{Math.floor(timerSeconds / 60)}:{String(timerSeconds % 60).padStart(2, '0')}</strong>
-            </label>
+            <div className={styles.timerCard}>
+              <span className={styles.timerIcon} aria-hidden="true">
+                <Hourglass seconds={timerSeconds} />
+              </span>
+              <div className={styles.timerSliderWrap} style={{ '--progress': `${progress}%` } as React.CSSProperties}>
+                <div className={styles.timerTrack} aria-hidden="true">
+                  <div className={styles.timerFill} />
+                </div>
+                <input
+                  type="range"
+                  className={styles.timerRange}
+                  min={MIN_SECONDS}
+                  max={MAX_SECONDS}
+                  value={timerSeconds}
+                  aria-label="Timer duration"
+                  aria-valuetext={`${timerSeconds} seconds`}
+                  onChange={(event) => setTimerSeconds(event.currentTarget.valueAsNumber)}
+                />
+              </div>
+              <strong className={styles.timerReadout}>
+                {Math.floor(timerSeconds / 60)}:{String(timerSeconds % 60).padStart(2, '0')}
+              </strong>
+            </div>
           </fieldset>
           <fieldset>
             <legend>Text size</legend>
