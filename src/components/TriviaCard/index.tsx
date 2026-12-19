@@ -42,6 +42,7 @@ interface FaceProps {
 
 export const CardFace = memo(function CardFace({ data, packName, answers, back, active, onShowFact }: FaceProps) {
   const showEasy = useAppStore((s) => s.showEasy)
+  const playedIds = useAppStore((s) => s.showEasy ? s.played.get(s.packId) : undefined)
   const label = showEasy ? data.id : answers ? 'Answers' : packName
   const rowsRef = useRef<HTMLDivElement>(null)
   const [overflow, setOverflow] = useState(false)
@@ -88,7 +89,12 @@ export const CardFace = memo(function CardFace({ data, packName, answers, back, 
               <div className={styles.category}>
                 <span className={styles.categoryOval} style={{ background: cat.color }}>{cat.abbr}</span>
                 {showEasy && !answers && (
-                  <span className={`${styles.easyBadge} ${styles[entry.difficulty]}`}>{entry.difficulty}</span>
+                  <>
+                    <span className={`${styles.easyBadge} ${styles[entry.difficulty]}`}>{entry.difficulty}</span>
+                    {playedIds?.has(entry.id) && (
+                      <span className={styles.seenBadge}>Seen</span>
+                    )}
+                  </>
                 )}
               </div>
               <div className={styles.rowContent}>
@@ -205,7 +211,6 @@ export default function TriviaCard({
     }
 
     let drag: DragState | null = null
-    let frame = 0
     let returning: gsap.core.Tween | undefined
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
     const mobile = window.matchMedia('(max-width: 600px)')
@@ -273,12 +278,14 @@ export default function TriviaCard({
 
       if (drag.gesture === 'pending') {
         const distance = Math.hypot(dx, dy)
-        if (distance < 10) return
+        if (distance < 6) return
         if (drag.scrollRows) {
-          if (Math.abs(dx) > Math.abs(dy) * 1.25) {
+          if (Math.abs(dx) > Math.abs(dy) * 1.15) {
             drag.gesture = 'swipe'
-          } else if (Math.abs(dy) >= Math.abs(dx) || distance >= 18) {
+          } else if (Math.abs(dy) > Math.abs(dx) * 1.15) {
             drag.gesture = 'scroll'
+          } else if (distance >= 12) {
+            drag.gesture = Math.abs(dx) > Math.abs(dy) ? 'swipe' : 'scroll'
           } else {
             return
           }
@@ -290,7 +297,9 @@ export default function TriviaCard({
         gsap.killTweensOf(el)
         returning = undefined
         onLiftChange?.(true)
-        try { el.setPointerCapture(drag.id) } catch { /* pointer may already be gone */ }
+        if (drag.pointerType === 'mouse') {
+          try { el.setPointerCapture(drag.id) } catch { /* pointer may already be gone */ }
+        }
       }
 
       if (drag.gesture === 'scroll') {
@@ -304,11 +313,17 @@ export default function TriviaCard({
       drag.lastX = dx
       drag.lastY = dy
       record(drag, dx, dy, event.timeStamp)
-      if (!frame) {
-        frame = requestAnimationFrame(() => {
-          frame = 0
-          if (drag && drag.gesture === 'swipe') applyPose(drag.lastX, drag.lastY)
-        })
+      applyPose(dx, dy)
+    }
+
+    const onTouchMove = (event: TouchEvent) => {
+      if (!drag) return
+      if (drag.gesture === 'swipe') {
+        if (event.cancelable) event.preventDefault()
+        return
+      }
+      if (!drag.scrollRows && event.cancelable) {
+        event.preventDefault()
       }
     }
 
@@ -316,10 +331,6 @@ export default function TriviaCard({
       if (!drag || event.pointerId !== drag.id) return
       const state = drag
       drag = null
-      if (frame) {
-        cancelAnimationFrame(frame)
-        frame = 0
-      }
 
       // Leave pending taps for handleClick and leave scrolled cards completely untouched.
       if (state.gesture !== 'swipe') return
@@ -363,19 +374,18 @@ export default function TriviaCard({
     }
 
     el.addEventListener('pointerdown', onPointerDown)
+    el.addEventListener('touchmove', onTouchMove, { passive: false })
     window.addEventListener('pointermove', onPointerMove)
     window.addEventListener('pointerup', onPointerEnd)
     window.addEventListener('pointercancel', onPointerEnd)
-    el.addEventListener('lostpointercapture', onPointerEnd)
 
     return () => {
-      if (frame) cancelAnimationFrame(frame)
       returning?.kill()
       el.removeEventListener('pointerdown', onPointerDown)
+      el.removeEventListener('touchmove', onTouchMove)
       window.removeEventListener('pointermove', onPointerMove)
       window.removeEventListener('pointerup', onPointerEnd)
       window.removeEventListener('pointercancel', onPointerEnd)
-      el.removeEventListener('lostpointercapture', onPointerEnd)
       onLiftChange?.(false)
     }
   }, [interactive, onLiftChange])

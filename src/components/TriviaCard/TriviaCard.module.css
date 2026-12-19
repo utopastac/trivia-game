@@ -13,6 +13,8 @@
   height: 100%;
   position: relative;
   transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+  will-change: transform;
   cursor: pointer;
   border-radius: 12px;
   user-select: none;
@@ -22,6 +24,9 @@
   --min-band: max(32px, 1.8rem);
   position: absolute;
   inset: 0;
+  transform: rotateY(0deg) translateZ(1px);
+  transform-style: flat;
+  isolation: isolate;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   border-radius: 12px;
@@ -35,12 +40,17 @@
   box-shadow: 0 1px 1px rgb(5 17 37 / 0.18);
 }
 
-.scene:not([data-stacked]) {
-  will-change: transform;
+.scene:not([data-stacked]),
+.scene:not([data-stacked]) .card,
+.scene:not([data-stacked]) .face,
+.scene:not([data-stacked]) .brandBand,
+.scene:not([data-stacked]) .rows:not([data-scrollable]) {
   touch-action: none;
 }
 
-.scene:not([data-stacked]):has([data-scrollable]) {
+.scene:not([data-stacked]):has([data-scrollable]),
+.scene:not([data-stacked]):has([data-scrollable]) .card,
+.scene:not([data-stacked]):has([data-scrollable]) .face {
   touch-action: pan-y;
 }
 
@@ -49,7 +59,7 @@
 }
 
 .back {
-  transform: rotateY(180deg);
+  transform: rotateY(180deg) translateZ(1px);
 }
 
 .brandBand,
@@ -75,6 +85,8 @@
   position: relative;
   height: clamp(48px, 10dvh, 80px);
   min-height: var(--min-band);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
 }
 
 /* Keep the trim and crest out of the flex calculation, even at the 32px minimum. */
@@ -168,6 +180,8 @@
   text-transform: var(--pack-case);
   white-space: nowrap;
   z-index: 1;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
 }
 
 .bandLabel:focus-visible,
@@ -258,6 +272,21 @@
 .easyBadge.easy   { background: #166534; }
 .easyBadge.medium { background: #924a09; }
 .easyBadge.hard   { background: #b91c1c; }
+
+.seenBadge {
+  min-width: 2.875rem;
+  text-align: center;
+  font-size: 0.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #475569;
+  background: #e2e8f0;
+  border: 1px solid #cbd5e1;
+  border-radius: 3px;
+  padding: 0 3px;
+}
 
 .questionText {
   font-size: calc(0.72rem * var(--card-text-scale, 1));
