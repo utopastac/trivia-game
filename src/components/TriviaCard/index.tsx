@@ -1,8 +1,9 @@
 import { memo, useRef, useState, useCallback, useEffect, useId, useLayoutEffect, type MouseEvent } from 'react'
 import { gsap } from 'gsap'
-import { Info, X } from 'lucide-react'
+import { Check, Info, X } from 'lucide-react'
 import { CATEGORIES } from '../../data/categories'
-import type { CardEntry, TriviaCardData } from '../../data/cards'
+import type { CardEntry } from '../../data/cards'
+import { PROMPT_LABELS, type GameCard } from '../../data/describe'
 import { useAppStore } from '../../store/useAppStore'
 import { parseInline } from '../../utils/parseInline'
 import styles from './TriviaCard.module.css'
@@ -20,7 +21,7 @@ export function shouldCommitSwipe(travel: number, cross: number, velocity: numbe
 }
 
 interface Props {
-  data: TriviaCardData
+  data: GameCard
   packName: string
   sceneRef?: (el: HTMLDivElement | null) => void
   interactive: boolean
@@ -32,18 +33,22 @@ interface Props {
 }
 
 interface FaceProps {
-  data: TriviaCardData
+  data: GameCard
   packName: string
   answers: boolean
   back?: boolean
   active?: boolean
   onShowFact?: (entry: CardEntry) => void
+  onPromptClick?: (event: MouseEvent, index: number) => void
 }
 
-export const CardFace = memo(function CardFace({ data, packName, answers, back, active, onShowFact }: FaceProps) {
+export const CardFace = memo(function CardFace({ data, packName, answers, back, active, onShowFact, onPromptClick }: FaceProps) {
   const showEasy = useAppStore((s) => s.showEasy)
-  const playedIds = useAppStore((s) => s.showEasy ? s.played.get(s.packId) : undefined)
-  const label = showEasy ? data.id : answers ? 'Answers' : packName
+  const describe = 'prompts' in data
+  const playedIds = useAppStore((s) => !describe && s.showEasy ? s.played.get(s.packId) : undefined)
+  const completed = useAppStore((s) => describe && back ? s.completedPrompts : undefined)
+  const label = describe ? packName : showEasy ? data.id : answers ? 'Answers' : packName
+  const rowsLabel = describe ? 'Prompts' : answers ? 'Answers' : 'Questions'
   const rowsRef = useRef<HTMLDivElement>(null)
   const [overflow, setOverflow] = useState(false)
   const scrollable = active && overflow
@@ -59,10 +64,20 @@ export const CardFace = memo(function CardFace({ data, packName, answers, back, 
     return () => observer.disconnect()
   }, [active, data])
 
+  if (describe && !back) {
+    return (
+      <div className={styles.face} aria-hidden={!active} inert={!active}>
+        <button type="button" className={styles.cover} data-clickable="false">
+          <span className={styles.coverTitle}>{packName}</span>
+        </button>
+      </div>
+    )
+  }
+
   return (
     <div className={back ? `${styles.face} ${styles.back}` : styles.face} aria-hidden={!active} inert={!active}>
       <div className={styles.brandBand}>
-        {active ? (
+        {active && !describe ? (
           <button
             type="button"
             className={styles.bandLabel}
@@ -78,11 +93,27 @@ export const CardFace = memo(function CardFace({ data, packName, answers, back, 
         ref={rowsRef}
         className={styles.rows}
         data-scrollable={scrollable || undefined}
-        tabIndex={scrollable ? 0 : undefined}
-        role={scrollable ? 'region' : undefined}
-        aria-label={scrollable ? (answers ? 'Answers' : 'Questions') : undefined}
+        tabIndex={scrollable ? 0 : describe && active ? -1 : undefined}
+        role={scrollable || describe ? 'region' : undefined}
+        aria-label={scrollable || describe ? rowsLabel : undefined}
       >
-        {data.entries.map((entry) => {
+        {describe ? PROMPT_LABELS.map((category, index) => (
+          <button
+            type="button"
+            key={category}
+            className={`${styles.row} ${styles.promptRow}`}
+            data-category={category}
+            data-clickable="false"
+            aria-pressed={completed?.has(index)}
+            onClick={(event) => onPromptClick?.(event, index)}
+          >
+            <span className={styles.promptLabel} role="img" aria-label={category} title={category}>
+              {category[0]}
+            </span>
+            <span className={`${styles.rowContent} ${styles.promptText}`}>{data.prompts[index]}</span>
+            <Check className={styles.promptTick} size={20} strokeWidth={3} aria-hidden="true" />
+          </button>
+        )) : data.entries.map((entry) => {
           const cat = CATEGORIES[entry.category]
           return (
             <div key={entry.id} className={styles.row}>
@@ -139,7 +170,8 @@ export default function TriviaCard({
 }: Props) {
   const cardRef = useRef<HTMLDivElement>(null)
   const sceneEl = useRef<HTMLDivElement | null>(null)
-  const [isFlipped, setIsFlipped] = useState(initialFlipped)
+  const describe = 'prompts' in data
+  const [isFlipped, setIsFlipped] = useState(!describe && initialFlipped)
   const isFlipping = useRef(false)
   const refocus = useRef(false)
   const [factEntry, setFactEntry] = useState<CardEntry | null>(null)
@@ -153,9 +185,10 @@ export default function TriviaCard({
 
   useLayoutEffect(() => {
     if (!refocus.current) return
-    cardRef.current?.querySelector<HTMLButtonElement>(`button.${styles.bandLabel}`)?.focus({ preventScroll: true })
+    const selector = describe ? `.${styles.rows}` : `button.${styles.bandLabel}`
+    cardRef.current?.querySelector<HTMLElement>(selector)?.focus({ preventScroll: true })
     refocus.current = false
-  }, [isFlipped])
+  }, [describe, isFlipped])
 
   const onDiscardRef = useRef(onDiscard)
   useEffect(() => { onDiscardRef.current = onDiscard }, [onDiscard])
@@ -163,31 +196,48 @@ export default function TriviaCard({
   useLayoutEffect(() => {
     const card = cardRef.current
     if (!card) return
-    gsap.set(card, { rotateY: initialFlipped ? 180 : 0 })
+    // Restoring a discard can put the previous top card back into the stack.
+    if (describe) {
+      setIsFlipped(false)
+      isFlipping.current = false
+    }
+    gsap.set(card, describe ? { rotateY: 0, z: 0 } : { rotateY: isFlipped ? 180 : 0 })
     return () => { gsap.killTweensOf(card) }
-  }, [])
+  }, [describe && data.id, describe && stacked])
 
   const suppressFlip = useRef(false)
+  const togglePrompt = useAppStore((s) => s.togglePrompt)
 
   const flip = useCallback(() => {
-    if (isFlipping.current) return
+    if (isFlipping.current || (describe && isFlipped)) return
     const card = cardRef.current
     if (!card) return
     isFlipping.current = true
+    if (describe) {
+      onFlipChange?.(true)
+      refocus.current = card.contains(document.activeElement)
+      setIsFlipped(true)
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        gsap.set(card, { rotateY: 180 })
+        isFlipping.current = false
+        return
+      }
+    }
     const timeline = gsap.timeline({
       onComplete: () => {
+        isFlipping.current = false
+        if (describe) return
         const flipped = !isFlipped
         refocus.current = card.contains(document.activeElement)
         setIsFlipped(flipped)
         onFlipChange?.(flipped)
-        isFlipping.current = false
       },
     })
     timeline
       .to(card, { z: 52, duration: 0.16, ease: 'power2.out' })
       .to(card, { rotateY: isFlipped ? 0 : 180, duration: 0.42, ease: 'back.out(1.75)' }, 0)
       .to(card, { z: 0, duration: 0.22, ease: 'back.out(1.4)' }, 0.16)
-  }, [isFlipped, onFlipChange])
+  }, [describe, isFlipped, onFlipChange])
 
   useEffect(() => {
     const el = sceneEl.current
@@ -398,6 +448,12 @@ export default function TriviaCard({
     if (interactive) flip()
   }, [interactive, flip])
 
+  const handlePromptClick = useCallback((event: MouseEvent, index: number) => {
+    event.stopPropagation()
+    if (!interactive || isFlipping.current || (suppressFlip.current && event.detail !== 0)) return
+    togglePrompt(index)
+  }, [interactive, togglePrompt])
+
   return (
     <>
       <div
@@ -407,12 +463,15 @@ export default function TriviaCard({
         data-card-scene
         data-stacked={stacked || undefined}
       >
-        <div ref={cardRef} className={styles.card} onClick={handleClick}>
+        <div ref={cardRef} className={styles.card} onClick={describe && isFlipped ? undefined : handleClick}>
           <CardFace data={data} packName={packName} answers={false} active={interactive && !isFlipped} />
-          <CardFace data={data} packName={packName} answers back active={interactive && isFlipped} onShowFact={setFactEntry} />
+          {(!describe || isFlipped) && (
+            <CardFace data={data} packName={packName} answers back active={interactive && isFlipped}
+              onShowFact={setFactEntry} onPromptClick={handlePromptClick} />
+          )}
         </div>
       </div>
-      {factEntry?.fact && (
+      {!describe && factEntry?.fact && (
         <dialog
           ref={dialogRef}
           className={styles.factDialog}

@@ -78,7 +78,26 @@
     var(--linen), var(--pack-accent);
 }
 
-[data-pack='children-7-12'] {
+[data-pack='describe-standard'] {
+  --pack-accent: #512352;
+  --pack-hover: #6b346e;
+  --pack-band: #58275b;
+  --pack-deep: #230f2b;
+  --pack-ink: #351b3d;
+  --pack-foil: #ffe09b;
+  --pack-edge: #dda95a;
+  --pack-font: 'Baskerville', Georgia, serif;
+  --pack-weight: 700;
+  --pack-spacing: 0.035em;
+  --pack-case: none;
+  --pack-emblem: url('../assets/packs/describe-standard.svg') center / contain no-repeat;
+  --pack-face:
+    radial-gradient(ellipse at 50% 35%, #b3669c40, transparent 72%),
+    var(--linen), var(--pack-accent);
+}
+
+[data-pack='children-7-12'],
+[data-pack='describe-children'] {
   --pack-accent: #006559;
   --pack-hover: #007769;
   --pack-band: #006b61;
@@ -95,4 +114,14 @@
     radial-gradient(circle, #ffefba26 1px, transparent 1.5px) 0 0 / 25px 25px,
     radial-gradient(circle, #fff6d31c 1px, transparent 1.5px) 12px 12px / 25px 25px,
     var(--linen), var(--pack-accent);
+}
+
+[data-pack='describe-children'] {
+  --pack-accent: #00666f;
+  --pack-hover: #087d85;
+  --pack-band: #04717b;
+  --pack-deep: #063240;
+  --pack-ink: #103b43;
+  --pack-foil: #ffe786;
+  --pack-emblem: url('../assets/packs/describe-children.svg') center / contain no-repeat;
 }

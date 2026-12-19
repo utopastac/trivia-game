@@ -1,21 +1,31 @@
 import { useId } from 'react'
 import { Check } from 'lucide-react'
-import { PACKS, isPackAvailable, type PackId } from '../../data/cards'
+import type { PackId } from '../../data/cards'
+import type { DescribePack } from '../../data/describe'
 import controls from './ControlBar.module.css'
 import styles from './PackPicker.module.css'
 
-interface PackPickerProps {
-  value: PackId
-  onChange(id: PackId): void
+interface PackOption {
+  id: string
+  name: string
+  theme?: PackId | DescribePack['theme']
 }
 
-export default function PackPicker({ value, onChange }: PackPickerProps) {
+interface PackPickerProps<T extends PackOption> {
+  packs: readonly T[]
+  value: T['id']
+  onChange(pack: T): void
+  isAvailable(pack: T): boolean
+}
+
+export default function PackPicker<T extends PackOption>({ packs, value, onChange, isAvailable }: PackPickerProps<T>) {
   const group = useId()
 
   return (
     <div className={styles.picker}>
-      {PACKS.map(({ id, name }) => {
-        const available = isPackAvailable(id)
+      {packs.map(pack => {
+        const { id, name, theme = id } = pack
+        const available = isAvailable(pack)
         const statusId = `${group}-${id}`
 
         return (
@@ -29,13 +39,13 @@ export default function PackPicker({ value, onChange }: PackPickerProps) {
               aria-describedby={available ? undefined : statusId}
               disabled={!available}
               checked={value === id}
-              onChange={() => onChange(id)}
+              onChange={() => onChange(pack)}
             />
-            <span className={styles.box} data-pack={id}>
+            <span className={styles.box} data-pack={theme}>
               <span className={styles.art} aria-hidden="true" />
               <span className={styles.caption}>
                 {id === 'pub-quiz' ? <><small>The Great British</small> Pub Quiz</>
-                  : id === 'children-7-12' ? <>Children <small>aged 7 to 12</small></>
+                  : id === 'children-7-12' || id === 'children' ? <>Children <small>aged 7 to 12</small></>
                   : name}
                 {!available && <span className={styles.unavailable} id={statusId}>Unavailable</span>}
               </span>

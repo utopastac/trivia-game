@@ -10,6 +10,7 @@ const vite = await createServer({
 after(() => vite.close())
 const { DEFAULT_PACK, DEFAULT_SETTINGS, PACKS, buildDeck, getCardCount, isPackAvailable } = await vite.ssrLoadModule('/src/data/cards.ts')
 const { loadPlayed, savePlayed } = await vite.ssrLoadModule('/src/data/history.ts')
+const { DESCRIBE_PACKS } = await vite.ssrLoadModule('/src/data/describe.ts')
 const { useAppStore, shuffleWithCut } = await vite.ssrLoadModule('/src/store/useAppStore.ts')
 
 function checkDeck(settings, expectedCount, packId, excluded = new Set()) {
@@ -34,6 +35,99 @@ test('the classic deck deals the whole collection, one question from each catego
   assert.equal(useAppStore.getState().packId, DEFAULT_PACK)
   const cards = checkDeck(DEFAULT_SETTINGS, 600)
   assert.ok(cards.every(card => card.entries.some(entry => entry.difficulty === 'easy')))
+})
+
+test('Describe It deals complete, distinct prompts in each pack without affecting trivia history', t => {
+  mockStorage(t)
+  const original = useAppStore.getState()
+  t.after(() => useAppStore.setState(original, true))
+  const { startDeck, startDescribe, setFlipped, setCurrent } = original
+  const settings = { ...DEFAULT_SETTINGS, category: 3 }
+  startDeck(settings, 'christmas', false)
+  setFlipped(0, true)
+  const trivia = useAppStore.getState()
+  const played = loadPlayed('christmas')
+  for (const [pack, count] of [[DESCRIBE_PACKS[0], 500], [DESCRIBE_PACKS[1], 100]]) {
+    setCurrent(3)
+    startDescribe(pack)
+    const state = useAppStore.getState()
+    assert.equal(state.describePack, pack)
+    assert.equal(state.current, 0)
+    assert.deepEqual(state.flipped, {})
+    assert.equal(state.cards.length, count)
+    assert.equal(new Set(state.cardOrder).size, count)
+    const prompts = state.cardOrder.flatMap(i => {
+      const card = state.cards[i]
+      assert.equal(card.prompts.length, 6, card.id)
+      return card.prompts.map(prompt => {
+        assert.ok(prompt.trim() && prompt === prompt.trim(), card.id)
+        return prompt.toLowerCase()
+      })
+    })
+    assert.equal(new Set(prompts).size, count * 6)
+    setFlipped(0, true)
+    assert.deepEqual(useAppStore.getState().flipped, { 0: true })
+    assert.deepEqual(loadPlayed('christmas'), played)
+  }
+  const current = useAppStore.getState()
+  current.startDeck(current.settings)
+  const restored = useAppStore.getState()
+  assert.equal(restored.describePack, null)
+  assert.equal(restored.packId, trivia.packId)
+  assert.equal(restored.settings, settings)
+  assert.equal(restored.includePlayed, false)
+  assert.ok(restored.cards.every(card => card.entries.every(entry => !played.has(entry.id))))
+})
+
+test('Describe It reveals once per card and covers the deck on discard, restore and shuffle', t => {
+  const original = useAppStore.getState()
+  t.after(() => useAppStore.setState(original, true))
+  const { startDescribe, setFlipped, setCurrent, requestShuffle, completeShuffle } = original
+  startDescribe(DESCRIBE_PACKS[0])
+  setFlipped(0, true)
+  const revealed = useAppStore.getState()
+  setFlipped(0, false)
+  setFlipped(0, true)
+  setFlipped(1, true)
+  assert.equal(useAppStore.getState(), revealed)
+  setCurrent(1)
+  assert.deepEqual(useAppStore.getState().flipped, {})
+  setFlipped(1, true)
+  assert.deepEqual(useAppStore.getState().flipped, { 1: true })
+  setCurrent(0)
+  assert.deepEqual(useAppStore.getState().flipped, {})
+  setFlipped(0, true)
+  requestShuffle()
+  completeShuffle(shuffleWithCut(revealed.cardOrder, 0, 3))
+  assert.deepEqual(useAppStore.getState().flipped, {})
+})
+
+test('ticks apply only to the revealed Describe It card and clear when it leaves play', t => {
+  const original = useAppStore.getState()
+  t.after(() => useAppStore.setState(original, true))
+  const { startDescribe, setFlipped, setCurrent, togglePrompt, requestShuffle, completeShuffle } = original
+  const ticks = () => useAppStore.getState().completedPrompts
+  for (const pack of DESCRIBE_PACKS) {
+    startDescribe(pack)
+    togglePrompt(0)
+    assert.equal(ticks().size, 0)
+    setFlipped(0, true)
+    for (const index of [3, 1, 5, 0, 4, 2]) togglePrompt(index)
+    assert.equal(ticks().size, 6)
+    togglePrompt(3)
+    assert.deepEqual(ticks(), new Set([0, 1, 2, 4, 5]))
+    setCurrent(1)
+    assert.equal(ticks().size, 0)
+    setFlipped(1, true)
+    togglePrompt(1)
+    setCurrent(0)
+    assert.equal(ticks().size, 0)
+    setFlipped(0, true)
+    togglePrompt(2)
+    requestShuffle()
+    completeShuffle(shuffleWithCut(useAppStore.getState().cardOrder, 0, 3))
+    assert.equal(ticks().size, 0)
+  }
 })
 
 for (const packId of ['2026', 'children-7-12', 'pub-quiz', 'christmas']) {
@@ -97,6 +191,8 @@ test('only revealing answers records questions, without changing the current dea
   assert.equal(loadPlayed(packId).size, 0)
   const ids = new Set(cards[cardOrder[1]].entries.map(entry => entry.id))
   setFlipped(1, true)
+  initial.togglePrompt(0)
+  assert.equal(useAppStore.getState().completedPrompts.size, 0)
   setFlipped(1, false)
   setFlipped(1, true)
   assert.deepEqual(loadPlayed(packId), ids)

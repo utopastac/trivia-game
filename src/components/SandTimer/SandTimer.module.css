@@ -69,17 +69,21 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .timer[data-state='running'] .top {
+  .timer:is([data-state='running'], [data-state='paused']) .top {
     animation: drain linear both;
   }
 
-  .timer[data-state='running'] .bottom {
+  .timer:is([data-state='running'], [data-state='paused']) .bottom {
     animation: drain linear reverse both;
   }
 
   .stream {
     stroke-dasharray: 2 1;
     animation: trickle 180ms linear infinite;
+  }
+
+  .timer[data-state='paused'] :is(.top, .bottom, .stream) {
+    animation-play-state: paused;
   }
 
   .timer[data-state='expired'] {

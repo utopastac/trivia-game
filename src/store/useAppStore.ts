@@ -1,5 +1,6 @@
 import { create } from 'zustand'
-import { buildDeck, DEFAULT_PACK, DEFAULT_SETTINGS, PACKS, type DeckSettings, type PackId, type TriviaCardData } from '../data/cards'
+import { buildDeck, DEFAULT_PACK, DEFAULT_SETTINGS, PACKS, type DeckSettings, type PackId } from '../data/cards'
+import type { DescribePack, GameCard } from '../data/describe'
 import { loadPlayed, savePlayed } from '../data/history'
 import { loadTableFinish, saveTableFinish, type TableFinish } from '../data/tables'
 import { loadTextSize, saveTextSize, type TextSize } from '../data/textSize'
@@ -10,9 +11,19 @@ export function shuffleWithCut(order: number[], current = 0, cutSize = 0): numbe
   return [...order.slice(0, current), ...remaining, ...order.slice(current, current + cutSize)]
 }
 
+function faceDown() {
+  return { flipped: {}, completedPrompts: new Set<number>() }
+}
+
+function deal(cards: GameCard[], deckName: string) {
+  return { cards, deckName, cardOrder: shuffle(cards.map((_, i) => i)), current: 0, ...faceDown() }
+}
+
 function newDeck(settings: DeckSettings, packId: PackId, excluded?: ReadonlySet<string>) {
   const cards = buildDeck(settings, packId, excluded)
-  return { settings, packId, cards, cardOrder: shuffle(cards.map((_, i) => i)), current: 0, flipped: {} }
+  const pack = PACKS.find(({ id }) => id === packId)
+  if (!pack) throw new RangeError(`Unknown trivia pack: ${packId}`)
+  return { settings, packId, describePack: null, ...deal(cards, pack.name) }
 }
 
 interface AppState {
@@ -22,7 +33,10 @@ interface AppState {
   setTextSize: (size: TextSize) => void
   packId: PackId
   settings: DeckSettings
-  cards: TriviaCardData[]
+  describePack: DescribePack | null
+  startDescribe: (pack: DescribePack) => void
+  deckName: string
+  cards: GameCard[]
   cardOrder: number[]
   current: number
   startDeck: (settings: DeckSettings, packId?: PackId, includePlayed?: boolean) => void
@@ -31,6 +45,8 @@ interface AppState {
   clearPlayed: (packId: PackId) => void
   flipped: Record<number, boolean>
   setFlipped: (index: number, answers: boolean) => void
+  completedPrompts: ReadonlySet<number>
+  togglePrompt: (index: number) => void
   timerSeconds: number
   setTimerSeconds: (seconds: number) => void
   setCurrent: (current: number) => void
@@ -67,27 +83,50 @@ export const useAppStore = create<AppState>((set) => ({
     const include = includePlayed ?? state.includePlayed
     return { ...newDeck(settings, pack, include ? undefined : state.played.get(pack)), includePlayed: include }
   }),
+  startDescribe: (describePack) => set((state) => {
+    if (state.shufflePending) return state
+    const cards = describePack.rows.map((prompts, i) => ({ id: `describe-${describePack.id}-${i}`, prompts }))
+    const name = describePack.id === 'children' ? 'Describe It: Children' : 'Describe It'
+    return { describePack, ...deal(cards, name) }
+  }),
   setFlipped: (index, answers) => set((state) => {
+    const card = state.cards[state.cardOrder[index]]
+    if ('prompts' in card) {
+      if (!answers || index !== state.current || state.flipped[index] || state.shufflePending) return state
+      return { flipped: { [index]: true } }
+    }
     const flipped = { ...state.flipped, [index]: answers }
     if (!answers) return { flipped }
-    const { cards, cardOrder, packId, played } = state
+    const { packId, played } = state
     const ids = new Set(played.get(packId))
     const previous = ids.size
-    for (const entry of cards[cardOrder[index]].entries) ids.add(entry.id)
+    for (const entry of card.entries) ids.add(entry.id)
     if (ids.size === previous) return { flipped }
     savePlayed(packId, ids)
     return { flipped, played: new Map(played).set(packId, ids) }
   }),
+  togglePrompt: (index) => set((state) => {
+    const card = state.cards[state.cardOrder[state.current]]
+    if (!state.flipped[state.current] || state.shufflePending) return state
+    if (!card || !('prompts' in card) || !card.prompts[index]) return state
+    const completedPrompts = new Set(state.completedPrompts)
+    if (completedPrompts.has(index)) completedPrompts.delete(index)
+    else completedPrompts.add(index)
+    return { completedPrompts }
+  }),
   timerSeconds: 30,
   setTimerSeconds: (timerSeconds) => set({ timerSeconds }),
-  setCurrent: (current) => set({ current }),
+  setCurrent: (current) => set((state) =>
+    state.describePack && current !== state.current ? { current, ...faceDown() } : { current }),
   shufflePending: false,
   showEasy: false,
   requestShuffle: () => set((state) => state.shufflePending ? state : { shufflePending: true }),
   completeShuffle: (cardOrder) => set(({ flipped, current }) => ({
-    cardOrder, shufflePending: false,
+    cardOrder, shufflePending: false, completedPrompts: new Set<number>(),
     flipped: Object.fromEntries(Object.entries(flipped).filter(([index]) => Number(index) < current)),
   })),
-  resetOrder: () => set(({ cards }) => ({ cardOrder: cards.map((_, i) => i), current: 0, flipped: {}, shufflePending: false })),
+  resetOrder: () => set(({ cards }) => ({
+    cardOrder: cards.map((_, i) => i), current: 0, ...faceDown(), shufflePending: false,
+  })),
   toggleShowEasy: () => set((s) => ({ showEasy: !s.showEasy })),
 }))

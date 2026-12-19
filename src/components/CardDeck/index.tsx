@@ -1,6 +1,5 @@
 import { useCallback, useLayoutEffect, useRef, useState, type PointerEvent } from 'react'
 import { gsap } from 'gsap'
-import { PACKS } from '../../data/cards'
 import { shuffleWithCut, useAppStore } from '../../store/useAppStore'
 import TriviaCard, { CardFace, shouldCommitSwipe, type DragVelocity } from '../TriviaCard'
 import styles from './CardDeck.module.css'
@@ -14,7 +13,6 @@ function pilePosition(index: number) {
 }
 
 const STACK_SIZE = 5
-const packNames = Object.fromEntries(PACKS.map(({ id, name }) => [id, name] as const))
 
 interface PilePull {
   id: number
@@ -133,7 +131,7 @@ function animateCut(upper: HTMLElement, lower: HTMLElement, pile: HTMLElement, f
 }
 
 export default function CardDeck() {
-  const packName = useAppStore((s) => packNames[s.packId])
+  const packName = useAppStore((s) => s.deckName)
   const cards = useAppStore((s) => s.cards)
   const cardOrder = useAppStore((s) => s.cardOrder)
   const shufflePending = useAppStore((s) => s.shufflePending)
@@ -394,7 +392,24 @@ export default function CardDeck() {
   })
 
   return (
-    <div className={styles.deckWrapper} ref={wrapperRef} tabIndex={0} role="region" aria-label="Trivia table">
+    <div
+      className={styles.deckWrapper}
+      ref={wrapperRef}
+      tabIndex={0}
+      role="region"
+      aria-label={cards[0] && 'prompts' in cards[0] ? `${packName} table` : 'Trivia table'}
+      aria-keyshortcuts="ArrowRight"
+      aria-description="Press the right arrow to discard the top card."
+      onKeyDown={(event) => {
+        if (event.key !== 'ArrowRight' || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
+        if (event.target !== event.currentTarget && !sceneRef.current?.contains(event.target as Node)) return
+        if (shufflePending || animating || deckColumnRef.current?.hasAttribute('data-lifted') || !remaining) return
+        event.preventDefault()
+        if (event.repeat) return
+        event.currentTarget.focus({ preventScroll: true })
+        discard({ x: 0, y: 0 })
+      }}
+    >
       <div className={styles.table}>
         <div className={styles.deckColumn} ref={deckColumnRef} data-lifted={motion === 'discard' || undefined}>
           <div

@@ -32,15 +32,60 @@ test('delayed ticks catch up to the deadline and expire once without Web Audio',
   assert.match(console.warn.mock.calls[0].arguments[0], /Web Audio/)
 })
 
-test('a denied audio context warns and still allows countdown cancellation', t => {
+test('completion keeps the exact fraction of a second until undo, without ringing', t => {
+  const close = t.mock.fn(async () => {})
+  globalThis.AudioContext = class {
+    state = 'running'
+    createOscillator() { assert.fail('The bell must not ring while paused') }
+    close = close
+  }
+  const ticks = []
+  const timer = startCountdown(5, remaining => ticks.push(remaining))
+  t.mock.timers.tick(1750)
+  timer.setPaused(true)
+  t.mock.timers.tick(10000)
+  assert.equal(ticks.at(-1), 4)
+  assert.equal(close.mock.callCount(), 0)
+
+  timer.setPaused(false)
+  t.mock.timers.tick(249)
+  assert.equal(ticks.at(-1), 4)
+  t.mock.timers.tick(1)
+  assert.equal(ticks.at(-1), 3)
+  timer.cancel()
+  assert.equal(close.mock.callCount(), 1)
+})
+
+test('undo resumes only the remaining time and cannot restart an expired timer', t => {
+  globalThis.AudioContext = undefined
+  const ticks = []
+  const timer = startCountdown(5, remaining => ticks.push(remaining))
+  t.mock.timers.tick(4800)
+  timer.setPaused(true)
+  t.mock.timers.tick(5000)
+  timer.setPaused(false)
+  t.mock.timers.tick(199)
+  assert.equal(ticks.at(-1), 1)
+  t.mock.timers.tick(1)
+  assert.equal(ticks.at(-1), 0)
+  const expiredTicks = ticks.slice()
+  timer.setPaused(true)
+  timer.setPaused(false)
+  t.mock.timers.tick(5000)
+  assert.deepEqual(ticks, expiredTicks)
+})
+
+test('a denied audio context still allows manual reset and undo cannot restart the timer', t => {
   const denied = new DOMException('Blocked by browser', 'NotAllowedError')
   globalThis.AudioContext = class {
     constructor() { throw denied }
   }
   const ticks = []
-  const cancel = startCountdown(5, remaining => ticks.push(remaining))
+  const timer = startCountdown(5, remaining => ticks.push(remaining))
   t.mock.timers.tick(1000)
-  cancel()
+  timer.cancel()
+  timer.setPaused(true)
+  timer.setPaused(false)
   t.mock.timers.tick(5000)
   assert.deepEqual(ticks, [5, 4])
   assert.equal(console.warn.mock.calls[0].arguments[1], denied)

@@ -43,29 +43,47 @@ function Hourglass({ seconds, running }: { seconds: number; running: boolean }) 
 interface SandTimerProps {
   seconds: number
   disabled: boolean
+  autoStart: boolean
+  paused: boolean
 }
 
-export default function SandTimer({ seconds, disabled }: SandTimerProps) {
+export default function SandTimer({ seconds, disabled, autoStart, paused }: SandTimerProps) {
   const [remaining, setRemaining] = useState<number | null>(null)
-  const cancel = useRef<(() => void) | null>(null)
+  const countdown = useRef<ReturnType<typeof startCountdown> | null>(null)
+  const wasRevealed = useRef(false)
   const timeId = useId()
-  const running = remaining !== null && remaining > 0
+  const active = remaining !== null && remaining > 0
   const expired = remaining === 0
+  const state = active ? (paused ? 'paused' : 'running') : expired ? 'expired' : 'idle'
   const time = remaining ?? seconds
   const readout = expired ? 'Time’s up!' : `${Math.floor(time / 60)}:${String(time % 60).padStart(2, '0')}`
-  const action = running ? 'Reset' : expired ? 'Restart' : 'Start'
+  const action = active ? 'Reset' : expired ? 'Restart' : 'Start'
 
   useLayoutEffect(() => {
-    setRemaining(null)
-    return () => cancel.current?.()
-  }, [seconds, disabled])
+    // Only the reveal starts a turn, never closing settings on an open card.
+    if (autoStart && !wasRevealed.current && !disabled) {
+      countdown.current = startCountdown(seconds, setRemaining)
+    } else {
+      setRemaining(null)
+    }
+    wasRevealed.current = autoStart
+    return () => {
+      countdown.current?.cancel()
+      countdown.current = null
+    }
+  }, [seconds, disabled, autoStart])
+
+  useLayoutEffect(() => {
+    countdown.current?.setPaused(paused)
+  }, [paused, seconds, disabled, autoStart])
 
   function toggle() {
-    cancel.current?.()
-    if (running) {
+    countdown.current?.cancel()
+    if (active) {
+      countdown.current = null
       setRemaining(null)
     } else {
-      cancel.current = startCountdown(seconds, setRemaining)
+      countdown.current = startCountdown(seconds, setRemaining)
     }
   }
 
@@ -74,14 +92,14 @@ export default function SandTimer({ seconds, disabled }: SandTimerProps) {
       <button
         type="button"
         className={styles.timer}
-        data-state={running ? 'running' : expired ? 'expired' : 'idle'}
+        data-state={state}
         onClick={toggle}
-        disabled={disabled}
+        disabled={disabled || paused}
         aria-label={`${action} sand timer`}
         aria-describedby={timeId}
         title={`${action} sand timer`}
       >
-        <Hourglass seconds={seconds} running={running} />
+        <Hourglass seconds={seconds} running={active} />
         <span id={timeId} role="timer" className={styles.readout}>{readout}</span>
       </button>
       <span role="status" className={styles.announcement}>{expired ? readout : ''}</span>

@@ -14,7 +14,7 @@
   user-select: none;
 }
 
-.option:nth-child(n+4) {
+.option:nth-last-child(-n+2) {
   grid-column: span 3;
 }
 
@@ -40,7 +40,7 @@
   border-radius: 4px;
 }
 
-.box[data-pack='children-7-12'] {
+.box:is([data-pack='children-7-12'], [data-pack='describe-children']) {
   border-radius: 6px 12px 12px 6px;
 }
 
@@ -57,7 +57,7 @@
   border-radius: 0;
 }
 
-.box[data-pack='children-7-12']::before {
+.box:is([data-pack='children-7-12'], [data-pack='describe-children'])::before {
   border-style: dashed;
   border-radius: 8px;
 }
@@ -65,6 +65,11 @@
 .box[data-pack='pub-quiz']::before {
   border: 3px double var(--pack-edge);
   border-radius: 14px 14px 4px 4px;
+}
+
+.box[data-pack='describe-standard']::before {
+  border: 3px double var(--pack-edge);
+  border-radius: 4px;
 }
 
 .box[data-pack='christmas']::before {
@@ -117,7 +122,7 @@
   letter-spacing: var(--pack-spacing);
 }
 
-.box[data-pack='children-7-12'] .caption {
+.box:is([data-pack='children-7-12'], [data-pack='describe-children']) .caption {
   font-size: clamp(.8125rem, 4.7cqi, 1.125rem);
 }
 

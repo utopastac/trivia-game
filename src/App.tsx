@@ -4,7 +4,7 @@ import { useAppStore } from './store/useAppStore'
 import styles from './App.module.css'
 
 function App() {
-  const packId = useAppStore((state) => state.packId)
+  const packId = useAppStore((state) => state.describePack?.theme ?? state.packId)
   const tableFinish = useAppStore((state) => state.tableFinish)
   const textSize = useAppStore((state) => state.textSize)
 

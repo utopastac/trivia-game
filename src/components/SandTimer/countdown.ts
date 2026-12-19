@@ -38,22 +38,37 @@ function ring(audio: AudioContext) {
 }
 
 export function startCountdown(seconds: number, update: (remaining: number) => void) {
-  const deadline = Date.now() + seconds * 1000
+  let remainingMs = seconds * 1000
+  let deadline = Date.now() + remainingMs
+  let paused = false
   const audio = prepareBell()
   let timeout: number
 
   function cancel() {
+    remainingMs = 0
     clearTimeout(timeout)
     if (audio && audio.state !== 'closed') {
       void audio.close().catch(error => console.warn('Could not release the sand timer audio context.', error))
     }
   }
 
+  function setPaused(value: boolean) {
+    if (paused === value || remainingMs === 0) return
+    paused = value
+    if (paused) clearTimeout(timeout)
+    else deadline = Date.now() + remainingMs
+    tick()
+  }
+
   function tick() {
-    const ms = Math.max(0, deadline - Date.now())
-    update(Math.ceil(ms / 1000))
-    if (ms > 0) {
-      timeout = setTimeout(tick, ms % 1000 || 1000)
+    remainingMs = Math.max(0, deadline - Date.now())
+    update(Math.ceil(remainingMs / 1000))
+    if (paused) {
+      if (remainingMs === 0) cancel()
+      return
+    }
+    if (remainingMs > 0) {
+      timeout = setTimeout(tick, remainingMs % 1000 || 1000)
     } else if (audio?.state === 'running') {
       ring(audio)
       timeout = setTimeout(cancel, 1500)
@@ -64,5 +79,5 @@ export function startCountdown(seconds: number, update: (remaining: number) => v
   }
 
   tick()
-  return cancel
+  return { cancel, setPaused }
 }

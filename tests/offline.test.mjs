@@ -39,6 +39,9 @@ test('the scoped worker caches the complete build, including every local deck', 
   for (const pack of readdirSync('src/data/packs').filter(name => name.endsWith('.json'))) {
     assert.ok(modules.some(id => id.endsWith(`/src/data/packs/${pack}`)), pack)
   }
+  for (const pack of ['describe-standard', 'describe-children']) {
+    assert.ok(modules.some(id => id.endsWith(`/src/data/${pack}.json`)), pack)
+  }
   const cached = new Map()
   const handlers = await install(files, {
     open: () => ({
