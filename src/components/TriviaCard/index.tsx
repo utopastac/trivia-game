@@ -64,7 +64,7 @@ export const CardFace = memo(function CardFace({ data, packName, answers, back, 
     return () => observer.disconnect()
   }, [active, data])
 
-  if (describe && !back) {
+  if (describe && !answers && !back) {
     return (
       <div className={styles.face} aria-hidden={!active} inert={!active}>
         <button type="button" className={styles.cover} data-clickable="false">

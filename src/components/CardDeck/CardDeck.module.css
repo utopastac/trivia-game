@@ -71,6 +71,17 @@
   transition: none;
 }
 
+.stack[data-pulling] .deckCard {
+  transition: none;
+  transform:
+    translateY(calc((var(--depth, 0) + var(--pull, 0)) * 15px))
+    scale(calc(1 - (var(--depth, 0) + var(--pull, 0)) * 0.02)) !important;
+}
+
+.stack[data-pulling] .deckCard[data-tail] {
+  opacity: calc(1 - var(--pull, 0));
+}
+
 .upperPacket {
   z-index: 2;
 }
@@ -82,7 +93,7 @@
 .deckCard {
   position: absolute;
   inset: 0;
-  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.28s ease;
 }
 
 .activeCard {

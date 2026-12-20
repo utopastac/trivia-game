@@ -114,7 +114,7 @@ export const useAppStore = create<AppState>((set) => {
     const card = state.cards[state.cardOrder[index]]
     if ('prompts' in card) {
       if (!answers || index !== state.current || state.flipped[index] || state.shufflePending) return state
-      return { flipped: { [index]: true } }
+      return { flipped: { ...state.flipped, [index]: true } }
     }
     const flipped = { ...state.flipped, [index]: answers }
     if (!answers) return { flipped }
@@ -137,8 +137,13 @@ export const useAppStore = create<AppState>((set) => {
   }),
   timerSeconds: 30,
   setTimerSeconds: (timerSeconds) => set({ timerSeconds }),
-  setCurrent: (current) => set((state) =>
-    state.describePack && current !== state.current ? { current, ...faceDown() } : { current }),
+  setCurrent: (current) => set((state) => {
+    if (!state.describePack || current === state.current) return { current }
+    const flipped = Object.fromEntries(
+      Object.entries(state.flipped).filter(([index]) => Number(index) < current),
+    )
+    return { current, flipped, completedPrompts: new Set<number>() }
+  }),
   shufflePending: false,
   showEasy: false,
   requestShuffle: () => set((state) => state.shufflePending ? state : { shufflePending: true }),

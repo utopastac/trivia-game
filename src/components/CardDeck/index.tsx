@@ -1,4 +1,4 @@
-import { useCallback, useLayoutEffect, useRef, useState, type PointerEvent } from 'react'
+import { useCallback, useLayoutEffect, useRef, useState, type CSSProperties, type PointerEvent } from 'react'
 import { gsap } from 'gsap'
 import { shuffleWithCut, useAppStore } from '../../store/useAppStore'
 import TriviaCard, { CardFace, shouldCommitSwipe, type DragVelocity } from '../TriviaCard'
@@ -140,7 +140,7 @@ export default function CardDeck() {
   const setCurrent = useAppStore((s) => s.setCurrent)
   const [orderVersion, setOrderVersion] = useState(0)
   const [nextOrder, setNextOrder] = useState<number[] | null>(null)
-  const [motion, setMotion] = useState<'discard' | 'pull' | 'restore' | null>(null)
+  const [motion, setMotion] = useState<'discard' | 'pull' | 'restore' | 'return' | null>(null)
   const animating = motion !== null
   const motionRef = useRef(motion)
   motionRef.current = motion
@@ -274,7 +274,8 @@ export default function CardDeck() {
     const stack = stackRef.current
     if (!card || !stack) return
     busy.current = true
-    setMotion('restore')
+    stack.style.removeProperty('--pull')
+    setMotion(restore ? 'restore' : 'return')
     const home = { ...pilePosition(current - 1), scale: pileScale }
     const finish = () => {
       flight.current = null
@@ -288,7 +289,7 @@ export default function CardDeck() {
     } else if (restore) {
       flight.current = flyCard(card, stack, { x: 0, y: 0, rotation: 0, scale: 1 }, velocity, finish)
     } else {
-      flight.current = gsap.to(card, { ...home, duration: 0.26, ease: 'back.out(1.2)', onComplete: finish })
+      flight.current = gsap.to(card, { ...home, duration: 0.28, ease: 'back.out(1.25)', onComplete: finish })
     }
   }
 
@@ -325,11 +326,13 @@ export default function CardDeck() {
     while (drag.samples.length > 1 && event.timeStamp - drag.samples[0].time > 85) drag.samples.shift()
     const progress = gsap.utils.clamp(0, 1, travel / drag.distance)
     const home = pilePosition(current - 1)
+    stackRef.current?.style.setProperty('--pull', String(progress))
+    const lift = 1 - Math.exp(-Math.hypot(dx, dy) / 56)
     gsap.set(card, {
       xPercent: -50, yPercent: -50,
       x: home.x + dx, y: home.y + dy,
       rotation: home.rotation * (1 - progress),
-      scale: pileScale + (1 - pileScale) * progress,
+      scale: pileScale + (1 - pileScale) * progress + lift * 0.03,
     })
   }
 
@@ -351,7 +354,7 @@ export default function CardDeck() {
     const speed = velocity.x * drag.directionX + velocity.y * drag.directionY
     const commit = event.type === 'pointerup'
       && shouldCommitSwipe(travel, cross, speed, drag.distance)
-      && !recent.some(({ x, y }) => x * drag.directionX + y * drag.directionY - travel > 14)
+      && !recent.some(({ x, y }) => x * drag.directionX + y * drag.directionY - travel > 20)
     settleDiscard(commit, velocity)
   }
 
@@ -364,17 +367,26 @@ export default function CardDeck() {
     const active = offset === 0
     const incoming = nextOrder !== null && offset >= cutAt
     const exposed = (incoming && offset === cutAt) || (offset === 1 && motion === 'discard')
-    const depth = cardDepth(motion === 'discard' && !active ? offset - 1 : offset)
+    const restoring = motion === 'restore'
+    const tail = offset === STACK_SIZE - 1
+    const depthOffset = motion === 'discard' && !active ? offset - 1 : restoring ? offset + 1 : offset
+    const depth = cardDepth(depthOffset)
+    const cardStyle: CSSProperties | undefined = active && !restoring
+      ? ({ '--depth': 0 } as CSSProperties)
+      : {
+          '--depth': offset,
+          transform: `translateY(${depth.y}px) scale(${depth.scale})`,
+          zIndex: active ? STACK_SIZE : STACK_SIZE - offset,
+          opacity: restoring && tail ? 0 : undefined,
+        } as CSSProperties
     return (
       <div
         key={`${orderVersion}-${index}-${cardIndex}-${incoming}`}
         className={`${styles.deckCard} ${active ? styles.activeCard : styles.nextCard}`}
         data-deck-card
         data-next={offset === 1 || undefined}
-        style={active ? undefined : {
-          transform: `translateY(${depth.y}px) scale(${depth.scale})`,
-          zIndex: STACK_SIZE - offset,
-        }}
+        data-tail={tail || undefined}
+        style={cardStyle}
       >
         <TriviaCard
           sceneRef={active ? (el) => { sceneRef.current = el } : undefined}
@@ -416,6 +428,7 @@ export default function CardDeck() {
             className={styles.stack}
             ref={stackRef}
             data-cutting={!!nextOrder || undefined}
+            data-pulling={motion === 'pull' || undefined}
             data-empty={remaining === 0 || undefined}
           >
             <div className={`${styles.packet} ${styles.lowerPacket}`} ref={lowerPacketRef}>
@@ -430,7 +443,7 @@ export default function CardDeck() {
           </div>
           <span className={styles.hint}>{remaining} {remaining === 1 ? 'card' : 'cards'} remaining</span>
         </div>
-        <div ref={pileRef} className={styles.pile} data-lifted={motion === 'pull' || motion === 'restore' || undefined}>
+        <div ref={pileRef} className={styles.pile} data-lifted={motion === 'pull' || motion === 'restore' || motion === 'return' || undefined}>
           <div className={styles.pileCards} aria-hidden="true">
             {cardOrder.slice(0, current).map((cardIndex, index) => {
               const position = pilePosition(index)

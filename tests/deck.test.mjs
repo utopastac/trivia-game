@@ -79,7 +79,7 @@ test('Describe It deals complete, distinct prompts in each pack without affectin
   assert.ok(restored.cards.every(card => card.entries.every(entry => !played.has(entry.id))))
 })
 
-test('Describe It reveals once per card and covers the deck on discard, restore and shuffle', t => {
+test('Describe It reveals once per card, keeps discard orientation, and covers the active card on restore and shuffle', t => {
   const original = useAppStore.getState()
   t.after(() => useAppStore.setState(original, true))
   const { startDescribe, setFlipped, setCurrent, requestShuffle, completeShuffle } = original
@@ -91,9 +91,9 @@ test('Describe It reveals once per card and covers the deck on discard, restore 
   setFlipped(1, true)
   assert.equal(useAppStore.getState(), revealed)
   setCurrent(1)
-  assert.deepEqual(useAppStore.getState().flipped, {})
+  assert.deepEqual(useAppStore.getState().flipped, { 0: true })
   setFlipped(1, true)
-  assert.deepEqual(useAppStore.getState().flipped, { 1: true })
+  assert.deepEqual(useAppStore.getState().flipped, { 0: true, 1: true })
   setCurrent(0)
   assert.deepEqual(useAppStore.getState().flipped, {})
   setFlipped(0, true)
