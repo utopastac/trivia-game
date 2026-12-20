@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef } from 'react'
-import { Check, X } from 'lucide-react'
+import { Check, Eye, EyeOff, X } from 'lucide-react'
 import { TABLE_FINISHES } from '../../data/tables'
 import { TEXT_SIZES } from '../../data/textSize'
 import { useAppStore } from '../../store/useAppStore'
@@ -17,6 +17,8 @@ export default function SettingsDialog({ onClose }: { onClose: () => void }) {
     setTableFinish,
     textSize,
     setTextSize,
+    timerEnabled,
+    setTimerEnabled,
     timerSeconds,
     setTimerSeconds,
   } = useAppStore()
@@ -68,9 +70,19 @@ export default function SettingsDialog({ onClose }: { onClose: () => void }) {
                   onChange={(event) => setTimerSeconds(event.currentTarget.valueAsNumber)}
                 />
               </div>
-              <strong className={styles.timerReadout}>
-                {Math.floor(timerSeconds / 60)}:{String(timerSeconds % 60).padStart(2, '0')}
-              </strong>
+              <button
+                type="button"
+                className={styles.timerReadoutToggle}
+                aria-pressed={timerEnabled}
+                aria-label="Show countdown number"
+                title={timerEnabled ? 'Hide countdown number' : 'Show countdown number'}
+                onClick={() => setTimerEnabled(!timerEnabled)}
+              >
+                <strong className={styles.timerReadout}>
+                  {Math.floor(timerSeconds / 60)}:{String(timerSeconds % 60).padStart(2, '0')}
+                </strong>
+                {timerEnabled ? <Eye size={14} aria-hidden="true" /> : <EyeOff size={14} aria-hidden="true" />}
+              </button>
             </div>
           </fieldset>
           <fieldset>

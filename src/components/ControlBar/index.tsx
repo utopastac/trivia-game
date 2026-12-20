@@ -10,7 +10,7 @@ import styles from './ControlBar.module.css'
 export default function ControlBar() {
   const {
     requestShuffle, shufflePending, cardOrder, current, showEasy, toggleShowEasy,
-    flipped, timerSeconds, describePack, startDescribe, startDeck, settings,
+    flipped, timerEnabled, timerSeconds, describePack, startDescribe, startDeck, settings,
     packId, includePlayed, completedPrompts,
   } = useAppStore()
   const [modal, setModal] = useState<'setup' | 'settings' | null>(null)
@@ -36,6 +36,7 @@ export default function ControlBar() {
         <SandTimer
           key={current}
           seconds={timerSeconds}
+          showReadout={timerEnabled}
           autoStart={isDescribe && revealed}
           paused={isDescribe && completedPrompts.size === PROMPT_LABELS.length}
           disabled={modal !== null || shufflePending || current >= cardOrder.length || (isDescribe ? !revealed : revealed)}

@@ -5,6 +5,7 @@ import { loadPlayed, savePlayed } from '../data/history'
 import { readCurrentRoute } from '../data/route'
 import { loadTableFinish, saveTableFinish, type TableFinish } from '../data/tables'
 import { loadTextSize, saveTextSize, type TextSize } from '../data/textSize'
+import { loadTimerEnabled, saveTimerEnabled } from '../data/timer'
 import { shuffle } from '../utils/shuffle'
 
 export function shuffleWithCut(order: number[], current = 0, cutSize = 0): number[] {
@@ -69,6 +70,8 @@ interface AppState {
   setFlipped: (index: number, answers: boolean) => void
   completedPrompts: ReadonlySet<number>
   togglePrompt: (index: number) => void
+  timerEnabled: boolean
+  setTimerEnabled: (enabled: boolean) => void
   timerSeconds: number
   setTimerSeconds: (seconds: number) => void
   setCurrent: (current: number) => void
@@ -135,6 +138,11 @@ export const useAppStore = create<AppState>((set) => {
     else completedPrompts.add(index)
     return { completedPrompts }
   }),
+  timerEnabled: loadTimerEnabled(),
+  setTimerEnabled: (timerEnabled) => {
+    saveTimerEnabled(timerEnabled)
+    set({ timerEnabled })
+  },
   timerSeconds: 30,
   setTimerSeconds: (timerSeconds) => set({ timerSeconds }),
   setCurrent: (current) => set((state) => {

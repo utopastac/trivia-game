@@ -1,31 +1,48 @@
 .timer {
   position: fixed;
   right: max(24px, env(safe-area-inset-right));
-  bottom: max(24px, env(safe-area-inset-bottom));
-  display: flex;
+  bottom: max(48px, env(safe-area-inset-bottom, 0px));
+  display: inline-flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 3px;
-  width: 112px;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  color: var(--table-ink);
-  text-shadow: var(--table-text-shadow);
-  font-size: 16px;
-  font-weight: 700;
+  min-width: 50px;
+  min-height: 50px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: var(--pack-ink);
+  font-size: 15px;
+  font-weight: 750;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: translate 170ms ease-out;
+}
+
+.timer[data-readout] {
+  bottom: max(28px, env(safe-area-inset-bottom, 0px));
 }
 
 .timer > svg {
+  flex: none;
   width: auto;
-  height: 48%;
-  filter: drop-shadow(0 2px 1px #271600aa);
+  height: 54px;
+  filter: drop-shadow(0 3px 2px #271600aa);
+}
+
+.timer[data-readout] > svg {
+  height: 48px;
+}
+
+.timer:active:enabled {
+  translate: 0 2px;
+  transition-duration: 65ms;
 }
 
 .timer:focus-visible {
   outline: 3px solid var(--focus-ring);
-  outline-offset: 4px;
+  outline-offset: 6px;
 }
 
 .timer:disabled {
@@ -35,10 +52,23 @@
 
 @media (max-width: 600px) {
   .timer {
-    right: max(8px, env(safe-area-inset-right));
-    bottom: max(6px, env(safe-area-inset-bottom));
-    width: clamp(72px, 22vw, 84px);
+    right: max(12px, env(safe-area-inset-right, 12px));
+    bottom: max(18px, env(safe-area-inset-bottom, 0px));
+    min-width: 48px;
+    min-height: 48px;
     font-size: 13px;
+  }
+
+  .timer[data-readout] {
+    bottom: max(10px, env(safe-area-inset-bottom, 0px));
+  }
+
+  .timer > svg {
+    height: 48px;
+  }
+
+  .timer[data-readout] > svg {
+    height: 40px;
   }
 
   .readout {
@@ -101,8 +131,20 @@
     animation-play-state: paused;
   }
 
+  .timer[data-state='running'][data-urgency='low'] {
+    animation: shakeLow 700ms ease-in-out infinite;
+  }
+
+  .timer[data-state='running'][data-urgency='medium'] {
+    animation: shakeMedium 460ms ease-in-out infinite;
+  }
+
+  .timer[data-state='running'][data-urgency='high'] {
+    animation: shakeHigh 280ms ease-in-out infinite;
+  }
+
   .timer[data-state='expired'] {
-    animation: shake 500ms ease-in-out;
+    animation: shake 420ms ease-in-out infinite;
   }
 }
 
@@ -115,9 +157,27 @@
   to { stroke-dashoffset: -3; }
 }
 
+@keyframes shakeLow {
+  25% { transform: translateX(-1px) rotate(-1.5deg); }
+  75% { transform: translateX(1px) rotate(1.5deg); }
+}
+
+@keyframes shakeMedium {
+  20% { transform: translateX(-2px) rotate(-3deg); }
+  50% { transform: translateX(2px) rotate(3deg); }
+  80% { transform: translateX(-1.5px) rotate(-2deg); }
+}
+
+@keyframes shakeHigh {
+  15%, 45% { transform: translateX(-3.5px) rotate(-4.5deg); }
+  30%, 60% { transform: translateX(3.5px) rotate(4.5deg); }
+  75% { transform: translateX(-2px) rotate(-2.5deg); }
+  90% { transform: translateX(2px) rotate(2.5deg); }
+}
+
 @keyframes shake {
-  15%, 45% { transform: translateX(-4px) rotate(-4deg); }
-  30%, 60% { transform: translateX(4px) rotate(4deg); }
-  75% { transform: translateX(-2px) rotate(-2deg); }
-  90% { transform: translateX(2px) rotate(2deg); }
+  15%, 45% { transform: translateX(-4px) rotate(-5deg); }
+  30%, 60% { transform: translateX(4px) rotate(5deg); }
+  75% { transform: translateX(-2.5px) rotate(-3deg); }
+  90% { transform: translateX(2.5px) rotate(3deg); }
 }

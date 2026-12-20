@@ -45,9 +45,10 @@ interface SandTimerProps {
   disabled: boolean
   autoStart: boolean
   paused: boolean
+  showReadout: boolean
 }
 
-export default function SandTimer({ seconds, disabled, autoStart, paused }: SandTimerProps) {
+export default function SandTimer({ seconds, disabled, autoStart, paused, showReadout }: SandTimerProps) {
   const [remaining, setRemaining] = useState<number | null>(null)
   const countdown = useRef<ReturnType<typeof startCountdown> | null>(null)
   const wasRevealed = useRef(false)
@@ -55,6 +56,16 @@ export default function SandTimer({ seconds, disabled, autoStart, paused }: Sand
   const active = remaining !== null && remaining > 0
   const expired = remaining === 0
   const state = active ? (paused ? 'paused' : 'running') : expired ? 'expired' : 'idle'
+  const ratio = remaining !== null ? remaining / seconds : 1
+  const urgency = !active || paused
+    ? undefined
+    : remaining <= 3 || ratio <= 0.1
+      ? 'high'
+      : remaining <= 8 || ratio <= 0.25
+        ? 'medium'
+        : remaining <= 15 || ratio <= 0.5
+          ? 'low'
+          : undefined
   const time = remaining ?? seconds
   const readout = expired ? 'Time’s up!' : `${Math.floor(time / 60)}:${String(time % 60).padStart(2, '0')}`
   const action = active ? 'Reset' : expired ? 'Restart' : 'Start'
@@ -93,6 +104,8 @@ export default function SandTimer({ seconds, disabled, autoStart, paused }: Sand
         type="button"
         className={styles.timer}
         data-state={state}
+        data-urgency={urgency}
+        data-readout={showReadout || undefined}
         onClick={toggle}
         disabled={disabled || paused}
         aria-label={`${action} sand timer`}
@@ -100,7 +113,7 @@ export default function SandTimer({ seconds, disabled, autoStart, paused }: Sand
         title={`${action} sand timer`}
       >
         <Hourglass seconds={seconds} running={active} />
-        <span id={timeId} role="timer" className={styles.readout}>{readout}</span>
+        <span id={timeId} role="timer" className={showReadout ? styles.readout : styles.announcement}>{readout}</span>
       </button>
       <span role="status" className={styles.announcement}>{expired ? readout : ''}</span>
     </>

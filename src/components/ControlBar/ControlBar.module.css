@@ -240,9 +240,9 @@
 
 @media (max-width: 600px) {
   .deckControls > .shuffle {
-    left: min(50%, 100vw - 184px);
+    left: 50%;
     bottom: max(18px, env(safe-area-inset-bottom, 0px));
-    --button-padding: clamp(12px, 4vw, 24px);
+    --button-padding: clamp(12px, 4vw, 22px);
   }
 
   .eye {
