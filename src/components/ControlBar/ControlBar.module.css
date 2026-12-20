@@ -156,6 +156,59 @@
     0 1px 0 #fff0a6, 0 4px 0 #956325, 0 6px 7px #061c1980;
 }
 
+.eye {
+  position: fixed;
+  left: max(24px, env(safe-area-inset-left, 0px));
+  bottom: max(48px, env(safe-area-inset-bottom, 0px));
+}
+
+.modeSwitch {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 3px;
+  border: 2px solid var(--pack-edge);
+  border-radius: var(--radius-full);
+  background: linear-gradient(180deg, #fffdf6, #f0e2be);
+  box-shadow:
+    inset 0 2px 4px #7043112e,
+    0 1px 0 #fff0a6, 0 4px 0 #956325, 0 6px 7px #061c1980;
+}
+
+.modeOption {
+  height: 100%;
+  padding: 0 14px;
+  border-radius: var(--radius-full);
+  color: var(--pack-ink);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  white-space: nowrap;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 160ms ease-out, color 160ms ease-out;
+}
+
+.modeOption[aria-pressed='true'] {
+  background: var(--pack-face);
+  background-color: var(--pack-accent);
+  color: #fff9df;
+  text-shadow: 0 1px 1px var(--pack-deep);
+  box-shadow: inset 0 1px #ffffff33, 0 1px 2px #0004;
+}
+
+.modeOption:focus-visible {
+  outline: 3px solid var(--focus-ring, #fff9df);
+  outline-offset: 2px;
+}
+
+.modeOption:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
 .btn[aria-pressed="true"] {
   background: linear-gradient(155deg, #fff4bd, #f0c165 65%, #c28336);
   border-color: #ffe499;
@@ -189,12 +242,29 @@
   .deckControls > .shuffle {
     left: min(50%, 100vw - 184px);
     bottom: max(18px, env(safe-area-inset-bottom, 0px));
-    --button-padding: clamp(12px, 5vw, 28px);
+    --button-padding: clamp(12px, 4vw, 24px);
+  }
+
+  .eye {
+    left: max(12px, env(safe-area-inset-left, 12px));
+    bottom: max(21px, env(safe-area-inset-bottom, 0px) + 21px);
   }
 
   .bar {
     top: max(12px, env(safe-area-inset-top, 12px));
     left: max(12px, env(safe-area-inset-left, 12px));
     right: auto;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .modeSwitch {
+    position: static;
+    height: 44px;
+  }
+
+  .modeOption {
+    padding: 0 clamp(9px, 3vw, 13px);
+    font-size: clamp(0.72rem, 3.2vw, 0.8125rem);
   }
 }

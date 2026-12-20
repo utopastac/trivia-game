@@ -183,46 +183,6 @@
   border-top: 1px solid #c8a66766;
 }
 
-.modes {
-  display: flex;
-  padding: 3px;
-  border: 1px solid #c8a667;
-  border-radius: var(--radius-full);
-  background: #f3e7ca;
-  box-shadow: inset 0 2px 4px #70431136;
-}
-
-.modes label {
-  position: relative;
-  flex: 1;
-}
-
-.modes span {
-  display: grid;
-  place-items: center;
-  min-height: 40px;
-  font-weight: 700;
-  border-radius: var(--radius-full);
-}
-
-.modes input:checked + span {
-  background: var(--pack-face);
-  color: #fff9df;
-  box-shadow: inset 0 0 0 1px var(--pack-edge), 0 2px 3px #48270645;
-}
-
-.modes input:focus-visible + span {
-  outline: 2px solid var(--focus-ring);
-  outline-offset: 2px;
-}
-
-.hint {
-  margin-top: 10px;
-  font-size: var(--text-sm);
-  text-align: center;
-  text-wrap: balance;
-}
-
 .promptOptions {
   padding-bottom: 12px;
 }
@@ -879,12 +839,9 @@
 
   .categories {
     display: grid;
-    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 12px 0;
   }
-
-  .categories .choice { grid-column: span 3; }
-  .categories .choice:nth-child(-n+3) { grid-column: span 4; }
 
   .token { width: 44px; }
 

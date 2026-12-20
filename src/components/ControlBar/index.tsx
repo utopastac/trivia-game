@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { Shuffle, Eye, EyeOff, Layers, Settings } from 'lucide-react'
-import { PROMPT_LABELS } from '../../data/describe'
+import { DESCRIBE_PACKS, PROMPT_LABELS, type DescribePack } from '../../data/describe'
 import { useAppStore } from '../../store/useAppStore'
 import SandTimer from '../SandTimer'
 import DeckSettingsDialog from './DeckSettingsDialog'
@@ -10,12 +10,16 @@ import styles from './ControlBar.module.css'
 export default function ControlBar() {
   const {
     requestShuffle, shufflePending, cardOrder, current, showEasy, toggleShowEasy,
-    flipped, timerSeconds, describePack, completedPrompts,
+    flipped, timerSeconds, describePack, startDescribe, startDeck, settings,
+    packId, includePlayed, completedPrompts,
   } = useAppStore()
   const [modal, setModal] = useState<'setup' | 'settings' | null>(null)
   const setupButton = useRef<HTMLButtonElement>(null)
   const settingsButton = useRef<HTMLButtonElement>(null)
+  const lastDescribe = useRef<DescribePack>(describePack ?? DESCRIBE_PACKS[0])
+  if (describePack) lastDescribe.current = describePack
   const revealed = !!flipped[current]
+  const isDescribe = describePack !== null
 
   return (
     <div className={styles.bar}>
@@ -32,14 +36,14 @@ export default function ControlBar() {
         <SandTimer
           key={current}
           seconds={timerSeconds}
-          autoStart={!!describePack && revealed}
-          paused={!!describePack && completedPrompts.size === PROMPT_LABELS.length}
-          disabled={modal !== null || shufflePending || current >= cardOrder.length || (describePack ? !revealed : revealed)}
+          autoStart={isDescribe && revealed}
+          paused={isDescribe && completedPrompts.size === PROMPT_LABELS.length}
+          disabled={modal !== null || shufflePending || current >= cardOrder.length || (isDescribe ? !revealed : revealed)}
         />
       </div>
-      {!describePack && (
+      {!isDescribe && (
         <button
-          className={`${styles.raised} ${styles.btn}`}
+          className={`${styles.raised} ${styles.btn} ${styles.eye}`}
           onClick={toggleShowEasy}
           aria-label="Difficulty labels"
           aria-pressed={showEasy}
@@ -70,6 +74,30 @@ export default function ControlBar() {
       >
         <Settings size={21} aria-hidden="true" />
       </button>
+      <div className={styles.modeSwitch} role="group" aria-label="Game mode">
+        <button
+          type="button"
+          className={styles.modeOption}
+          aria-pressed={!isDescribe}
+          disabled={shufflePending}
+          onClick={() => {
+            if (isDescribe) startDeck(settings, packId, includePlayed)
+          }}
+        >
+          Trivia
+        </button>
+        <button
+          type="button"
+          className={styles.modeOption}
+          aria-pressed={isDescribe}
+          disabled={shufflePending}
+          onClick={() => {
+            if (!isDescribe) startDescribe(lastDescribe.current)
+          }}
+        >
+          Describe It
+        </button>
+      </div>
       {modal === 'setup' && (
         <DeckSettingsDialog onClose={() => {
           setModal(null)

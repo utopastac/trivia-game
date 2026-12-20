@@ -30,10 +30,10 @@ export default function DeckSettingsDialog({ onClose }: { onClose: () => void })
   } = useAppStore()
   const [draft, setDraft] = useState<DeckSettings>(settings)
   const [draftPack, setDraftPack] = useState<PackId>(packId)
-  const [describe, setDescribe] = useState(describePack !== null)
   const [promptPack, setPromptPack] = useState<DescribePack>(describePack ?? DESCRIBE_PACKS[0])
   const [include, setInclude] = useState(includePlayed)
   const dialog = useRef<HTMLDialogElement>(null)
+  const describe = describePack !== null
 
   useLayoutEffect(() => {
     const element = dialog.current
@@ -64,31 +64,17 @@ export default function DeckSettingsDialog({ onClose }: { onClose: () => void })
       onClose={onClose}
     >
       <header className={styles.header}>
-        <h2 id="deck-title" className={styles.title}>Game setup</h2>
+        <h2 id="deck-title" className={styles.title}>{describe ? 'Describe It' : 'Game setup'}</h2>
         <button type="button" aria-label="Cancel" title="Cancel" onClick={() => dialog.current?.close()}>
           <X size={20} aria-hidden="true" />
         </button>
       </header>
       <div className={styles.tray}>
         <div className={`${styles.options} ${styles.setupOptions} ${describe ? styles.promptOptions : ''}`}>
-          <fieldset disabled={shufflePending}>
-            <legend>Game mode</legend>
-            <div className={styles.modes}>
-              <label>
-                <input type="radio" name="mode" className={controls.radio} checked={!describe} onChange={() => setDescribe(false)} />
-                <span>Trivia</span>
-              </label>
-              <label>
-                <input type="radio" name="mode" className={controls.radio} checked={describe} onChange={() => setDescribe(true)} />
-                <span>Describe It</span>
-              </label>
-            </div>
-          </fieldset>
           <fieldset disabled={shufflePending} hidden={!describe}>
             <legend>Word pack</legend>
             <PackPicker packs={DESCRIBE_PACKS} value={promptPack.id} onChange={pack => setPromptPack(pack)}
               isAvailable={pack => pack.rows.length > 0} />
-            <p className={styles.hint}>Tap a card to reveal the prompts and start the timer. Work from top to bottom, then swipe for the next card.</p>
           </fieldset>
           <fieldset disabled={shufflePending} hidden={describe}>
             <legend>Question pack</legend>
